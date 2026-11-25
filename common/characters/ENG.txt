@@ -7,7 +7,7 @@ characters = {
 			}
 		}
 		country_leader = {
-			ideology = conservatism
+			ideology = conservatism_paternalistic_conservatism_ideology
 			expire = "1975.1.1.1"
 			traits = { }
 		}

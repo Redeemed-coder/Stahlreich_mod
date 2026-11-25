@@ -63,5 +63,10 @@ spriteTypes = {
 	spriteType = {
 		name = "GFX_ideology_despotism_military_oligarchy_ideology"
 		texturefile = "gfx/interface/ideologies/despotism/military_oligarchy.png"
+		offset = { x = 0 y = -10 } 
+	}
+		spriteType = {
+		name = "GFX_ideology_conservatism_paternalistic_conservatism_ideology"
+		texturefile = "gfx/interface/ideologies/conservatism/paternalistic_conservatism.png"
 	}
 }

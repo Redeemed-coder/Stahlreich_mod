@@ -10,7 +10,7 @@ set_technology = {
 }
 
 set_politics = {
-	ruling_party = democratic
+	ruling_party = conservatism
 	last_election = "1959.10.8"
 	election_frequency = 60
 	elections_allowed = yes

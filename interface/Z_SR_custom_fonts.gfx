@@ -1,0 +1,155 @@
+bitmapfonts = {
+    # --- smartfont_18 ---
+    bitmapfont = {
+        name = "smartfont_cyan_18"
+        fontfiles = { "gfx/fonts/hoi_18mbs" }
+        color = 0xffa4fcff
+    }
+    bitmapfont_override = {
+        name = "smartfont_cyan_18"
+        fontfiles = { "gfx/fonts/japanese/smartfont_cyan_18" }
+        languages = { "l_japanese" }
+        color = 0xffa4fcff
+    }
+    bitmapfont = {
+        name = "smartfont_white_18"
+        fontfiles = { "gfx/fonts/hoi_18mbs" }
+        color = 0xffffffff
+    }
+    bitmapfont_override = {
+        name = "smartfont_white_18"
+        fontfiles = { "gfx/fonts/japanese/smartfont_white_18" }
+        languages = { "l_japanese" }
+        color = 0xffffffff
+    }
+
+    # --- smartfont_16 ---
+    bitmapfont = {
+        name = "smartfont_cyan_16"
+        fontfiles = { "gfx/fonts/hoi_16mbs" }
+        color = 0xffa4fcff
+    }
+    bitmapfont_override = {
+        name = "smartfont_cyan_16"
+        fontfiles = { "gfx/fonts/japanese/smartfont_cyan_16" }
+        languages = { "l_japanese" }
+        color = 0xffa4fcff
+    }
+    bitmapfont = {
+        name = "smartfont_white_16"
+        fontfiles = { "gfx/fonts/hoi_16mbs" }
+        color = 0xffffffff
+    }
+    bitmapfont_override = {
+        name = "smartfont_white_16"
+        fontfiles = { "gfx/fonts/japanese/smartfont_white_16" }
+        languages = { "l_japanese" }
+        color = 0xffffffff
+    }
+
+    # --- smartfont_15 ---
+    bitmapfont = {
+        name = "smartfont_cyan_15"
+        fontfiles = { "gfx/fonts/hoi_16mbs" }
+        color = 0xffa4fcff
+    }
+    bitmapfont_override = {
+        name = "smartfont_cyan_15"
+        fontfiles = { "gfx/fonts/japanese/smartfont_cyan_15" }
+        languages = { "l_japanese" }
+        color = 0xffa4fcff
+    }
+    bitmapfont = {
+        name = "smartfont_white_15"
+        fontfiles = { "gfx/fonts/hoi_16mbs" }
+        color = 0xffffffff
+    }
+    bitmapfont_override = {
+        name = "smartfont_white_15"
+        fontfiles = { "gfx/fonts/japanese/smartfont_white_15" }
+        languages = { "l_japanese" }
+        color = 0xffffffff
+    }
+
+    # --- smartfont_14 ---
+    bitmapfont = {
+        name = "smartfont_cyan_14"
+        fontfiles = { "gfx/fonts/hoi_16mbs" }
+        color = 0xffa4fcff
+    }
+    bitmapfont_override = {
+        name = "smartfont_cyan_14"
+        fontfiles = { "gfx/fonts/japanese/smartfont_cyan_14" }
+        languages = { "l_japanese" }
+        color = 0xffa4fcff
+    }
+    bitmapfont = {
+        name = "smartfont_white_14"
+        fontfiles = { "gfx/fonts/hoi_16mbs" }
+        color = 0xffffffff
+    }
+    bitmapfont_override = {
+        name = "smartfont_white_14"
+        fontfiles = { "gfx/fonts/japanese/smartfont_white_14" }
+        languages = { "l_japanese" }
+        color = 0xffffffff
+    }
+
+    # --- smartfont_13 ---
+    bitmapfont = {
+        name = "smartfont_cyan_13"
+        fontfiles = { "gfx/fonts/hoi_16mbs" }
+        color = 0xffa4fcff
+    }
+    bitmapfont_override = {
+        name = "smartfont_cyan_13"
+        fontfiles = { "gfx/fonts/japanese/smartfont_cyan_13" }
+        languages = { "l_japanese" }
+        color = 0xffa4fcff
+    }
+    bitmapfont = {
+        name = "smartfont_white_13"
+        fontfiles = { "gfx/fonts/hoi_16mbs" }
+        color = 0xffffffff
+    }
+    bitmapfont_override = {
+        name = "smartfont_white_13"
+        fontfiles = { "gfx/fonts/japanese/smartfont_white_13" }
+        languages = { "l_japanese" }
+        color = 0xffffffff
+    }
+
+    # --- smartfont_12 ---
+    bitmapfont = {
+        name = "smartfont_cyan_12"
+        fontfiles = { "gfx/fonts/hoi_16mbs" }
+        color = 0xffa4fcff
+    }
+    bitmapfont_override = {
+        name = "smartfont_cyan_12"
+        fontfiles = { "gfx/fonts/japanese/smartfont_cyan_12" }
+        languages = { "l_japanese" }
+        color = 0xffa4fcff
+    }
+    bitmapfont = {
+        name = "smartfont_white_12"
+        fontfiles = { "gfx/fonts/hoi_16mbs" }
+        color = 0xffffffff
+    }
+    bitmapfont_override = {
+        name = "smartfont_white_12"
+        fontfiles = { "gfx/fonts/japanese/smartfont_white_12" }
+        languages = { "l_japanese" }
+        color = 0xffffffff
+    }
+	bitmapfont = {
+		name = "BIZUDP_28_border"
+		fontfiles = {
+			"gfx/fonts/japanese/BIZUDP_28_border_0"
+			"gfx/fonts/japanese/BIZUDP_28_border_1"
+			"gfx/fonts/japanese/BIZUDP_28_border_2"
+		}
+		color = 0xffffffff
+		border_color = 0x00000000
+	}
+}

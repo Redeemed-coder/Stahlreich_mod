@@ -20,14 +20,14 @@ guiTypes = {
 	# 自国の政治画面用のオーバーレイ
 	containerWindowType = {
 		name = "politics_subideology_container"
-		position = { x = 90 y = 270 }
+		position = { x = 90 y = 265 }
 		size = { width = 255 height = 60 }
 		clipping = no
 
 		instantTextboxType = {
 			name = "subideology"
 			position = { x = 7 y = 43 }
-			font = "hoi_18mbs"
+			font = "smartfont_cyan_18"
 			text = "[?country_leader.GetIdeologyGroup]"
 			maxWidth = 155
 			maxHeight = 32
