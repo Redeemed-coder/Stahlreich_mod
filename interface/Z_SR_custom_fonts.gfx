@@ -152,4 +152,30 @@ bitmapfonts = {
 		color = 0xffffffff
 		border_color = 0x00000000
 	}
+	bitmapfont = {
+		name = "BIZUDP_18_border"
+		fontfiles = {
+			"gfx/fonts/japanese/BIZUDP_18_border_0"
+			"gfx/fonts/japanese/BIZUDP_18_border_1"
+		}
+		color = 0xffffffff
+		border_color = 0x00000000
+	}
+	bitmapfont = {
+		name = "BIZUDP_16_border"
+		fontfiles = {
+			"gfx/fonts/japanese/BIZUDP_16_border_0"
+			"gfx/fonts/japanese/BIZUDP_16_border_1"
+		}
+		color = 0xffffffff
+		border_color = 0x00000000
+	}
+	bitmapfont = {
+		name = "BIZUDP_15_border"
+		fontfiles = {
+			"gfx/fonts/japanese/BIZUDP_15_border_0"
+		}
+		color = 0xffffffff
+		border_color = 0x00000000
+	}
 }
