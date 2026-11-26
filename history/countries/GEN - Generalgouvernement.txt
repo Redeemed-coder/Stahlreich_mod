@@ -147,7 +147,7 @@ set_grand_doctrine = new_battlefield_support
 }
 
 set_politics = {
-	ruling_party = fascism
+	ruling_party = despotism
 	last_election = "1936.1.1"
 	election_frequency = 48
 	elections_allowed = no
@@ -167,5 +167,4 @@ add_ideas = {
 	extensive_conscription
 }
 
-
-
+recruit_character = GEN_werner_doringer

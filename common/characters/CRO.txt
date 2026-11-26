@@ -1,0 +1,10 @@
+characters = {
+	CRO_tomislav_ii = {
+		name = CRO_tomislav_ii
+		country_leader = {
+			ideology = despotism_aristocratic_conservatism_ideology
+			expire = "1975.1.1.1"
+			traits = { }
+		}
+	}
+}

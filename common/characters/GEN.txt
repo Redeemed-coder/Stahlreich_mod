@@ -1,0 +1,10 @@
+characters = {
+	GEN_werner_doringer = {
+		name = GEN_werner_doringer
+		country_leader = {
+			ideology = despotism_military_oligarchy_ideology
+			expire = "1975.1.1.1"
+			traits = { }
+		}
+	}
+}

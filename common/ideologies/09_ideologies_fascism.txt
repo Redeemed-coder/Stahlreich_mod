@@ -46,6 +46,9 @@ ideologies = {
 			fascism_conservative_revolution_ideology = { #革命的保守主義
 				can_be_randomly_selected = no
 			}
+			fascism_aristocratic_fascism_ideology = { #貴族的ファシズム
+				can_be_randomly_selected = no
+			}
 			fascism_revolutionary_zionism_ideology = { #革命的シオニズム
 				can_be_randomly_selected = no
 			}

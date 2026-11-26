@@ -102,5 +102,6 @@ recruit_character = BLR_adam_stankievic
 recruit_character = BLR_panteleimon_ponomarenko
 recruit_character = BLR_radislau_astrouski
 
-
-
+set_politics = {
+	ruling_party = authoritarian_democracy
+}

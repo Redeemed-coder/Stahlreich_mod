@@ -1,0 +1,10 @@
+characters = {
+	SER_milan_acimovic = {
+		name = SER_milan_acimovic
+		country_leader = {
+			ideology = ultranationalism_reactionary_nationalism_ideology
+			expire = "1975.1.1.1"
+			traits = { }
+		}
+	}
+}

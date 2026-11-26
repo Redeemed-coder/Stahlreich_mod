@@ -1,0 +1,10 @@
+characters = {
+	SPA_francisco_franco = {
+		name = SPA_francisco_franco
+		country_leader = {
+			ideology = despotism_civilian_dictatorship_ideology
+			expire = "1975.1.1.1"
+			traits = { }
+		}
+	}
+}

@@ -23,7 +23,7 @@ set_technology = {
 }
 
 set_politics = {
-	ruling_party = democratic
+	ruling_party = despotism
 	last_election = "1958.12.21"
 	election_frequency = 84
 	elections_allowed = yes
@@ -46,3 +46,5 @@ add_ideas = {
 # 	target = ALG
 # 	autonomous_state = autonomy_colony
 # }
+
+recruit_character = FRA_pierre_pucheu

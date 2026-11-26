@@ -348,7 +348,7 @@ set_grand_doctrine = new_operational_integrity
 }
 
 set_politics = {
-	ruling_party = democratic
+	ruling_party = progressivism
 	last_election = "1933.12.20"
 	election_frequency = 48
 	elections_allowed = yes
@@ -464,3 +464,5 @@ if = {
 		limit = { has_dlc = "Man the Guns" }
 	}
 }
+
+recruit_character = ROM_ion_mihalache

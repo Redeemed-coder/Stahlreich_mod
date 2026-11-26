@@ -277,7 +277,7 @@ set_grand_doctrine = new_strategic_destruction
 }
 
 set_politics = {
-	ruling_party = democratic
+	ruling_party = progressivism
 	last_election = "1932.9.18"
 	election_frequency = 48
 	elections_allowed = yes
@@ -810,3 +810,5 @@ if = {
 		nationalities = { SWE HUN }
 	}
 }
+
+recruit_character = SWE_tage_erlander

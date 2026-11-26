@@ -1,0 +1,10 @@
+characters = {
+	BUL_boris_iii = {
+		name = BUL_boris_iii
+		country_leader = {
+			ideology = despotism_sham_constitutionalism_ideology
+			expire = "1975.1.1.1"
+			traits = { }
+		}
+	}
+}

@@ -1,0 +1,10 @@
+characters = {
+	IRE_sean_lemass = {
+		name = IRE_sean_lemass
+		country_leader = {
+			ideology = authoritarian_democracy_paternalistic_developmentalism_ideology
+			expire = "1975.1.1.1"
+			traits = { }
+		}
+	}
+}

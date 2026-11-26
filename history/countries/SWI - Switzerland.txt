@@ -368,7 +368,7 @@ set_grand_doctrine = new_strategic_destruction
 }
 
 set_politics = {
-	ruling_party = democratic
+	ruling_party = liberal_conservatism
 	last_election = "1935.10.27"
 	election_frequency = 48
 	elections_allowed = yes
@@ -389,3 +389,5 @@ set_popularities = {
 #}
 
 set_stability = 0.85
+
+recruit_character = SWI_federal_council

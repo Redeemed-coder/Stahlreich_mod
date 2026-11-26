@@ -1,0 +1,10 @@
+characters = {
+	SLO_jozef_tiso = {
+		name = SLO_jozef_tiso
+		country_leader = {
+			ideology = fascism_clerical_fascism_ideology
+			expire = "1975.1.1.1"
+			traits = { }
+		}
+	}
+}

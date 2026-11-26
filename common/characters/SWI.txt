@@ -1,0 +1,10 @@
+characters = {
+	SWI_federal_council = {
+		name = SWI_federal_council
+		country_leader = {
+			ideology = liberal_conservatism_big_tent_ideology
+			expire = "1975.1.1.1"
+			traits = { }
+		}
+	}
+}

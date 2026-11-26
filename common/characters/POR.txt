@@ -1,0 +1,10 @@
+characters = {
+	POR_antonio_de_oliveira_salazar = {
+		name = POR_antonio_de_oliveira_salazar
+		country_leader = {
+			ideology = fascism_state_corporatism_ideology
+			expire = "1975.1.1.1"
+			traits = { }
+		}
+	}
+}

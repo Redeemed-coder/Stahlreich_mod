@@ -682,3 +682,7 @@ add_equipment_to_stockpile = {
 		}
 	}
 }
+
+set_politics = {
+	ruling_party = progressivism
+}

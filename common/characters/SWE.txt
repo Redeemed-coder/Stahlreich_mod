@@ -1,0 +1,10 @@
+characters = {
+	SWE_tage_erlander = {
+		name = SWE_tage_erlander
+		country_leader = {
+			ideology = progressivism_social_democracy_ideology
+			expire = "1975.1.1.1"
+			traits = { }
+		}
+	}
+}

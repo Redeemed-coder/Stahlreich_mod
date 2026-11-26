@@ -1,0 +1,10 @@
+characters = {
+	NOR_christian_astrup = {
+		name = NOR_christian_astrup
+		country_leader = {
+			ideology = fascism_aristocratic_fascism_ideology
+			expire = "1975.1.1.1"
+			traits = { }
+		}
+	}
+}

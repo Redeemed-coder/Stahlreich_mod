@@ -1,0 +1,10 @@
+characters = {
+	UKR_andrii_melnyk = {
+		name = UKR_andrii_melnyk
+		country_leader = {
+			ideology = authoritarian_democracy_national_conservatism_ideology
+			expire = "1975.1.1.1"
+			traits = { }
+		}
+	}
+}

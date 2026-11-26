@@ -1,0 +1,10 @@
+characters = {
+	MNT_mihailo_petrovic_njegos = {
+		name = MNT_mihailo_petrovic_njegos
+		country_leader = {
+			ideology = fascism_ideology
+			expire = "1975.1.1.1"
+			traits = { }
+		}
+	}
+}

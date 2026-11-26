@@ -1,0 +1,10 @@
+characters = {
+	ITA_dino_grandi = {
+		name = ITA_dino_grandi
+		country_leader = {
+			ideology = fascism_ideology
+			expire = "1975.1.1.1"
+			traits = { }
+		}
+	}
+}

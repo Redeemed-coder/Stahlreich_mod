@@ -520,3 +520,9 @@ set_grand_doctrine = new_operational_integrity
 
 	
 }
+
+set_politics = {
+	ruling_party = despotism
+}
+
+recruit_character = BUL_boris_iii

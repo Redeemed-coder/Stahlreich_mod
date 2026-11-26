@@ -97,5 +97,8 @@ recruit_character = UKR_kost_levytsky
 recruit_character = IA_olga_taratuta 
 recruit_character = UKR_pavlo_shandruk 
 
+set_politics = {
+	ruling_party = authoritarian_democracy
+}
 
-
+recruit_character = UKR_andrii_melnyk

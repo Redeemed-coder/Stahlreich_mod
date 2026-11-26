@@ -1,0 +1,10 @@
+characters = {
+	BLR_radislau_astrouski = {
+		name = BLR_radislau_astrouski
+		country_leader = {
+			ideology = authoritarian_democracy_social_nationalism_ideology
+			expire = "1975.1.1.1"
+			traits = { }
+		}
+	}
+}

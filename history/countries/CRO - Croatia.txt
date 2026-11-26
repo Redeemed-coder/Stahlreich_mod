@@ -87,7 +87,7 @@ set_grand_doctrine = new_strategic_destruction
 	}
 }
 set_politics = {
-	ruling_party = fascism
+	ruling_party = despotism
 	last_election = "1935.6.9"
 	election_frequency = 12
 	elections_allowed = no # none after offset 1
@@ -106,5 +106,4 @@ recruit_character = CRO_duro_jakcin
 recruit_character = CRO_slavko_kvaternik
 recruit_character = CRO_miroslav_navratil
 
-
-
+recruit_character = CRO_tomislav_ii

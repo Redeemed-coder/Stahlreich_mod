@@ -1,0 +1,10 @@
+characters = {
+	DEN_viggo_kampman = {
+		name = DEN_viggo_kampman
+		country_leader = {
+			ideology = progressivism_social_reformism_ideology
+			expire = "1975.1.1.1"
+			traits = { }
+		}
+	}
+}

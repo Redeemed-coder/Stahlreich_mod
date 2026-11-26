@@ -1,0 +1,10 @@
+characters = {
+	FRA_pierre_pucheu = {
+		name = FRA_pierre_pucheu
+		country_leader = {
+			ideology = despotism_technocratic_corporatism_ideology
+			expire = "1975.1.1.1"
+			traits = { }
+		}
+	}
+}

@@ -1,0 +1,10 @@
+characters = {
+	ROM_ion_mihalache = {
+		name = ROM_ion_mihalache
+		country_leader = {
+			ideology = progressivism_left_wing_agrarianism_ideology
+			expire = "1975.1.1.1"
+			traits = { }
+		}
+	}
+}

@@ -1,0 +1,10 @@
+characters = {
+	HUN_istvan_horthy = {
+		name = HUN_istvan_horthy
+		country_leader = {
+			ideology = despotism_aristocratic_conservatism_ideology
+			expire = "1975.1.1.1"
+			traits = { }
+		}
+	}
+}

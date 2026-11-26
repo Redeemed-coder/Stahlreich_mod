@@ -304,7 +304,7 @@ set_grand_doctrine = new_strategic_destruction
 
 
 set_politics = {
-	ruling_party = democratic
+	ruling_party = fascism
 	last_election = "1933.10.16"
 	election_frequency = 36
 	elections_allowed = yes
@@ -444,3 +444,6 @@ if = {
 			}
 		}
 }
+
+}
+recruit_character = NOR_christian_astrup

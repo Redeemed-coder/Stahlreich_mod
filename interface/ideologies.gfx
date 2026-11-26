@@ -69,4 +69,165 @@ spriteTypes = {
 		name = "GFX_ideology_conservatism_paternalistic_conservatism_ideology"
 		texturefile = "gfx/interface/ideologies/conservatism/paternalistic_conservatism.png"
 	}
+
+	spriteType = {
+		name = "GFX_ideology_radical_socialism_pan_africanism_ideology"
+		texturefile = "gfx/interface/ideologies/radical_socialism/pan_africanism.png"
+	}
+	spriteType = {
+		name = "GFX_ideology_radical_socialism_pan_arabism_ideology"
+		texturefile = "gfx/interface/ideologies/radical_socialism/pan_arabism.png"
+	}
+	spriteType = {
+		name = "GFX_ideology_libertarian_socialism_gaitanism_ideology"
+		texturefile = "gfx/interface/ideologies/libertarian_socialism/gaitanism.png"
+	}
+	spriteType = {
+		name = "GFX_ideology_progressivism_democratic_socialism_ideology"
+		texturefile = "gfx/interface/ideologies/progressivism/democratic_socialism.png"
+	}
+	spriteType = {
+		name = "GFX_ideology_progressivism_popular_front_ideology"
+		texturefile = "gfx/interface/ideologies/progressivism/popular_front.png"
+	}
+	spriteType = {
+		name = "GFX_ideology_progressivism_social_democracy_ideology"
+		texturefile = "gfx/interface/ideologies/progressivism/social_democracy.png"
+	}
+	spriteType = {
+		name = "GFX_ideology_progressivism_social_patriotism_ideology"
+		texturefile = "gfx/interface/ideologies/progressivism/social_patriotism.png"
+	}
+	spriteType = {
+		name = "GFX_ideology_progressivism_social_radicalism_ideology"
+		texturefile = "gfx/interface/ideologies/progressivism/social_radicalism.png"
+	}
+	spriteType = {
+		name = "GFX_ideology_progressivism_social_reformism_ideology"
+		texturefile = "gfx/interface/ideologies/progressivism/social_reformism.png"
+	}
+	spriteType = {
+		name = "GFX_ideology_liberalism_christian_liberalism_ideology"
+		texturefile = "gfx/interface/ideologies/liberalism/christian_liberalism.png"
+	}
+	spriteType = {
+		name = "GFX_ideology_liberalism_classical_liberalism_ideology"
+		texturefile = "gfx/interface/ideologies/liberalism/classical_liberalism.png"
+	}
+	spriteType = {
+		name = "GFX_ideology_liberalism_islamic_liberalism_ideology"
+		texturefile = "gfx/interface/ideologies/liberalism/islamic_liberalism.png"
+	}
+	spriteType = {
+		name = "GFX_ideology_liberalism_national_liberalism_ideology"
+		texturefile = "gfx/interface/ideologies/liberalism/national_liberalism.png"
+	}
+	spriteType = {
+		name = "GFX_ideology_liberalism_neoliberalism_ideology"
+		texturefile = "gfx/interface/ideologies/liberalism/neoliberalism.png"
+	}
+	spriteType = {
+		name = "GFX_ideology_liberalism_social_liberalism_ideology"
+		texturefile = "gfx/interface/ideologies/liberalism/social_liberalism.png"
+	}
+	spriteType = {
+		name = "GFX_ideology_liberal_conservatism_big_tent_ideology"
+		texturefile = "gfx/interface/ideologies/liberal_conservatism/big_tent.png"
+	}
+	spriteType = {
+		name = "GFX_ideology_liberal_conservatism_christian_democracy_ideology"
+		texturefile = "gfx/interface/ideologies/liberal_conservatism/christian_democracy.png"
+	}
+	spriteType = {
+		name = "GFX_ideology_liberal_conservatism_constitutional_liberalism_ideology"
+		texturefile = "gfx/interface/ideologies/liberal_conservatism/constitutional_liberalism.png"
+	}
+	spriteType = {
+		name = "GFX_ideology_liberal_conservatism_progressive_conservatism_ideology"
+		texturefile = "gfx/interface/ideologies/liberal_conservatism/progressive_conservatism.png"
+	}
+	spriteType = {
+		name = "GFX_ideology_conservatism_agrarianism_ideology"
+		texturefile = "gfx/interface/ideologies/conservatism/agrarianism.png"
+	}
+	spriteType = {
+		name = "GFX_ideology_conservatism_christian_conservatism_ideology"
+		texturefile = "gfx/interface/ideologies/conservatism/christian_conservatism.png"
+	}
+	spriteType = {
+		name = "GFX_ideology_conservatism_social_conservatism_ideology"
+		texturefile = "gfx/interface/ideologies/conservatism/social_conservatism.png"
+	}
+	spriteType = {
+		name = "GFX_ideology_authoritarian_democracy_anocracy_ideology"
+		texturefile = "gfx/interface/ideologies/authoritarian_democracy/anocracy.png"
+	}
+	spriteType = {
+		name = "GFX_ideology_authoritarian_democracy_kemalism_ideology"
+		texturefile = "gfx/interface/ideologies/authoritarian_democracy/kemalism.png"
+	}
+	spriteType = {
+		name = "GFX_ideology_authoritarian_democracy_left_wing_corporatism_ideology"
+		texturefile = "gfx/interface/ideologies/authoritarian_democracy/left_wing_corporatism.png"
+	}
+	spriteType = {
+		name = "GFX_ideology_authoritarian_democracy_national_conservatism_ideology"
+		texturefile = "gfx/interface/ideologies/authoritarian_democracy/national_conservatism.png"
+	}
+	spriteType = {
+		name = "GFX_ideology_authoritarian_democracy_oligarchy_ideology"
+		texturefile = "gfx/interface/ideologies/authoritarian_democracy/oligarchy.png"
+	}
+	spriteType = {
+		name = "GFX_ideology_authoritarian_democracy_provisional_government_ideology"
+		texturefile = "gfx/interface/ideologies/authoritarian_democracy/provisional_government.png"
+	}
+	spriteType = {
+		name = "GFX_ideology_authoritarian_democracy_semi_constitutional_monarchy_ideology"
+		texturefile = "gfx/interface/ideologies/authoritarian_democracy/semi_constitutional_monarchy.png"
+	}
+	spriteType = {
+		name = "GFX_ideology_despotism_absolute_monarchy_ideology"
+		texturefile = "gfx/interface/ideologies/despotism/absolute_monarchy.png"
+	}
+	spriteType = {
+		name = "GFX_ideology_despotism_aristocratic_conservatism_ideology"
+		texturefile = "gfx/interface/ideologies/despotism/aristocratic_conservatism.png"
+	}
+	spriteType = {
+		name = "GFX_ideology_despotism_civilian_dictatorship_ideology"
+		texturefile = "gfx/interface/ideologies/despotism/civilian_dictatorship.png"
+	}
+	spriteType = {
+		name = "GFX_ideology_despotism_military_junta_ideology"
+		texturefile = "gfx/interface/ideologies/despotism/military_junta.png"
+	}
+	spriteType = {
+		name = "GFX_ideology_despotism_oligarchic_legalism_ideology"
+		texturefile = "gfx/interface/ideologies/despotism/oligarchic_legalism.png"
+	}
+	spriteType = {
+		name = "GFX_ideology_fascism_falangism_ideology"
+		texturefile = "gfx/interface/ideologies/fascism/falangism.png"
+	}
+	spriteType = {
+		name = "GFX_ideology_fascism_integralism_ideology"
+		texturefile = "gfx/interface/ideologies/fascism/integralism.png"
+	}
+	spriteType = {
+		name = "GFX_ideology_fascism_revolutionary_nationalism_ideology"
+		texturefile = "gfx/interface/ideologies/fascism/revolutionary_nationalism.png"
+	}
+	spriteType = {
+		name = "GFX_ideology_ultranationalism_neo_isolationism_ideology"
+		texturefile = "gfx/interface/ideologies/ultranationalism/neo_isolationism.png"
+	}
+	spriteType = {
+		name = "GFX_ideology_ultranationalism_securocratic_state_ideology"
+		texturefile = "gfx/interface/ideologies/ultranationalism/securocratic_state.png"
+	}
+	spriteType = {
+		name = "GFX_ideology_ultranationalism_ultramilitarism_ideology"
+		texturefile = "gfx/interface/ideologies/ultranationalism/ultramilitarism.png"
+	}
 }
