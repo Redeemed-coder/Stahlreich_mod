@@ -1142,11 +1142,11 @@ RKL = {
 	color_ui = rgb { 122 145 93 }
 }
 GEN = {
-	color = rgb { 115 115 115 }
+	color = rgb { 82 82 89 }
 	color_ui = rgb { 122 145 93 }
 }
 RKH = {
-	color = rgb { 115 115 115 }
+	color = rgb { 90 86 88 }
 	color_ui = rgb { 122 145 93 }
 }
 RKI = {

@@ -7,8 +7,9 @@ state={
 	state_category = rural
 
 	history={
-		owner = BLR
-		add_core_of = BLR
+		owner = SOV
+		add_core_of = SOV
+		add_claim_by = BLR
 		victory_points = {
 			9288 10 
 		}
