@@ -7,6 +7,10 @@ spriteTypes = {
 		name = "GFX_ENG_harold_macmillan"
 		texturefile = "gfx/leaders/ENG/ENG_harold_macmillan.png"
 	}
+	spriteType = {
+		name = "GFX_ITA_dino_grandi"
+		texturefile = "gfx/leaders/ITA/ITA_dino_grandi.png"
+	}
 
 }
 
