@@ -1,0 +1,10 @@
+characters = {
+	UBR_hermann_josef_abs = {
+		name = UBR_hermann_josef_abs
+		country_leader = {
+			ideology = despotism_corporatocracy_ideology
+			expire = "1975.1.1.1"
+			traits = { }
+		}
+	}
+}

@@ -167,4 +167,4 @@ add_ideas = {
 	extensive_conscription
 }
 
-recruit_character = GEN_werner_doringer
+recruit_character = GEN_werner_dollinger

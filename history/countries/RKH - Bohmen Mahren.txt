@@ -107,6 +107,8 @@ recruit_character = RKH_jaroslav_eminger
 set_research_slots = 2
 set_convoys = 0
 
+recruit_character = RKH_johannes_steinhoff
+
 1939.1.1 = {
 	load_oob = "RKH_1939"
 	#1939 puppet setup is in the Germany History File
@@ -171,7 +173,7 @@ set_grand_doctrine = new_battlefield_support
 }
 
 set_politics = {
-	ruling_party = fascism
+	ruling_party = despotism
 	last_election = "1936.1.1"
 	election_frequency = 48
 	elections_allowed = no

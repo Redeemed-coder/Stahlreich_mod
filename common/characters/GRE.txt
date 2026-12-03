@@ -1,0 +1,10 @@
+characters = {
+	GRE_georgios_themelis = {
+		name = GRE_georgios_themelis
+		country_leader = {
+			ideology = fascism_ideology
+			expire = "1975.1.1.1"
+			traits = { }
+		}
+	}
+}

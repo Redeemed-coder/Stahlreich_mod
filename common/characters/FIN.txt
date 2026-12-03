@@ -2,7 +2,7 @@ characters = {
 	FIN_karl_august_fagerholm = {
 		name = FIN_karl_august_fagerholm
 		country_leader = {
-			ideology = conservatism_agrarianism_ideology
+			ideology = progressivism_social_democracy_ideology
 			expire = "1975.1.1.1"
 			traits = { }
 		}

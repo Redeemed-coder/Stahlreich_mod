@@ -1385,3 +1385,7 @@ PMD = {
 	color = rgb { 82 82 81 }
 	color_ui = rgb { 195 72 16 }	
 }
+GIB = {
+	color = rgb { 88 105 125 }
+	color_ui = rgb { 146 176 209 }
+}

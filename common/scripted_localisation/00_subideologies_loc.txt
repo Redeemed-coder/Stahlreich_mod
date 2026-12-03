@@ -630,12 +630,12 @@ defined_text = {
 		localization_key = fascism_neosocialism_ideology
 	}
 	text = {
-		trigger = { has_country_leader_ideology = fascism_conservative_revolution_ideology }
-		localization_key = fascism_conservative_revolution_ideology
+		trigger = { has_country_leader_ideology = fascism_pragmatic_fascism_ideology }
+		localization_key = fascism_pragmatic_fascism_ideology
 	}
 	text = {
-		trigger = { has_country_leader_ideology = fascism_aristocratic_fascism_ideology }
-		localization_key = fascism_aristocratic_fascism_ideology
+		trigger = { has_country_leader_ideology = fascism_conservative_revolution_ideology }
+		localization_key = fascism_conservative_revolution_ideology
 	}
 	text = {
 		trigger = { has_country_leader_ideology = fascism_revolutionary_zionism_ideology }

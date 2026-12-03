@@ -1,0 +1,10 @@
+characters = {
+	GTN_corneliu_manescu = {
+		name = GTN_corneliu_manescu
+		country_leader = {
+			ideology = despotism_colonial_government_ideology
+			expire = "1975.1.1.1"
+			traits = { }
+		}
+	}
+}

@@ -81,6 +81,8 @@ if = {
 		mtg_transport = 1
 	}
 }
+recruit_character = GRE_georgios_themelis
+
 1936.1.1 = {
 	if = {
 		limit = { has_dlc = "Battle for the Bosporus" }
@@ -322,7 +324,7 @@ set_grand_doctrine = new_strategic_destruction
 }
 
 set_politics = {
-	ruling_party = neutrality
+	ruling_party = fascism
 	last_election = "1935.6.9"
 	election_frequency = 7
 	elections_allowed = yes # none after offset 1

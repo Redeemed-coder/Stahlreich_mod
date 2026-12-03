@@ -134,7 +134,7 @@ if = {
 	}
 }
 
-recruit_character = HOL_Louis_Einthoven
+recruit_character = HOL_louis_einthoven
 recruit_character = HOL_anton_mussert
 recruit_character = HOL_lou_de_visser
 recruit_character = HOL_willem_schermerhorn

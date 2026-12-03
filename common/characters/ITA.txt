@@ -7,7 +7,7 @@ characters = {
 			}
 		}
 		country_leader = {
-			ideology = fascism_ideology
+			ideology = fascism_pragmatic_fascism_ideology
 			expire = "1975.1.1.1"
 			traits = { }
 		}

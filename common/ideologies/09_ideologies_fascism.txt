@@ -43,10 +43,10 @@ ideologies = {
 			fascism_neosocialism_ideology = { #新社会主義
 				can_be_randomly_selected = no
 			}
-			fascism_conservative_revolution_ideology = { #革命的保守主義
+			fascism_pragmatic_fascism_ideology = { #実用的ファシズム
 				can_be_randomly_selected = no
 			}
-			fascism_aristocratic_fascism_ideology = { #貴族的ファシズム
+			fascism_conservative_revolution_ideology = { #革命的保守主義
 				can_be_randomly_selected = no
 			}
 			fascism_revolutionary_zionism_ideology = { #革命的シオニズム

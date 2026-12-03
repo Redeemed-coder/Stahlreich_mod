@@ -1,0 +1,10 @@
+characters = {
+	GIB_charles_keightley = {
+		name = GIB_charles_keightley
+		country_leader = {
+			ideology = authoritarian_democracy_military_administration_ideology
+			expire = "1975.1.1.1"
+			traits = { }
+		}
+	}
+}

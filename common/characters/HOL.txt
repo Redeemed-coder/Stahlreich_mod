@@ -1,6 +1,6 @@
 characters = {
-	HOL_Louis_Einthoven = {
-		name = HOL_Louis_Einthoven
+	HOL_louis_einthoven = {
+		name = HOL_louis_einthoven
 		country_leader = {
 			ideology = despotism_civilian_dictatorship_ideology
 			expire = "1975.1.1.1"

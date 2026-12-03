@@ -1,0 +1,10 @@
+characters = {
+	RKH_johannes_steinhoff = {
+		name = RKH_johannes_steinhoff
+		country_leader = {
+			ideology = despotism_military_oligarchy_ideology
+			expire = "1975.1.1.1"
+			traits = { }
+		}
+	}
+}
