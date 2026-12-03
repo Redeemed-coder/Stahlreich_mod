@@ -18,12 +18,155 @@ guiTypes = {
 			name = "Background"
 			spriteType ="GFX_tiled_bg"
 		}
+		iconType ={
+			name ="production_header_bg"
+			spriteType = "GFX_header_bg"
+			position = { x= 5 y = 07 }
+			Orientation = "UPPER_LEFT"
+		}
+
+		instantTextboxType = {
+			name = "diplomacy_title"
+			position = { x = 45 y = 12 }
+			textureFile = ""
+			font = "BIZUDP_28_border"
+			borderSize = {x = 0 y = 0}
+			text = "DIPLOMACY_DIPLOMACY"
+			maxWidth = 240
+			maxHeight = 20
+			format = left
+		}
 
 		containerWindowType = {
 			name = "country_info"
 			position = { x = 0 y = 50}
 			size = { width = 530 height = 100%% }
+			clipping = no
+		
+		iconType = {
+			name = "custom_diplo_topbar_bg"
+			spriteType = "GFX_generic_text_bg_203"
+			position = { x = 350 y = -42 }
+			Orientation = "UPPER_LEFT"
+		}
 
+		iconType = {
+			name = "custom_diplo_topbar_bg_2"
+			spriteType = "GFX_generic_text_bg_203"
+			position = { x = 210 y = -42 }
+			Orientation = "UPPER_LEFT"
+		}
+
+		containerWindowType = {
+			name = "player_info_box"
+			position = { x = 280 y = 11 }
+			size = { width = 270 height = 40 }
+
+			iconType ={
+				name ="player_icon"
+				spriteType = "GFX_players_icon"
+				position = { x= 15 y = 4 }
+				Orientation = "UPPER_LEFT"
+			}
+
+			instantTextboxType = {
+				name = "player_name"
+				position = { x = 35 y = 4 }
+				textureFile = ""
+				font = "hoi_18mbs"
+				borderSize = {x = 0 y = 0}
+				text = "Player"
+				maxWidth = 175
+				maxHeight = 40
+				fixedsize = yes
+				format = left
+			}
+		}
+
+			containerWindowType = {
+				name = "opinion_info"
+				position = { x = 200 y = -39 }
+				size = { width = 105 height = 35 }
+				clipping = no
+
+				background = {
+					name = "Background"
+					spriteType ="GFX_diplo_opinion_bg"
+					position = { x = 39 y = 2 }
+				}
+
+				# 上段：自国国旗 ＋ 自国評価
+				iconType = {
+					name = "our_opinion_left_flag"
+					quadTextureSprite ="GFX_flag_small"
+					position = { x = 15 y = 10 }
+					scale = 0.75
+					alwaystransparent = yes
+				}
+
+				instantTextboxType = {
+					name = "our_opinion_value"
+					position = { x = 41 y = 2 }
+					font = "smartfont_cyan_15"
+					text = "+50"
+					maxWidth = 35
+					maxHeight = 16
+					format = left
+				}
+
+				# 下段：相手国旗 ＋ 相手評価
+				iconType = {
+					name = "their_opinion_left_flag"
+					quadTextureSprite ="GFX_flag_small"
+					position = { x =115 y = 10 }
+					scale = 0.75
+					alwaystransparent = yes
+				}
+
+				instantTextboxType = {
+					name = "their_opinion_value"
+					position = { x = 90 y = 15 }
+					font = "smartfont_cyan_15"
+					text = "-100"
+					maxWidth = 35
+					maxHeight = 16
+					format = left
+				}
+			}
+
+			iconType = {
+				name ="stability_icon"
+				spriteType = "GFX_stability_icon"
+				position = { x = 357 y = -34 }
+				scale = 0.85
+			}
+
+			instantTextboxType = {
+				name = "stability_value"
+				position = { x = 375 y = -31 }
+				font = "smartfont_cyan_16"
+				text = "100%"
+				maxWidth = 44
+				maxHeight = 20
+				format = center
+			}
+
+			iconType = {
+				name ="war_support_icon"
+				spriteType = "GFX_war_support_icon"
+				position = { x = 418 y = -33 }
+				scale = 0.85
+			}
+
+			instantTextboxType = {
+				name = "war_support_value"
+				position = { x = 437 y = -31 }
+				font = "smartfont_cyan_16"
+				text = "100%"
+				maxWidth = 44
+				maxHeight = 20
+				format = center
+			}
 			iconType = {
 				name = "diplo_upper_win_bg"
 				position = { x = 139 y = 43 }
@@ -57,7 +200,7 @@ guiTypes = {
 				position = { x = 245 y = 52 }
 				font = "smartfont_cyan_16"
 				text = "Germanian"
-				maxWidth = 195
+				maxWidth = 33550336
 				fixedsize = yes
 				maxHeight = 20
 				format = left
@@ -74,7 +217,7 @@ guiTypes = {
 					position = { x = 0 y = 0 }
 					font = "smartfont_cyan_16"
 					text = "faction"
-					maxWidth = 173
+					maxWidth = 33550336
 					maxHeight = 20
 					fixedsize = yes
 					format = left
@@ -86,7 +229,7 @@ guiTypes = {
 				position = { x = 245 y = 92 }
 				font = "smartfont_cyan_16"
 				text = "Rudolf Kittler"
-				maxWidth = 173
+				maxWidth = 33550336
 				maxHeight = 20
 				format = left
 				fixedsize = yes
@@ -178,7 +321,7 @@ guiTypes = {
 						position = { x = -13 y = -8 }
 						font = "smartfont_cyan_18"
 						text = "party"
-						maxWidth = 245
+						maxWidth = 33550336
 						maxHeight = 20
 						fixedsize = yes
 					}
@@ -665,132 +808,6 @@ guiTypes = {
 				clicksound = click_close
 			}
 
-		}
-
-		iconType ={
-			name ="production_header_bg"
-			spriteType = "GFX_header_bg"
-			position = { x= 5 y = 07 }
-			Orientation = "UPPER_LEFT"
-		}
-
-				containerWindowType = {
-			name = "player_info_box"
-			position = { x = 9999 y = 9999 }
-			size = { width = 1 height = 1 }
-		}
-		
-		iconType = {
-		name = "custom_diplo_topbar_bg"
-		spriteType = "GFX_generic_text_bg_203"
-		position = { x = 350 y = 8 }
-		Orientation = "UPPER_LEFT"
-	}
-			containerWindowType = {
-				name = "opinion_info"
-				position = { x = 341 y = 51 } #position = { x = 425 y = 5 }
-				size = { width = 100 height = 60 }
-				clipping = no
-
-				background = {
-					name = "Background"
-					spriteType ="GFX_diplo_opinion_bg"
-					position = { x = 33000 y = -4 }
-				}
-
-				iconType = {
-					name = "our_opinion_left_flag"
-					quadTextureSprite ="GFX_flag_small"
-					position = { x = 13 y = -40 }
-					alwaystransparent = yes
-				}
-
-				instantTextboxType = {
-					name = "our_opinion_value"
-					position = { x = 10 y = -21 }
-					font = "hoi_16mbs"
-					text = "+50"
-					maxWidth = 30
-					maxHeight = 20
-					format = center
-				}
-
-				iconType = {
-					name = "their_opinion_left_flag"
-					quadTextureSprite ="GFX_flag_small"
-					position = { x = 47 y = -32 }
-					alwaystransparent = yes
-				}
-
-				instantTextboxType = {
-					name = "their_opinion_value"
-					position = { x = 43 y = -43 }
-					font = "hoi_16mbs"
-					text = "-100"
-					maxWidth = 30
-					maxHeight = 20
-					format = center
-				}
-			}
-
-			iconType =
-			{
-				name ="stability_bg"
-				spriteType = "GFX_diplo_unity_bg"
-				position = { x= 44700 y = 47 } #position = { x= 370 y = 1 }
-			}
-
-			iconType =
-			{
-				name ="stability_icon"
-				spriteType = "GFX_stability_icon"
-				position = { x= 450 y = 12 } #position = { x= 378 y = 9 }
-			}
-
-			instantTextboxType = {
-				name = "stability_value"
-				position = { x = 442 y = 30 } #position = { x = 369 y = 42 }
-				font = "hoi_16mbs"
-				text = "100%"
-				maxWidth = 44
-				maxHeight = 20
-				format = center
-			}
-
-			iconType =
-			{
-				name ="war_support_bg"
-				spriteType = "GFX_diplo_unity_bg"
-				position = { x= 44700 y = 47 } #position = { x= 414 y = 1 }
-			}
-
-			iconType =
-			{
-				name ="war_support_icon"
-				spriteType = "GFX_war_support_icon"
-				position = { x= 415 y = 13 } #position = { x= 421 y = 9 }
-			}
-
-			instantTextboxType = {
-				name = "war_support_value"
-				position = { x = 407 y = 30 } #osition = { x = 414 y = 42 }
-				font = "hoi_16mbs"
-				text = "100%"
-				maxWidth = 44
-				maxHeight = 20
-				format = center
-			}
-
-		instantTextboxType = {
-			name = "diplomacy_title"
-			position = { x = 45 y = 12 }
-			textureFile = ""
-			font = "BIZUDP_28_border"
-			borderSize = {x = 0 y = 0}
-			text = "DIPLOMACY_DIPLOMACY"
-			maxWidth = 240
-			maxHeight = 20
-			format = left
 		}
 
 		containerWindowType = {

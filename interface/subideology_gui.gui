@@ -11,7 +11,7 @@ guiTypes = {
 			position = { x = -13 y = 20 }
 			font = "smartfont_cyan_18"
 			text = "[?country_leader.GetIdeologyGroup]"
-			maxWidth = 245
+			maxWidth = 33550336
 			maxHeight = 20
 			alwaystransparent = yes
 		}

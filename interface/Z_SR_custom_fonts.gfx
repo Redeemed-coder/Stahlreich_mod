@@ -52,6 +52,11 @@ bitmapfonts = {
         name = "smartfont_cyan_15"
         fontfiles = { "gfx/fonts/hoi_16mbs" }
         color = 0xffa4fcff
+		textcolors = {
+			G = { 164 255 177 }
+			R = { 255 164 164 }
+			Y = { 255 245 164 }
+        }
     }
     bitmapfont_override = {
         name = "smartfont_cyan_15"
