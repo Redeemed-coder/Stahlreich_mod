@@ -1,0 +1,27 @@
+
+state={
+	id=1129
+	name="STATE_1129"
+
+	history={
+		owner = UBR
+		add_core_of = UBR
+		add_core_of = EST
+		buildings = {
+			infrastructure = 3 #was: 5
+			4640 = {
+				naval_base = 1
+
+			}
+
+		}
+
+	}
+
+	provinces={
+		13478 
+	}
+	manpower=150560
+	buildings_max_level_factor=1.000
+	state_category=rural
+}

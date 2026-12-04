@@ -1,0 +1,25 @@
+state={
+	id = 1133
+	name="STATE_1133"
+
+	history={
+		owner = VAC
+		victory_points = {
+			13473 1 
+		}
+		buildings = {
+			infrastructure = 1
+
+		}
+		add_core_of = VAC
+	}
+
+	provinces={
+		13473 
+	}
+	manpower=50
+	buildings_max_level_factor=1.000
+	state_category=enclave
+	local_supplies=0.000
+}
+

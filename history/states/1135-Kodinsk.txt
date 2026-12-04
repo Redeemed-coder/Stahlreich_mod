@@ -1,0 +1,24 @@
+state = {
+	id=1135
+	name="STATE_1135"
+	manpower = 117195
+	
+	state_category = wasteland
+
+	history = {
+
+		owner = SDR
+		add_core_of = SDR
+
+		buildings = {
+			infrastructure = 1
+		}
+
+	}
+
+	provinces={
+		4687 4785 4831 7707 10544 12555 12615 12655 
+	}
+
+	local_supplies = 5.0 
+}

@@ -1,0 +1,25 @@
+
+state={
+	id=1130
+	name="STATE_1130"
+
+	history={
+		owner = UBR
+		add_core_of = UBR
+		add_core_of = EST
+		buildings = {
+			infrastructure = 3 #was: 5
+
+		}
+
+	}
+
+	provinces={
+		13477 
+	}
+	manpower=225840
+	buildings_max_level_factor=1.000
+	local_supplies=0.0 
+	state_category=rural
+}
+

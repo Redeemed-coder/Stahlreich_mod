@@ -391,3 +391,8 @@ TNE = "countries/Ternate.txt"
 BOU = "countries/Bougainville.txt"
 VAN = "countries/Vanuatu.txt"
 CPS = "countries/Champasak.txt"
+SNM = "countries/San Marino.txt"
+
+VAC = "countries/Vatican.txt"
+
+SDR = "countries/SDFR.txt"

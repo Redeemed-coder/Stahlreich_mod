@@ -1,0 +1,25 @@
+
+state={
+	id=567
+	name="STATE_567" # Bratsk
+	manpower = 410183
+	state_category = rural
+	
+	resources={
+		aluminium=26 # was: 34
+	}
+
+	history={
+		owner = SDR
+		buildings = {
+			infrastructure = 2
+		}
+		add_core_of = SDR
+	}
+
+	provinces={
+		1876 7713 7841 7876 10570 12523 10562 1813 4750 7769 1803 7802 1837 4842 1697 7863
+	}
+
+	local_supplies=0.0 
+}

@@ -1389,3 +1389,17 @@ GIB = {
 	color = rgb { 88 105 125 }
 	color_ui = rgb { 146 176 209 }
 }
+SNM = {
+	color = rgb { 105 155 182 }
+	color_ui = rgb { 105 155 182 }
+}
+
+VAC = {
+	color = rgb { 182 172 105 }
+	color_ui = rgb { 182 172 105 }
+}
+
+SDR = {
+	color = rgb { 41 83 70 }
+	color_ui = rgb { 41 83 70 }
+}

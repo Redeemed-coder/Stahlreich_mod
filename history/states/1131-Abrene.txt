@@ -1,0 +1,31 @@
+
+state={
+	id=1131
+	name="STATE_1131"
+
+	history={
+		owner = UBR
+		add_core_of = UBR
+		add_core_of = LAT
+
+		buildings = {
+			infrastructure = 2
+			arms_factory = 1
+			industrial_complex = 1
+			air_base = 3
+			310 = {
+				bunker = 2
+
+			}
+
+		}
+
+	}
+
+	provinces={
+		13475 13476 
+	}
+	manpower=600250
+	buildings_max_level_factor=1.000
+	state_category=town
+}
