@@ -2,7 +2,7 @@
 state = {
 	id=1138
 	name="STATE_1138"
-	manpower = 407866
+	manpower = 60000
 	
 	state_category = pastoral
 
@@ -13,7 +13,6 @@ state = {
 		}
 		buildings = {
 			infrastructure = 1
-			air_base = 1
 		}
 		add_core_of = AMR
 	}

@@ -1,13 +1,10 @@
 state={
 	id=1113
 	name="STATE_1113"
-	manpower=180000
+	manpower=100000
 	state_category=rural
 
-	resources={
-		chromium=6 # リン鉱石・臭素・死海周辺の化学鉱物資源の代替
-		oil=2      # ゾハール等の小規模ガス・油田を表現
-	}
+	
 
 	history={
 		owner = ISR # 1948年以前なら ENG、パレスチナ側なら PAL に変更
@@ -16,9 +13,6 @@ state={
 
 		buildings = {
 			infrastructure = 2
-			industrial_complex = 1
-			air_base = 2 # ネゲヴ砂漠内の空軍基地群（ハツェリム、ネバティム等）
-			# nuclear_reactor = 1 # ディモナ原子炉を再現したい場合はコメントアウトを解除
 		}
 
 		victory_points = {

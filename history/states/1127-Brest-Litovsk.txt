@@ -6,10 +6,10 @@ state={
 		owner = UKR
 		buildings = {
 			infrastructure = 2
-
+			industrial_complex = 1
 		}
 		victory_points = {
-			3392 1
+			3392 3
 		}
 		add_core_of = UKR
 	}
@@ -17,7 +17,7 @@ state={
 	provinces={
 		3256 3392 6415 6546 9520 11528 
 	}
-	manpower=1232200
+	manpower=500000
 	buildings_max_level_factor=1.000
 	state_category=rural
 

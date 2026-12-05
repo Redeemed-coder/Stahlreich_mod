@@ -2,11 +2,9 @@ state={
 	id=1117
 	name="STATE_1117"
 	manpower=160000 # 1962年時点の沿岸南部地域人口（現代設定にする場合は 650000 程度）
-	state_category=town
+	state_category=rural
 
-	resources={
-		oil=2 # アシュケロン〜エイラート間の石油パイプライン・貯蔵ターミナルの戦略価値を表現
-	}
+	
 
 	history={
 		owner = ISR # 1948年以前なら ENG、パレスチナ側なら PAL に変更
@@ -14,11 +12,7 @@ state={
 		add_core_of = PAL
 
 		buildings = {
-			infrastructure = 4
-			industrial_complex = 1
-			4088 = {
-				naval_base = 3 # アシュドッド／アシュケロン港（イスラエル南部の主要貿易・補給港）
-			}
+			infrastructure = 3
 		}
 
 		victory_points = {

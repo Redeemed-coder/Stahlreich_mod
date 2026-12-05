@@ -1,0 +1,25 @@
+state = {
+	id = 1155
+	name = "STATE_1155"
+	manpower = 35000 # 1959 census baseline adjusted to the mod state's wider area
+	state_category = rural
+
+	history = {
+		owner = NZN
+		add_core_of = NZN
+		victory_points = {
+			11239 3 # Yuryevets
+		}
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 1
+		}
+	}
+
+	provinces = {
+		3347 6358 9033 9159 9257 11134 11239 11252
+	}
+
+	buildings_max_level_factor = 1.0
+	local_supplies = 0.0
+}

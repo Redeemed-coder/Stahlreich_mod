@@ -1,9 +1,9 @@
 state={
 	id=1109
 	name="STATE_1109"
-	manpower = 2598027
+	manpower = 2000
 	
-	state_category = rural
+	state_category = wasteland
 
 	history={
 		owner = CHI

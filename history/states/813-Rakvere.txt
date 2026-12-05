@@ -8,7 +8,7 @@ state={
 		add_core_of = UBR
 		add_core_of = EST
 		victory_points = {
-			4640 1 #Narva
+			4640 3 #Narva
 		}
 		victory_points = {
 			11127 1 #Rakvere

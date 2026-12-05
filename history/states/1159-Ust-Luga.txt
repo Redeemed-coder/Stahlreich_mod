@@ -1,0 +1,20 @@
+state = {
+	id = 1159
+	name = "STATE_1159"
+	manpower = 1700 # 1962 estimate for the Ust-Luga settlements
+	state_category = rural
+
+	history = {
+		owner = PLS
+		add_core_of = PLS
+		buildings = {
+			infrastructure = 1
+		}
+	}
+
+	provinces = {
+		104 126
+	}
+
+	local_supplies = 0.0
+}

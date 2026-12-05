@@ -1,13 +1,14 @@
 state = {
 	id=1126
 	name="STATE_1126"
-	manpower = 6144743
-	resources = {
-		steel = 35  #was 18 #was 30 was: 54
-		coal = 60 # initial distribution / 660 total
-	}
+	manpower = 5400000
+	
 
 	state_category = megalopolis #was metropolis, 2 slots diff
+	resources = {
+		coal = 35
+	}
+
 	
 	history = {
 
@@ -30,9 +31,9 @@ state = {
 
 		buildings = {
 			infrastructure = 4
-			arms_factory = 3
-			industrial_complex = 4 #WAS 2
-			air_base = 3
+			industrial_complex = 6
+			arms_factory = 4
+			air_base = 2
 		}
 	
 		set_demilitarized_zone = yes

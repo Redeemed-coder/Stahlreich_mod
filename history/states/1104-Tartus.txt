@@ -2,7 +2,7 @@
 state={
 	id=1104
 	name="STATE_1104"
-	manpower = 547797
+	manpower = 130000
 	
 	state_category = rural
 
@@ -11,12 +11,17 @@ state={
 
 		buildings = {
 			infrastructure = 2
-			air_base = 1
 		}
 		add_core_of = SNS	
 		add_core_of = SYR	
 
+	
+		victory_points = {
+			10087 2
+		}
 	}
+
+	
 
 
 	provinces={

@@ -1,10 +1,26 @@
-state={
-	id=1153
-	name="STATE_1153"
-	provinces={
-		282 3315 6224 6383 9305 9381 9390 11263 11286 11354 11356 11387 
+state = {
+	id = 1153
+	name = "STATE_1153"
+	manpower = 20000 # approximate population for the Kuzhener area around 1962
+	state_category = rural
+
+	history = {
+		owner = TAT
+		add_core_of = TAT
+		buildings = {
+			infrastructure = 1
+		}
+	
+		victory_points = {
+			282 1
+		}
 	}
-	manpower=0
-	buildings_max_level_factor=1
-	local_supplies=0
+
+	
+
+	provinces = {
+		282 3315 6224 6383 9305 9381 9390 11263 11286 11354 11356 11387
+	}
+
+	local_supplies = 0.0
 }

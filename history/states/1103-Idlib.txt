@@ -2,7 +2,7 @@
 state={
 	id=1103
 	name="STATE_1103"
-	manpower = 547797
+	manpower = 250000
 	
 	state_category = rural
 
@@ -10,13 +10,18 @@ state={
 		owner = SNS
 
 		buildings = {
-			infrastructure = 2
-			air_base = 1
+			infrastructure = 1
 		}
 		add_core_of = SNS
 		add_core_of = SYR	
 
+	
+		victory_points = {
+			13437 2
+		}
 	}
+
+	
 
 
 	provinces={

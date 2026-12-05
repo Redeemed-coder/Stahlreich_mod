@@ -1,7 +1,7 @@
 state = {
 	id=1134
 	name="STATE_1134"
-	manpower = 18744
+	manpower = 5000
 	
 	state_category = wasteland
 
@@ -11,7 +11,7 @@ state = {
 		add_core_of = LBA
 
 		buildings = {
-			infrastructure = 0
+			infrastructure = 1
 		}
 		
 	}

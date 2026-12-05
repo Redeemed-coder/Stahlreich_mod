@@ -2,23 +2,24 @@
 state={
 	id=1086
 	name="STATE_1086"
-	manpower = 101430
+	manpower = 300000
 	
 	state_category = town
-	
-	resources={
-		oil=4 # was: 6
+	resources = {
+		coal = 10
 	}
+
+	
+	
 
 	history={
 		owner = UKR
 		victory_points = {
-			453 5 
+			453 3 
 		}
 		buildings = {
-			infrastructure = 3 #was: 5
-			industrial_complex = 2
-			air_base = 2
+			infrastructure = 2
+			industrial_complex = 1
 		}
 		add_core_of = UKR
 	}

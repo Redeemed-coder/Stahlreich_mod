@@ -6,16 +6,21 @@ state={
 		owner = GER
 		buildings = {
 			infrastructure = 3
-			industrial_complex = 1
-
+			industrial_complex = 2
 		}
 		add_core_of = GER
+	
+		victory_points = {
+			9412 3
+		}
 	}
+
+	
 
 	provinces={
 		9412 13205 
 	}
-	manpower=1020000
+	manpower=170000
 	buildings_max_level_factor=1.000
 	state_category=town
 	local_supplies=0.000

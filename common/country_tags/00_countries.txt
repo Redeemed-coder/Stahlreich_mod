@@ -420,3 +420,19 @@ VOR = "countries/Vorkuta.txt"
 NZN = "countries/Nizhnij Novgorod.txt"
 
 SMR = "countries/Samara.txt"
+
+FRR = "countries/Free Russia.txt"
+
+KRY = "countries/Krichev.txt"
+
+STA = "countries/Stary Oskol.txt"
+
+PSS = "countries/passionarnost.txt"
+
+DVG = "countries/Don Volga.txt"
+
+STL = "countries/Stalingrad.txt"
+
+LKT = "countries/Lokot.txt"
+
+PLS = "countries/Pleskau.txt"

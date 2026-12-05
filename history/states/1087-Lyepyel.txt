@@ -1,7 +1,7 @@
 state={
 	id=1087
 	name="STATE_1087"
-	manpower =  16900
+	manpower =  60000
 	
 	state_category = rural
 
@@ -11,8 +11,7 @@ state={
 			6220 1
 		}
 		buildings = {
-			infrastructure = 3 #was: 5
-			air_base = 5
+			infrastructure = 2
 		}
 		add_core_of = BLR
 	}

@@ -1,0 +1,31 @@
+state = {
+	id = 240
+	name = "STATE_240"
+	manpower = 1230000 # approximate 1962 population, based on the 1959 census
+	state_category = rural
+	resources = {
+		steel = 8 # Iron ore extraction in the Kursk Magnetic Anomaly began in 1959
+	}
+
+	history = {
+		owner = STA
+		add_core_of = STA
+		victory_points = {
+			9449 1 # Belgorod
+		}
+		victory_points = {
+			534 3 # Stary Oskol
+		}
+
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 1
+		}
+	}
+
+	provinces = {
+		473 534 3492 6432 6481 6517 6577 9424 9449 9489 9518 11439 11500
+	}
+
+	local_supplies = 0.0
+}

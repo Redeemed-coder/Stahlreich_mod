@@ -9,7 +9,7 @@ ENG = {
 	color_ui = rgb { 255 73 121 }
 }
 SOV = {
-	color = rgb { 110 110 110 }
+	color = rgb { 130 41 48 }
 	color_ui = rgb { 163 17 31 }
 }
 SWE = {
@@ -898,7 +898,7 @@ NEN = {
 	color_ui = rgb { 102 255 102 }
 }
 KOM = {
-	color = rgb { 0 230 184 }
+	color = rgb { 33 99 72 }
 	color_ui = rgb { 0 128 102 }
 }
 ABK = {
@@ -1202,7 +1202,7 @@ RAA = {
 	color_ui = rgb { 122 145 93 }
 }
 DON = {
-	color = rgb { 255 170 0 }
+	color = rgb { 174 155 64 }
 	color_ui = rgb { 179 119 0 }
 }
 KUB = {
@@ -1457,4 +1457,44 @@ NZN = {
 SMR = {
 	color = rgb { 18 12 12 }
 	color_ui = rgb { 18 12 12 }
+}
+
+FRR = {
+	color = rgb { 122 47 68 }
+	color_ui = rgb { 122 47 68 }
+}
+
+KRY = {
+	color = rgb { 19 19 19 }
+	color_ui = rgb { 19 19 19 }
+}
+
+STA = {
+	color = rgb { 42 37 37 }
+	color_ui = rgb { 42 37 37 }
+}
+
+PSS = {
+	color = rgb { 54 50 50 }
+	color_ui = rgb { 54 50 50 }
+}
+
+DVG = {
+	color = rgb { 160 76 47 }
+	color_ui = rgb { 160 76 47 }
+}
+
+STL = {
+	color = rgb { 16 14 14 }
+	color_ui = rgb { 16 14 14 }
+}
+
+LKT = {
+	color = rgb { 66 52 52 }
+	color_ui = rgb { 66 52 52 }
+}
+
+PLS = {
+	color = rgb { 67 67 67 }
+	color_ui = rgb { 67 67 67 }
 }

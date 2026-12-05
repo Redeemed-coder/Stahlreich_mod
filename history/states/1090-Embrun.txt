@@ -2,9 +2,9 @@ state = {
 	id=1090
 	name="STATE_1090"
 
-	state_category = town
+	state_category = rural
 
-	manpower = 132117
+	manpower = 100000
 
 	history = {
 
@@ -13,7 +13,6 @@ state = {
 
 		buildings = {
 			infrastructure = 2
-
 		}
 
 	}

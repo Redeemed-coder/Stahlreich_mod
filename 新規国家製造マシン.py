@@ -12,17 +12,17 @@ FORCE_OVERWRITE = True
 
 # ▼ 4. 【ここを書き換えて実行】作成・更新したい国家のデータ
 NEW_COUNTRY = {
-    "tag": "SMR",                          # 3文字の国家タグ（大文字）
-    "file_name": "Samara",             # ファイル名・内部英語名（半角英数字・スペース可）
-    "color": (18, 12, 12),              # RGBカラー (R, G, B)
+    "tag": "PLS",                          # 3文字の国家タグ（大文字）
+    "file_name": "Pleskau",             # ファイル名・内部英語名（半角英数字・スペース可）
+    "color": (67, 67, 67),              # RGBカラー (R, G, B)
     "graphical_culture": "western_european_gfx",
     "graphical_culture_2d": "western_european_2d",
-    "capital_state": 251,                 # 首都にするステートID（不要なら None）
-    "ruling_party": "radical_socialism",             # 初期与党 (democratic / fascism / communism / neutrality)
+    "capital_state": 209,                 # 首都にするステートID（不要なら None）
+    "ruling_party": "despotism",             # 初期与党 (democratic / fascism / communism / neutrality)
     
     # 日本語ローカライゼーション用
-    "name_jp": "サマラ自由地区",
-    "adj_jp": "サマラ",
+    "name_jp": "プレスカウ作戦地帯",
+    "adj_jp": "プレスカウ",
 }
 
 TAG_FILE_REL = os.path.join("common", "country_tags", "00_countries.txt")

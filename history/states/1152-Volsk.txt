@@ -1,14 +1,14 @@
 state={
 	id=1152
 	name="STATE_1152"
-	manpower = 1226088
+	manpower = 350000
 	
-	state_category = town
+	state_category = rural
 
 	history={
 		owner = SMR
 		buildings = {
-			infrastructure = 3 #was: 6
+			infrastructure = 2
 			industrial_complex = 1
 		}
 		victory_points = {

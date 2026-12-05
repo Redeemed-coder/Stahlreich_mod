@@ -1,0 +1,21 @@
+state = {
+	id = 1157
+	name = "STATE_1157"
+	manpower = 28000 # 1962 estimate including Dno's rural surroundings
+	state_category = rural
+
+	history = {
+		owner = SOV
+		add_core_of = SOV
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 1
+		}
+	}
+
+	provinces = {
+		95 3053 9319 11304
+	}
+
+	local_supplies = 0.0
+}

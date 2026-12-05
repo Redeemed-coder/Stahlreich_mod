@@ -2,7 +2,7 @@
 state={
 	id=1108
 	name="STATE_1108" 
-	manpower = 4524236 #3887000
+	manpower = 4600000 #3887000
 	
 	state_category = city
 
@@ -14,8 +14,9 @@ state={
 			3456 25 
 		}
 		buildings = {
-			infrastructure = 2 #was: 5
-			industrial_complex = 1
+			infrastructure = 2
+			industrial_complex = 2
+			arms_factory = 1
 			3456 = {
 				naval_base = 4
 			}

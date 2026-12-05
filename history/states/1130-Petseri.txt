@@ -8,16 +8,21 @@ state={
 		add_core_of = UBR
 		add_core_of = EST
 		buildings = {
-			infrastructure = 3 #was: 5
-
+			infrastructure = 1
 		}
 
+	
+		victory_points = {
+			13477 1
+		}
 	}
+
+	
 
 	provinces={
 		13477 
 	}
-	manpower=225840
+	manpower=25000
 	buildings_max_level_factor=1.000
 	local_supplies=0.0 
 	state_category=rural

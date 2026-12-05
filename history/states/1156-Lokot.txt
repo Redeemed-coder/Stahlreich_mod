@@ -1,0 +1,24 @@
+state = {
+	id = 1156
+	name = "STATE_1156"
+	manpower = 35000 # 1962 estimate for the wider Lokot area
+	state_category = rural
+
+	history = {
+		owner = LKT
+		victory_points = {
+			6386 1
+		}
+		add_core_of = LKT
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 1
+		}
+	}
+
+	provinces = {
+		6254 6304 6330 6355 6386
+	}
+
+	local_supplies = 0.0
+}

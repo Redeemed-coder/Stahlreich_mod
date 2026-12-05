@@ -2,13 +2,13 @@
 state = {
 	id=1139
 	name="STATE_1139"
-	manpower = 45484
+	manpower = 5000
 	
 	state_category = pastoral
 
 	history = {
 		victory_points = {
-			7689 5
+			7689 1
 		}
 		owner = NNT
 		buildings = {

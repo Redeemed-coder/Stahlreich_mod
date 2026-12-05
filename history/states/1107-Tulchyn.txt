@@ -1,9 +1,9 @@
 state = {
 	id=1107
 	name="STATE_1107"
-	manpower = 14446
+	manpower = 95000
 
-	state_category = large_town
+	state_category = rural
 
 	history = {
 		victory_points = {
@@ -14,8 +14,7 @@ state = {
 		add_core_of = UKR
 		add_claim_by = ROM
 		buildings = {
-			infrastructure = 3 #was: 5
-			air_base = 3
+			infrastructure = 2
 		}
 	}
 

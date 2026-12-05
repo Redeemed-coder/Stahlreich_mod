@@ -1,0 +1,22 @@
+state = {
+	id = 1158
+	name = "STATE_1158"
+	manpower = 45000 # 1962 estimate for Ostrov and its rural district
+	state_category = rural
+
+	history = {
+		owner = PLS
+		add_core_of = PLS
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 1
+			air_base = 1
+		}
+	}
+
+	provinces = {
+		3333 6242 9353 9386 11259
+	}
+
+	local_supplies = 0.0
+}

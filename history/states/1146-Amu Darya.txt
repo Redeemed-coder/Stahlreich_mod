@@ -9,7 +9,6 @@ state = {
 		buildings = {
 			infrastructure = 1
 			industrial_complex = 1
-
 		}
 		
 		add_core_of = SOV
@@ -20,9 +19,13 @@ state = {
 	provinces={
 		756 1632 9605 
 	}
-	manpower = 931458
+	manpower = 500000
 	buildings_max_level_factor = 1.000
-	state_category = pastoral
+	state_category = rural
+	resources = {
+		oil = 4
+	}
+
 
 	local_supplies = 4.0 
 	

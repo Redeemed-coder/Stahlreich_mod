@@ -2,9 +2,9 @@
 state={
 	id=1096
 	name="STATE_1096"
-	manpower = 547797
+	manpower = 550000
 	
-	state_category = rural
+	state_category = large_city
 
 	history={
 		owner = SYR
@@ -15,9 +15,9 @@ state={
 		}
 		add_core_of = SYR	
 		add_core_of = SNS	
-
-
 	}
+
+	
 
 
 	provinces={

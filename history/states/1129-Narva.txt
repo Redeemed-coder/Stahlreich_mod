@@ -8,20 +8,18 @@ state={
 		add_core_of = UBR
 		add_core_of = EST
 		buildings = {
-			infrastructure = 3 #was: 5
-			4640 = {
-				naval_base = 1
-
-			}
-
+			infrastructure = 2
+			industrial_complex = 1
 		}
 
 	}
 
+	
+
 	provinces={
 		13478 
 	}
-	manpower=150560
+	manpower=50000
 	buildings_max_level_factor=1.000
-	state_category=rural
+	state_category=town
 }
