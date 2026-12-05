@@ -4,15 +4,15 @@ state = {
 
 	history = {
 	
-		owner = SOV
+		owner = UZB
 		
 		buildings = {
 			infrastructure = 1
 			industrial_complex = 1
 		}
 		
-		add_core_of = SOV
-		add_core_of = TMS
+		add_core_of = UZB
+		add_claim_by = TMS
 
 	}
 

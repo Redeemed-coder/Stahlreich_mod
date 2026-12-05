@@ -1506,3 +1506,23 @@ CAD = {
 	color = rgb { 138 60 60 }
 	color_ui = rgb { 138 60 60 }
 }
+TMS = {
+	color = rgb { 178 67 44 }
+	color_ui = rgb { 138 60 60 }
+}
+KKP = {
+	color = rgb { 107 111 135 }
+	color_ui = rgb { 138 60 60 }
+}
+UZB = {
+	color = rgb { 137 36 37 }
+	color_ui = rgb { 138 60 60 }
+}
+TAJ = {
+	color = rgb { 14 85 68 }
+	color_ui = rgb { 138 60 60 }
+}
+KYR = {
+	color = rgb { 180 180 180 }
+	color_ui = rgb { 138 60 60 }
+}
