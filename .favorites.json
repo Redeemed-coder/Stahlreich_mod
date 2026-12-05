@@ -1,0 +1,38 @@
+[
+    {
+        "type": "File",
+        "name": "c:\\Document\\Paradox Interactive\\Hearts of Iron IV\\mod\\Stahlreich_mod\\common\\countries\\colors.txt",
+        "parent_id": null,
+        "fsPath": "c:\\Document\\Paradox Interactive\\Hearts of Iron IV\\mod\\Stahlreich_mod\\common\\countries\\colors.txt",
+        "workspaceRoot": null,
+        "workspacePath": null,
+        "id": "ynaA7fL3MSHBKZwl"
+    },
+    {
+        "type": "File",
+        "name": "c:\\Document\\Paradox Interactive\\Hearts of Iron IV\\mod\\Stahlreich_mod\\localisation\\japanese\\victory_points_l_japanese.yml",
+        "parent_id": null,
+        "fsPath": "c:\\Document\\Paradox Interactive\\Hearts of Iron IV\\mod\\Stahlreich_mod\\localisation\\japanese\\victory_points_l_japanese.yml",
+        "workspaceRoot": null,
+        "workspacePath": null,
+        "id": "wGcoO4trBx6Yahdy"
+    },
+    {
+        "type": "File",
+        "name": "c:\\Document\\Paradox Interactive\\Hearts of Iron IV\\mod\\Stahlreich_mod\\localisation\\japanese\\state_names_l_japanese.yml",
+        "parent_id": null,
+        "fsPath": "c:\\Document\\Paradox Interactive\\Hearts of Iron IV\\mod\\Stahlreich_mod\\localisation\\japanese\\state_names_l_japanese.yml",
+        "workspaceRoot": null,
+        "workspacePath": null,
+        "id": "MyqP8kWrva4Nl5m1"
+    },
+    {
+        "type": "File",
+        "name": "c:\\Document\\Paradox Interactive\\Hearts of Iron IV\\mod\\Stahlreich_mod\\localisation\\japanese\\countries_l_japanese.yml",
+        "parent_id": null,
+        "fsPath": "c:\\Document\\Paradox Interactive\\Hearts of Iron IV\\mod\\Stahlreich_mod\\localisation\\japanese\\countries_l_japanese.yml",
+        "workspaceRoot": null,
+        "workspacePath": null,
+        "id": "aX4lUfDgnekzTSpB"
+    }
+]

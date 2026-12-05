@@ -3,12 +3,11 @@ state={
 	name="STATE_1145"
 
 	history={
-		owner = SOV
+		owner = KAZ
 		add_core_of = KAZ
 		buildings = {
 			infrastructure = 1
 		}
-		add_core_of = SOV
 
 	}
 
