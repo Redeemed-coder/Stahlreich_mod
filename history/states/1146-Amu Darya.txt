@@ -1,0 +1,29 @@
+state = {
+	id=1146
+	name="STATE_1146"
+
+	history = {
+	
+		owner = SOV
+		
+		buildings = {
+			infrastructure = 1
+			industrial_complex = 1
+
+		}
+		
+		add_core_of = SOV
+		add_core_of = TMS
+
+	}
+
+	provinces={
+		756 1632 9605 
+	}
+	manpower = 931458
+	buildings_max_level_factor = 1.000
+	state_category = pastoral
+
+	local_supplies = 4.0 
+	
+}

@@ -9,7 +9,7 @@ ENG = {
 	color_ui = rgb { 255 73 121 }
 }
 SOV = {
-	color = rgb { 30 30 30 }
+	color = rgb { 110 110 110 }
 	color_ui = rgb { 163 17 31 }
 }
 SWE = {
@@ -846,7 +846,7 @@ CRI = {
 	color_ui = rgb { 204 0 0 }
 }
 TAT = {
-	color = rgb { 255 51 0 }
+	color = rgb { 122 173 173 }
 	color_ui = rgb { 179 36 0 }
 }
 CIN = {
@@ -870,7 +870,7 @@ CKK = {
 	color_ui = rgb { 128 128 0 }
 }
 YAK = {
-	color = rgb { 0 255 255 }
+	color = rgb { 107 123 114 }
 	color_ui = rgb { 0 179 179 }
 }
 VLA = {
@@ -918,7 +918,7 @@ VGE = {
 	color_ui = rgb { 89 89 89 }
 }
 BSK = {
-	color = rgb { 51 204 51 }
+	color = rgb { 133 146 94 }
 	color_ui = rgb { 36 143 36 }
 }
 BUK = {
@@ -1393,13 +1393,68 @@ SNM = {
 	color = rgb { 105 155 182 }
 	color_ui = rgb { 105 155 182 }
 }
-
 VAC = {
 	color = rgb { 182 172 105 }
 	color_ui = rgb { 182 172 105 }
 }
-
 SDR = {
 	color = rgb { 41 83 70 }
 	color_ui = rgb { 41 83 70 }
+}
+IRK = {
+	color = rgb { 96 36 37 }
+	color_ui = rgb { 96 36 37 }
+}
+AMR = {
+	color = rgb { 156 151 140 }
+	color_ui = rgb { 156 151 140 }
+}
+OMS = {
+	color = rgb { 99 27 29 }
+	color_ui = rgb { 99 27 29 }
+}
+
+SVE = {
+	color = rgb { 155 11 11 }
+	color_ui = rgb { 155 11 11 }
+}
+
+NNT = {
+	color = rgb { 58 95 134 }
+	color_ui = rgb { 58 95 134 }
+}
+
+OHO = {
+	color = rgb { 156 137 130 }
+	color_ui = rgb { 156 137 130 }
+}
+
+ZZZ = {
+	color = rgb { 87 87 87 }
+	color_ui = rgb { 87 87 87 }
+}
+
+PRM = {
+	color = rgb { 8 47 23 }
+	color_ui = rgb { 8 47 23 }
+}
+
+URL = {
+	color = rgb { 37 63 49 }
+	color_ui = rgb { 37 63 49 }
+}
+
+VOR = {
+	color = rgb { 61 43 43 }
+	color_ui = rgb { 61 43 43 }
+}
+
+NZN = {
+	color = rgb { 128 129 111 }
+	color_ui = rgb { 128 129 111 }
+}
+
+SMR = {
+	color = rgb { 18 12 12 }
+	color_ui = rgb { 18 12 12 }
 }

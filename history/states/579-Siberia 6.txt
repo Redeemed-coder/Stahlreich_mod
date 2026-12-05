@@ -10,16 +10,15 @@ state = {
 		victory_points = {
 			1684 1
 		}
-		owner = SOV
+		owner = NNT
 		buildings = {
 			infrastructure = 1
 		}
-		add_core_of = SOV
-		add_core_of = YAM
+		add_core_of = NNT
 	}
 
-	provinces = {
-		1664 1684 3169 4669 7689 7738 8461 9142 
+	provinces={
+		1664 1684 3169 4669 8461 7768 4774
 	}
 
 	local_supplies = 0.0 

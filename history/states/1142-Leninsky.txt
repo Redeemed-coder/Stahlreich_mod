@@ -1,0 +1,24 @@
+state = {
+	id=1142
+	name="STATE_1142"
+	manpower = 2115475
+	resources = {
+		aluminium = 14 # was: 20
+	}
+
+	state_category = town
+
+	history = {
+		owner = NZN
+		buildings = {
+			infrastructure = 2
+		}
+		add_core_of = NZN
+	}
+
+	provinces={
+		73 112 175 3004 3066 3103 3112 3146 3167 6089 6133 6191 9050 9065 9172 9180 9214 11051 11149 11158 
+	}
+
+	local_supplies = 0.0 
+}

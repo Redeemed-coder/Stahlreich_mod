@@ -1,0 +1,27 @@
+state={
+	id=1151
+	name="STATE_1151"
+
+	history={
+		add_core_of = KYR
+		owner = SOV
+		victory_points = {
+			10488 3
+		}
+		buildings = {
+			infrastructure = 1
+
+		}
+		add_core_of = SOV
+
+	}
+
+	provinces={
+		10488 
+	}
+	manpower = 1430000
+	buildings_max_level_factor=1.000
+	state_category=wasteland
+
+	local_supplies=0.0 
+}

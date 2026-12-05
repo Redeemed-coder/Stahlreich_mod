@@ -1,0 +1,29 @@
+
+state = {
+	id=1136
+	name="STATE_1136"
+	manpower = 1044310
+	state_category = rural
+	resources = {
+		steel=9 # was: 12
+		chromium=8 # was: 10
+	}
+
+	history = {
+		owner = AMR
+		victory_points = {
+			12556 1 
+		}
+		buildings = {
+			infrastructure = 2
+			air_base = 2
+		}
+		add_core_of = AMR
+	}
+
+	provinces={
+		1826 4675 4677 4719 4832 7725 7786 10559 10565 10574 10643 10681 12556 12622 12641 
+	}
+
+	local_supplies = 0.0 
+}

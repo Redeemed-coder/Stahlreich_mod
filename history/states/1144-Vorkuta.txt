@@ -1,0 +1,33 @@
+
+state = {
+	id=1144
+	name="STATE_1144"
+	manpower = 21795
+	
+	state_category = rural
+	
+	resources = {
+		oil = 7 # was: 8
+	}
+
+	history = {
+		victory_points = {
+			11098 2 
+		}
+		owner = VOR
+		buildings = {
+			infrastructure = 1
+			12530 = {
+				naval_base = 1
+			}
+
+		}
+		add_core_of = VOR
+	}
+
+	provinces={
+		198 6040 9205 10723 11047 11098 11119 11182 
+	}
+
+	local_supplies = 0.0 
+}

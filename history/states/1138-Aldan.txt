@@ -1,0 +1,26 @@
+
+state = {
+	id=1138
+	name="STATE_1138"
+	manpower = 407866
+	
+	state_category = pastoral
+
+	history={
+		owner = AMR
+		victory_points = {
+			1748 1
+		}
+		buildings = {
+			infrastructure = 1
+			air_base = 1
+		}
+		add_core_of = AMR
+	}
+
+	provinces={
+		1748 4752 4821 7844 7889 10608 10667 10714 12565 12694 7772 12650
+	}
+
+	local_supplies = 0.0 
+}

@@ -1,0 +1,28 @@
+
+state = {
+	id = 400
+	name = "STATE_400"
+	manpower = 2115475
+	resources = {
+		aluminium = 14 # was: 20
+	}
+
+	state_category = town
+
+	history = {
+		owner = PRM
+		buildings = {
+			infrastructure = 2
+		}
+		add_core_of = PRM
+		victory_points = {
+			6124 1
+		}
+	}
+
+	provinces={
+		31 146 272 359 3027 3139 3264 3270 3363 6124 6288 6297 9370 11087 11124 11365
+	}
+
+	local_supplies = 0.0 
+}

@@ -1,0 +1,26 @@
+state = {
+	id=1137
+	name="STATE_1137"
+	manpower = 146494
+	
+	state_category = wasteland
+
+	history = {
+
+		victory_points = {
+			4737 2 
+		}
+		owner = IRK
+		add_core_of = IRK
+		buildings = {
+			infrastructure = 1
+		}
+		
+	}
+
+	provinces={
+		1792 4737 7828 
+	}
+
+	local_supplies = 5.0 
+}

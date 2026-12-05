@@ -396,3 +396,27 @@ SNM = "countries/San Marino.txt"
 VAC = "countries/Vatican.txt"
 
 SDR = "countries/SDFR.txt"
+
+IRK = "countries/Irkutsk.txt"
+
+AMR = "countries/Amur.txt"
+
+OMS = "countries/Omsk.txt"
+
+SVE = "countries/Sverdlovsk.txt"
+
+NNT = "countries/Nenets.txt"
+
+OHO = "countries/Okhotsk.txt"
+
+ZZZ = "countries/North Siberia.txt"
+
+PRM = "countries/Perm.txt"
+
+URL = "countries/Ural.txt"
+
+VOR = "countries/Vorkuta.txt"
+
+NZN = "countries/Nizhnij Novgorod.txt"
+
+SMR = "countries/Samara.txt"

@@ -1,0 +1,25 @@
+state={
+	id=1152
+	name="STATE_1152"
+	manpower = 1226088
+	
+	state_category = town
+
+	history={
+		owner = SMR
+		buildings = {
+			infrastructure = 3 #was: 6
+			industrial_complex = 1
+		}
+		victory_points = {
+			3316 3
+		}
+		add_core_of = SMR
+	}
+
+	provinces={
+		326 3316 3343 3477 6366 
+	}
+
+	local_supplies=0.0 
+}

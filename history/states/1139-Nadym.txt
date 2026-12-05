@@ -1,0 +1,25 @@
+
+state = {
+	id=1139
+	name="STATE_1139"
+	manpower = 45484
+	
+	state_category = pastoral
+
+	history = {
+		victory_points = {
+			7689 5
+		}
+		owner = NNT
+		buildings = {
+			infrastructure = 1
+		}
+		add_core_of = NNT
+	}
+
+	provinces={
+		4715 7689 7738 7867 9142 10592 10620 12602 
+	}
+
+	local_supplies = 0.0 
+}

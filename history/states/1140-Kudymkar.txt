@@ -1,0 +1,33 @@
+state = {
+	id=1140
+	name="STATE_1140"
+	manpower = 2135879
+	state_category = rural
+	resources = {
+		aluminium = 6 # was: 10
+	}
+
+	history = {
+		owner = PRM
+		buildings = {
+			infrastructure = 3 #was: 6
+			arms_factory = 1
+
+		}
+		victory_points = {
+			9283 2 
+		}
+		add_core_of = PRM
+		1939.1.1 = {
+			buildings = {
+				arms_factory = 2
+			}
+		}
+	}
+
+	provinces={
+		123 189 390 1336 1365 3127 4326 6025 6162 6274 7346 9283 11111 11352 
+	}
+
+	local_supplies = 0.0 
+}
