@@ -1015,11 +1015,6 @@ add_ideas = {
 	complete_national_focus = JAP_crackdown_on_foreign_agents
 	complete_national_focus = JAP_strategic_offensives
 
-	declare_war_on = {
-		target = CHI
-		type = puppet_wargoal_focus
-	}
-	
 	set_technology = {
 
 		#PLACEHOLDERS for vehicles
@@ -1134,12 +1129,12 @@ add_mastery = {
 		set_technology = {
 			basic_medium_tank_chassis = 1
 		}
-		set_oob = "JAP_1939_nsb"
+		set_oob = "JAP_1936_nsb"
 		ELSE = {
 			set_technology = {
 				basic_medium_tank = 1
 			}
-			set_oob = "JAP_1939"
+			set_oob = "JAP_1936"
 		}
 	}
 	IF = {

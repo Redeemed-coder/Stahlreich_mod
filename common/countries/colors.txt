@@ -2,375 +2,375 @@
 
 GER = {
 	color = rgb { 65 65 65 }
-	color_ui = rgb { 138 155 116 }
+	color_ui = rgb { 65 65 65 }
 }
 ENG = {
 	color = rgb { 138 49 64 }
-	color_ui = rgb { 255 73 121 }
+	color_ui = rgb { 138 49 64 }
 }
 SOV = {
 	color = rgb { 130 41 48 }
-	color_ui = rgb { 163 17 31 }
+	color_ui = rgb { 130 41 48 }
 }
 SWE = {
 	color = rgb { 39 89 139 }
-	color_ui = rgb { 47 172 255 }
+	color_ui = rgb { 39 89 139 }
 }
 FRA = {
 	color = rgb { 71 99 116 }
-	color_ui = rgb { 74 147 255 }
+	color_ui = rgb { 71 99 116 }
 }
 BEL = { color 	 = rgb { 193 171 8 }
-		color_ui = rgb { 251 222 10 }
+		color_ui = rgb { 193 171 8 }
 	  }
 HOL = {	color = rgb { 78 84 86 }
-		color_ui = rgb { 255 179 96 }
+		color_ui = rgb { 78 84 86 }
 }
 CZE = {	color = rgb { 90 86 88 }
-		color_ui = rgb { 70 217 203 }
+		color_ui = rgb { 90 86 88 }
 }
 POL = {
 	color = rgb { 82 82 89 }
-	color_ui = rgb { 255 120 138 }
+	color_ui = rgb { 82 82 89 }
 }
 LIT = {
 	color = rgb { 126 125 93 }
-	color_ui = rgb { 255 255 155 }
+	color_ui = rgb { 126 125 93 }
 }
 EST = {
 	color = rgb { 50 135 175 }
-	color_ui = rgb { 99 204 254 }
+	color_ui = rgb { 50 135 175 }
 }
 LAT = {
 	color = rgb { 75 77 186 }
-	color_ui = rgb { 124 125 184 }
+	color_ui = rgb { 75 77 186 }
 }
 SPR = {
 	color = rgb { 183 165 117 }
-	color_ui = rgb { 255 255 122 }
+	color_ui = rgb { 183 165 117 }
 }
 ITA = {
 	color = rgb { 54 102 56 }
-	color_ui = rgb { 87 165 82 }
+	color_ui = rgb { 54 102 56 }
 }
 ROM = {
 	color = rgb { 205 199 132 }
-	color_ui = rgb { 255 255 120 }
+	color_ui = rgb { 205 199 132 }
 }
 SWI = {
 	color = rgb { 180 93 99 }
-	color_ui = rgb { 193 81 81 }
+	color_ui = rgb { 180 93 99 }
 }
 TUR = {
 	color = rgb { 119 46 46 }
-	color_ui = rgb { 222 247 198 }
+	color_ui = rgb { 119 46 46 }
 }
 GRE = {
 	color = rgb { 119 185 197 }
-	color_ui = rgb { 121 235 255 }
+	color_ui = rgb { 119 185 197 }
 }
 ALB = {
 	color = rgb { 88 66 50 }
-	color_ui = rgb { 194 59 133 }
+	color_ui = rgb { 88 66 50 }
 }
 NOR = {
 	color = rgb { 84 52 48 }
-	color_ui = rgb { 144 92 92 }
+	color_ui = rgb { 84 52 48 }
 }
 DEN = {
 	color = rgb { 106 57 57 }
-	color_ui = rgb { 199 151 121 }
+	color_ui = rgb { 106 57 57 }
 }
 BUL = {
 	color = rgb { 68 78 49 }
-	color_ui = rgb { 51 155 0 }
+	color_ui = rgb { 68 78 49 }
 }
 POR = {
 	color = rgb { 34 76 58 }
-	color_ui = rgb { 51 151 91 }
+	color_ui = rgb { 34 76 58 }
 }
 FIN = {
 	color = rgb { 181 195 204 }
-	color_ui = rgb { 255 255 255 }
+	color_ui = rgb { 181 195 204 }
 }
 IRE = {
 	color = rgb { 27 52 39 }
-	color_ui = rgb { 104 207 117 }
+	color_ui = rgb { 27 52 39 }
 }
 HUN = {
 	color = rgb { 127 143 116 }
-	color_ui = rgb { 255 164 127 }
+	color_ui = rgb { 127 143 116 }
 }
 AFG = {
 	color = rgb { 38 70 47 }
-	color_ui = rgb { 83 208 217 }
+	color_ui = rgb { 38 70 47 }
 }
 ARG = {
 	color = rgb { 129 167 187 }
-	color_ui = rgb { 189 204 255 }
+	color_ui = rgb { 129 167 187 }
 }
 AST = {
 	color = rgb { 27 42 97 }
-	color_ui = rgb { 74 186 126 }
+	color_ui = rgb { 27 42 97 }
 }
 BHU = {
 	color = rgb { 158 188 218 }
-	color_ui = rgb { 172 122 88 }
+	color_ui = rgb { 158 188 218 }
 }
 BOL = {
 	color = rgb { 164 152 121 }
-	color_ui = rgb { 255 234 177 }
+	color_ui = rgb { 164 152 121 }
 }
 BRA = {
 	color = rgb { 94 138 86 }
-	color_ui = rgb { 99 189 82 }
+	color_ui = rgb { 94 138 86 }
 }
 CAN = {
 	color = rgb { 99 59 59 }
-	color_ui = rgb { 155 62 51 }
+	color_ui = rgb { 99 59 59 }
 }
 CHI = {
 	color = rgb { 50 87 121 }
-	color_ui = rgb { 40 40 140 }
+	color_ui = rgb { 50 87 121 }
 }
 CHL = {
 	color = rgb { 149 96 86 }
-	color_ui = rgb { 202 131 139 }
+	color_ui = rgb { 149 96 86 }
 }
 COL = {
 	color = rgb { 210 186 127 }
-	color_ui = rgb { 255 243 118 }
+	color_ui = rgb { 210 186 127 }
 }
 COS = {
 	color = rgb { 134 104 79 }
-	color_ui = rgb { 152 128 43 }
+	color_ui = rgb { 134 104 79 }
 }
 ECU = {
 	color = rgb { 191 145 125 }
-	color_ui = rgb { 255 190 127 }
+	color_ui = rgb { 191 145 125 }
 }
 ELS = {
 	color = rgb { 137 182 197 }
-	color_ui = rgb { 198 169 248 }
+	color_ui = rgb { 137 182 197 }
 }
 ETH = {
 	color = rgb { 152 130 191 }
-	color_ui = rgb { 198 169 248 }
+	color_ui = rgb { 152 130 191 }
 }
 SOM = {
 	color = rgb { 71 108 129 }
-	color_ui = rgb { 198 169 248 }
+	color_ui = rgb { 71 108 129 }
 }
 GUA = {
 	color = rgb { 90 118 139 }
-	color_ui = rgb { 72 49 112 }
+	color_ui = rgb { 90 118 139 }
 }
 UAE = {
 	color = rgb { 109 70 70 }
-	color_ui = rgb { 72 49 112 }
+	color_ui = rgb { 109 70 70 }
 }
 QAT = {
 	color = rgb { 87 24 24 }
-	color_ui = rgb { 72 49 112 }
+	color_ui = rgb { 87 24 24 }
 }
 BHR = {
 	color = rgb { 147 27 51 }
-	color_ui = rgb { 72 49 112 }
+	color_ui = rgb { 147 27 51 }
 }
 FSA = {
 	color = rgb { 137 38 50 }
-	color_ui = rgb { 72 49 112 }
+	color_ui = rgb { 137 38 50 }
 }
 HON = {
 	color = rgb { 110 144 137 }
-	color_ui = rgb { 128 145 65 }
+	color_ui = rgb { 110 144 137 }
 }
 IRQ = {
 	color = rgb { 107 124 115 }
-	color_ui = rgb { 231 148 129 }
+	color_ui = rgb { 107 124 115 }
 }
 JAP = {
 	color = rgb { 130 19 46 }
-	color_ui = rgb { 112 35 35 }
+	color_ui = rgb { 130 19 46 }
 }
 LIB = {
 	color = rgb { 81 113 165 }
-	color_ui = rgb { 198 169 248 }
+	color_ui = rgb { 81 113 165 }
 }
 MEX = {
 	color = rgb { 79 100 81 }
-	color_ui = rgb { 135 198 108 }
+	color_ui = rgb { 79 100 81 }
 }
 NEP = {
 	color = rgb { 191 211 230 }
-	color_ui = rgb { 198 169 248 }
+	color_ui = rgb { 191 211 230 }
 }
 NIC = {
 	color = rgb { 51 70 80 }
-	color_ui = rgb { 146 179 191 }
+	color_ui = rgb { 51 70 80 }
 }
 NZL = {
 	color = rgb { 152 130 191 }
-	color_ui = rgb { 198 169 248 }
+	color_ui = rgb { 152 130 191 }
 }
 PAN = {
 	color = rgb { 135 126 161 }
-	color_ui = rgb { 198 169 248 }
+	color_ui = rgb { 135 126 161 }
 }
 PER = {
 	color = rgb { 103 106 79 }
-	color_ui = rgb { 92 147 126 }
+	color_ui = rgb { 103 106 79 }
 }
 PHI = {
 	color = rgb { 76 106 156 }
-	color_ui = rgb { 0 40 195 }
+	color_ui = rgb { 76 106 156 }
 }
 PRU = {
 	color = rgb { 150 94 108 }
-	color_ui = rgb { 255 246 255 }
+	color_ui = rgb { 150 94 108 }
 }
 SAF = {
 	color = rgb { 186 103 74 }
-	color_ui = rgb { 198 169 248 }
+	color_ui = rgb { 186 103 74 }
 }
 CMR = {
 	color = rgb { 18 69 20 }
-	color_ui = rgb { 198 169 248 }
+	color_ui = rgb { 18 69 20 }
 }
 CHA = {
 	color = rgb { 67 88 92 }
-	color_ui = rgb { 198 169 248 }
+	color_ui = rgb { 67 88 92 }
 }
 NGR = {
 	color = rgb { 192 161 112 }
-	color_ui = rgb { 198 169 248 }
+	color_ui = rgb { 192 161 112 }
 }
 NGA = {
 	color = rgb { 64 118 61 }
-	color_ui = rgb { 198 169 248 }
+	color_ui = rgb { 64 118 61 }
 }
 DAH = {
 	color = rgb { 21 42 18 }
-	color_ui = rgb { 198 169 248 }
+	color_ui = rgb { 21 42 18 }
 }
 TOG = {
 	color = rgb { 82 82 84 }
-	color_ui = rgb { 198 169 248 }
+	color_ui = rgb { 82 82 84 }
 }
 GHA = {
 	color = rgb { 135 21 21 }
-	color_ui = rgb { 198 169 248 }
+	color_ui = rgb { 135 21 21 }
 }
 MLI = {
 	color = rgb { 162 90 100 }
-	color_ui = rgb { 198 169 248 }
+	color_ui = rgb { 162 90 100 }
 }
 MRT = {
 	color = rgb { 44 84 45 }
-	color_ui = rgb { 198 169 248 }
+	color_ui = rgb { 44 84 45 }
 }
 SEN = {
 	color = rgb { 120 135 75 }
-	color_ui = rgb { 198 169 248 }
+	color_ui = rgb { 120 135 75 }
 }
 GNA = {
 	color = rgb { 177 159 74 }
-	color_ui = rgb { 198 169 248 }
+	color_ui = rgb { 177 159 74 }
 }
 SIE = {
 	color = rgb { 135 52 64 }
-	color_ui = rgb { 198 169 248 }
+	color_ui = rgb { 135 52 64 }
 }
 GAM = {
 	color = rgb { 145 53 69 }
-	color_ui = rgb { 198 169 248 }
+	color_ui = rgb { 145 53 69 }
 }
 SAU = {
 	color = rgb { 34 70 37 }
-	color_ui = rgb { 222 247 198 }
+	color_ui = rgb { 34 70 37 }
 }
 SIA = {
 	color = rgb { 98 120 109 }
-	color_ui = rgb { 222 247 198 }
+	color_ui = rgb { 98 120 109 }
 }
 SIK = {
 	color = rgb { 71 190 152 }
-	color_ui = rgb { 222 247 198 }
+	color_ui = rgb { 71 190 152 }
 }
 TIB = {
 	color = rgb { 80 100 45}
-	color_ui = rgb { 222 247 198 }
+	color_ui = rgb { 80 100 45 }
 }
 URG = {
 	color = rgb { 62 63 91 }
-	color_ui = rgb { 222 247 198 }
+	color_ui = rgb { 62 63 91 }
 }
 VEN = {
 	color = rgb { 184 107 120 }
-	color_ui = rgb { 222 247 198 }
+	color_ui = rgb { 184 107 120 }
 }
 YUN = {
 	color = rgb { 114 148 80 }
-	color_ui = rgb { 222 247 198 }
+	color_ui = rgb { 114 148 80 }
 }
 USA = {
 	color = rgb { 116 169 207 }
-	color_ui = rgb { 87 160 255 }
+	color_ui = rgb { 116 169 207 }
 }
 MON = {
 	#color = HSV { 0.1 0.15 0.4 }
 	color = rgb { 108 140 42 }
-	color_ui = rgb { 209 247 133 }
+	color_ui = rgb { 108 140 42 }
 }
 MEN = {
 	color = rgb { 185  255  152 }
-	color_ui = rgb { 165  230  132 }
+	color_ui = rgb { 185 255 152 }
 }
 TAN = {
 	color = rgb { 152 130 191 }
-	color_ui = rgb { 198 169 248 }
+	color_ui = rgb { 152 130 191 }
 }
 PAR = {
 	color = rgb { 29 66 89 }
-	color_ui = rgb { 74 147 255 }
+	color_ui = rgb { 29 66 89 }
 }
 CUB = {
 	color = rgb { 109 91 122 }
-	color_ui = rgb { 140 65 166 }
+	color_ui = rgb { 109 91 122 }
 }
 DOM = {
 	color = rgb { 186 123 94 }
-	color_ui = rgb { 198 169 248 }
+	color_ui = rgb { 186 123 94 }
 }
 HAI = {
 	color = rgb { 39 50 75 }
-	color_ui = rgb { 174 113 113 }
+	color_ui = rgb { 39 50 75 }
 }
 YEM = {
 	color = rgb { 133 45 45 }
-	color_ui = rgb { 202 131 139 }
+	color_ui = rgb { 133 45 45 }
 }
 OMA = {
 	color = rgb { 97 45 54 }
-	color_ui = rgb { 202 131 139 }
+	color_ui = rgb { 97 45 54 }
 }
 SLO = {
 	color = rgb { 158  161  188 }
-	color_ui = rgb { 255 255 255 }
+	color_ui = rgb { 158 161 188 }
 }
 RAJ = {
 	color = rgb { 59 47 113 }
-	color_ui = rgb { 226  135  40 }
+	color_ui = rgb { 59 47 113 }
 }
 
 CRO = {
 	color = rgb { 128 120 143 }
-	color_ui = rgb { 230 255 122 }
+	color_ui = rgb { 128 120 143 }
 }
 
 PRC = {
 	color = rgb { 245 12 55 }
-	color_ui = rgb { 178 34 60 }
+	color_ui = rgb { 245 12 55 }
 }
 
 GXC = {
@@ -380,7 +380,7 @@ GXC = {
 
 SHX = {
 	color = rgb { 82  2  15 }
-	color_ui = rgb { 101  30  41 }
+	color_ui = rgb { 82 2 15 }
 }
 
 XSM = {
@@ -390,97 +390,97 @@ XSM = {
 
 MOR = {
 	color = rgb { 177 157 105 }
-	color_ui = rgb { 200 180 90 }
+	color_ui = rgb { 177 157 105 }
 }
 
 ALG = {
 	color = rgb { 70 98 115 }
-	color_ui = rgb { 200 180 90 }
+	color_ui = rgb { 70 98 115 }
 }
 
 TUN = {
 	color = rgb { 126 60 50 }
-	color_ui = rgb { 200 180 90 }
+	color_ui = rgb { 126 60 50 }
 }
 
 LBA = {
 	color = rgb { 55 105 57 }
-	color_ui = rgb { 200 180 90 }
+	color_ui = rgb { 55 105 57 }
 }
 
 EGY = {
 	color = rgb { 151 54 54 }
-	color_ui = rgb { 230 230 70 }
+	color_ui = rgb { 151 54 54 }
 }
 
 SUD = {
 	color = rgb { 128 160 114 }
-	color_ui = rgb { 230 230 70 }
+	color_ui = rgb { 128 160 114 }
 }
 
 PAL = {
 	color = rgb { 170  125  80 }
-	color_ui = rgb { 170  125  80 }
+	color_ui = rgb { 170 125 80 }
 }
 
 LEB = {
 	color = rgb { 188 124 104 }
-	color_ui = rgb { 130  150  60 }
+	color_ui = rgb { 188 124 104 }
 }
 
 JOR = {
 	color = rgb { 95 39 39 }
-	color_ui = rgb { 111  55  78 }
+	color_ui = rgb { 95 39 39 }
 }
 
 SYR = {
 	color = rgb { 109 149 190 }
-	color_ui = rgb { 100  100  150 }
+	color_ui = rgb { 109 149 190 }
 }
 
 SNS = {
 	color = rgb { 135 72 69 }
-	color_ui = rgb { 100  100  150 }
+	color_ui = rgb { 135 72 69 }
 }
 
 SER = {
 	color = rgb { 21 40 92 }
-	color_ui = rgb { 160 110 110 }
+	color_ui = rgb { 21 40 92 }
 }
 
 ICE = {
 	color = rgb { 100  125  175 }
-	color_ui = rgb { 100  125  175 }
+	color_ui = rgb { 100 125 175 }
 }
 
 UKR = {
 	color = rgb { 65  70  86 }
-	color_ui = rgb { 0  80  230 }	
+	color_ui = rgb { 65 70 86 }	
 }
 
 AZR = {
 	color = rgb { 85 111 103 }
-	color_ui = rgb { 69  151  49 }
+	color_ui = rgb { 85 111 103 }
 }
 
 GEO = {
 	color = rgb { 150 59 76 }
-	color_ui = rgb { 255  204  204 }
+	color_ui = rgb { 150 59 76 }
 }
 
 ARM = {
 	color = rgb { 175 100 72 }
-	color_ui = rgb { 176  102  180 }
+	color_ui = rgb { 175 100 72 }
 }
 
 LAO = {
 	color = rgb { 152 57 63 }
-	color_ui = rgb { 176  102  136 }
+	color_ui = rgb { 152 57 63 }
 }
 
 INS = {
 	color = rgb { 137 59 71 }
-	color_ui = rgb { 252 57 50 }
+	color_ui = rgb { 137 59 71 }
 }
 
 ATJ = {
@@ -515,30 +515,30 @@ POK = {
 
 VIN = {
 	color = rgb { 184 182 118 }
-	color_ui = rgb { 230  223  50 }
+	color_ui = rgb { 184 182 118 }
 }
 CAM = {
-	color = rgb { 138 60 60 }
-	color_ui = rgb { 138 60 60 }
+	color = rgb { 103 92 108 }
+	color_ui = rgb { 103 92 108 }
 }
 
 MAL = {
 	color = rgb { 126 55 55 }
-	color_ui = rgb { 213  169  121 }
+	color_ui = rgb { 126 55 55 }
 }
 
 MNT = {
 	color = rgb { 77 101 97 }
-	color_ui = rgb { 77  90  105 }
+	color_ui = rgb { 77 101 97 }
 }
 
 BLR = {
 	color = rgb { 79 60 60 }
-	color_ui = rgb { 180 220 190 }
+	color_ui = rgb { 79 60 60 }
 }
 MAN = {
 	color = rgb { 144 78 72 }
-	color_ui = rgb { 255 120 71 }
+	color_ui = rgb { 144 78 72 }
 }
 ANG = {
 	color = rgb { 37 140 61 }
@@ -554,15 +554,15 @@ MZB = {
 }
 UGA = {
 	color = rgb { 141 52 67 }
-	color_ui = rgb { 145 103 14 }
+	color_ui = rgb { 141 52 67 }
 }
 KEN = {
 	color = rgb { 135 47 62 }
-	color_ui = rgb { 145 103 14 }
+	color_ui = rgb { 135 47 62 }
 }
 TZN = {
 	color = rgb { 135 52 55 }
-	color_ui = rgb { 145 103 14 }
+	color_ui = rgb { 135 52 55 }
 }
 ZIM = {
 	color = rgb { 7 7 239 }
@@ -570,15 +570,15 @@ ZIM = {
 }
 BOT = {
 	color = rgb { 137 54 68 }
-	color_ui = rgb { 11 132 112 }
+	color_ui = rgb { 137 54 68 }
 }
 ZIM = {
 	color = rgb { 157 69 84 }
-	color_ui = rgb { 11 132 112 }
+	color_ui = rgb { 157 69 84 }
 }
 PAK = {
 	color = rgb { 45 57 46  }
-	color_ui = rgb { 0 102 0  }
+	color_ui = rgb { 45 57 46 }
 }
 #WGR = {
 #    color = rgb { 195 236 230 } # The colors are set to be more are less what we are used to
@@ -590,219 +590,219 @@ PAK = {
 #}
 KOR = {
 	color = rgb { 255  240  195 }
-	color_ui = rgb { 255 248 229 }	
+	color_ui = rgb { 255 240 195 }	
 }
 ISR = {
 	color = rgb { 87 122 168 }
-	color_ui = rgb { 152  130  191 }
+	color_ui = rgb { 87 122 168 }
 }
 CSA = {
 	color = rgb { 145 163 176  }
-	color_ui = rgb { 186 205 219 }
+	color_ui = rgb { 145 163 176 }
 }
 D01 = {
 	color = rgb { 122 179 97 }
-	color_ui = rgb { 159 233 126 }
+	color_ui = rgb { 122 179 97 }
 }
 D02 = {
 	color = rgb { 194 140 86 }
-	color_ui = rgb { 252 182 112 }
+	color_ui = rgb { 194 140 86 }
 }
 D03 = {
 	color = rgb { 200 100 31 }
-	color_ui = rgb { 245 123 38 }
+	color_ui = rgb { 200 100 31 }
 }
 D04 = {
 	color = rgb { 80 150 179 }
-	color_ui = rgb { 89 219 220 }
+	color_ui = rgb { 80 150 179 }
 }
 D05 = {
 	color = rgb { 92 92 197 }
-	color_ui = rgb { 116 116 247 }
+	color_ui = rgb { 92 92 197 }
 }
 D06 = {
 	color = rgb { 154 69 116 }
-	color_ui = rgb { 200 90 151 }
+	color_ui = rgb { 154 69 116 }
 }
 D07 = {
 	color = rgb { 195 149 155 }
-	color_ui = rgb { 254 194 202 }
+	color_ui = rgb { 195 149 155 }
 }
 D08 = {
 	color = rgb { 210 106 47 }
-	color_ui = rgb { 255 138 61 }
+	color_ui = rgb { 210 106 47 }
 }
 D09 = {
 	color = rgb { 105 147 86 }
-	color_ui = rgb { 149 210 123 }
+	color_ui = rgb { 105 147 86 }
 }
 D10 = {
 	color = rgb { 175 162 108 }
-	color_ui = rgb { 221 203 135 }
+	color_ui = rgb { 175 162 108 }
 }
 D11 = {
 	color = rgb { 124 140 162 }
-	color_ui = rgb { 161 182 211 }
+	color_ui = rgb { 124 140 162 }
 }
 D12 = {
 	color = rgb { 187 79 86 }
-	color_ui = rgb { 243 103 112 }
+	color_ui = rgb { 187 79 86 }
 }
 D13 = {
 	color = rgb { 69 157 208 }
-	color_ui = rgb { 90 204 255 }
+	color_ui = rgb { 69 157 208 }
 }
 D14 = {
 	color = rgb { 142 79 200 }
-	color_ui = rgb { 176 98 249 }
+	color_ui = rgb { 142 79 200 }
 }
 D15 = {
 	color = rgb { 122 179 97 }
-	color_ui = rgb { 159 233 126 }
+	color_ui = rgb { 122 179 97 }
 }
 D16 = {
 	color = rgb { 194 140 86 }
-	color_ui = rgb { 252 182 112 }
+	color_ui = rgb { 194 140 86 }
 }
 D17 = {
 	color = rgb { 200 100 31 }
-	color_ui = rgb { 245 123 38 }
+	color_ui = rgb { 200 100 31 }
 }
 D18 = {
 	color = rgb { 80 150 179 }
-	color_ui = rgb { 89 219 220 }
+	color_ui = rgb { 80 150 179 }
 }
 D19 = {
 	color = rgb { 92 92 197 }
-	color_ui = rgb { 116 116 247 }
+	color_ui = rgb { 92 92 197 }
 }
 D20 = {
 	color = rgb { 154 69 116 }
-	color_ui = rgb { 200 90 151 }
+	color_ui = rgb { 154 69 116 }
 }
 D21 = {
 	color = rgb { 195 149 155 }
-	color_ui = rgb { 254 194 202 }
+	color_ui = rgb { 195 149 155 }
 }
 D22 = {
 	color = rgb { 210 106 47 }
-	color_ui = rgb { 255 138 61 }
+	color_ui = rgb { 210 106 47 }
 }
 D23 = {
 	color = rgb { 105 147 86 }
-	color_ui = rgb { 149 210 123 }
+	color_ui = rgb { 105 147 86 }
 }
 D24 = {
 	color = rgb { 175 162 108 }
-	color_ui = rgb { 221 203 135 }
+	color_ui = rgb { 175 162 108 }
 }
 D25 = {
 	color = rgb { 124 140 162 }
-	color_ui = rgb { 161 182 211 }
+	color_ui = rgb { 124 140 162 }
 }
 D26 = {
 	color = rgb { 187 79 86 }
-	color_ui = rgb { 243 103 112 }
+	color_ui = rgb { 187 79 86 }
 }
 D27 = {
 	color = rgb { 69 157 208 }
-	color_ui = rgb { 90 204 255 }
+	color_ui = rgb { 69 157 208 }
 }
 D28 = {
 	color = rgb { 142 79 200 }
-	color_ui = rgb { 176 98 249 }
+	color_ui = rgb { 142 79 200 }
 }
 D29 = {
 	color = rgb { 122 179 97 }
-	color_ui = rgb { 159 233 126 }
+	color_ui = rgb { 122 179 97 }
 }
 D30 = {
 	color = rgb { 194 140 86 }
-	color_ui = rgb { 252 182 112 }
+	color_ui = rgb { 194 140 86 }
 }
 D31 = {
 	color = rgb { 200 100 31 }
-	color_ui = rgb { 245 123 38 }
+	color_ui = rgb { 200 100 31 }
 }
 D32 = {
 	color = rgb { 80 150 179 }
-	color_ui = rgb { 89 219 220 }
+	color_ui = rgb { 80 150 179 }
 }
 D33 = {
 	color = rgb { 92 92 197 }
-	color_ui = rgb { 116 116 247 }
+	color_ui = rgb { 92 92 197 }
 }
 D34 = {
 	color = rgb { 154 69 116 }
-	color_ui = rgb { 200 90 151 }
+	color_ui = rgb { 154 69 116 }
 }
 D35 = {
 	color = rgb { 195 149 155 }
-	color_ui = rgb { 254 194 202 }
+	color_ui = rgb { 195 149 155 }
 }
 D36 = {
 	color = rgb { 210 106 47 }
-	color_ui = rgb { 255 138 61 }
+	color_ui = rgb { 210 106 47 }
 }
 D37 = {
 	color = rgb { 105 147 86 }
-	color_ui = rgb { 149 210 123 }
+	color_ui = rgb { 105 147 86 }
 }
 D38 = {
 	color = rgb { 175 162 108 }
-	color_ui = rgb { 221 203 135 }
+	color_ui = rgb { 175 162 108 }
 }
 D39 = {
 	color = rgb { 124 140 162 }
-	color_ui = rgb { 161 182 211 }
+	color_ui = rgb { 124 140 162 }
 }
 D40 = {
 	color = rgb { 187 79 86 }
-	color_ui = rgb { 243 103 112 }
+	color_ui = rgb { 187 79 86 }
 }
 D41 = {
 	color = rgb { 69 157 208 }
-	color_ui = rgb { 90 204 255 }
+	color_ui = rgb { 69 157 208 }
 }
 D42 = {
 	color = rgb { 142 79 200 }
-	color_ui = rgb { 176 98 249 }
+	color_ui = rgb { 142 79 200 }
 }
 D43 = {
 	color = rgb { 122 179 97 }
-	color_ui = rgb { 159 233 126 }
+	color_ui = rgb { 122 179 97 }
 }
 D44 = {
 	color = rgb { 194 140 86 }
-	color_ui = rgb { 252 182 112 }
+	color_ui = rgb { 194 140 86 }
 }
 D45 = {
 	color = rgb { 200 100 31 }
-	color_ui = rgb { 245 123 38 }
+	color_ui = rgb { 200 100 31 }
 }
 D46 = {
 	color = rgb { 80 150 179 }
-	color_ui = rgb { 89 219 220 }
+	color_ui = rgb { 80 150 179 }
 }
 D47 = {
 	color = rgb { 92 92 197 }
-	color_ui = rgb { 116 116 247 }
+	color_ui = rgb { 92 92 197 }
 }
 D48 = {
 	color = rgb { 154 69 116 }
-	color_ui = rgb { 200 90 151 }
+	color_ui = rgb { 154 69 116 }
 }
 D49 = {
 	color = rgb { 195 149 155 }
-	color_ui = rgb { 254 194 202 }
+	color_ui = rgb { 195 149 155 }
 }
 D50 = {
 	color = rgb { 210 106 47 }
-	color_ui = rgb { 255 138 61 }
+	color_ui = rgb { 210 106 47 }
 }
 BAY = {
 	color = rgb { 233  231  246 }
-	color_ui = rgb { 233  231  246 }
+	color_ui = rgb { 233 231 246 }
 }
 MEK = {
 	color = rgb { 186 245 86 }
@@ -810,7 +810,7 @@ MEK = {
 }
 PRE = {
 	color = rgb { 160  160  160 }
-	color_ui = rgb { 160  160  160 }
+	color_ui = rgb { 160 160 160 }
 }
 SAX = {
 	color = rgb { 102 102 0 }
@@ -830,123 +830,123 @@ SHL = {
 }
 ALT = {
 	color = rgb { 204 255 255 }
-	color_ui = rgb { 0 230 230 }
+	color_ui = rgb { 204 255 255 }
 }
 KAL = {
 	color = rgb { 255 204 0 }
-	color_ui = rgb { 204 163 0 }
+	color_ui = rgb { 255 204 0 }
 }
 KAR = {
 	color = rgb { 0 153 51 }
-	color_ui = rgb { 0 128 43 }
+	color_ui = rgb { 0 153 51 }
 }
 CRI = {
 	color = rgb { 255 80 80 }
-	color_ui = rgb { 204 0 0 }
+	color_ui = rgb { 255 80 80 }
 }
 TAT = {
 	color = rgb { 122 173 173 }
-	color_ui = rgb { 179 36 0 }
+	color_ui = rgb { 122 173 173 }
 }
 CIN = {
 	color = rgb { 37 64 45 }
-	color_ui = rgb { 0 153 0 }
+	color_ui = rgb { 37 64 45 }
 }
 DAG = {
 	color = rgb { 0 204 255 }
-	color_ui = rgb { 0 163 204 }
+	color_ui = rgb { 0 204 255 }
 }
 BYA = {
 	color = rgb { 0 64 255 }
-	color_ui = rgb { 0 45 179 }
+	color_ui = rgb { 0 64 255 }
 }
 FER = {
 	color = rgb { 179 45 0 }
-	color_ui = rgb { 128 32 0 }
+	color_ui = rgb { 179 45 0 }
 }
 CKK = {
 	color = rgb { 179 179 0 }
-	color_ui = rgb { 128 128 0 }
+	color_ui = rgb { 179 179 0 }
 }
 YAK = {
 	color = rgb { 107 123 114 }
-	color_ui = rgb { 0 179 179 }
+	color_ui = rgb { 107 123 114 }
 }
 VLA = {
 	color = rgb { 255 204 0 }
-	color_ui = rgb { 204 163 0 }
+	color_ui = rgb { 255 204 0 }
 }
 KKP = {
 	color = rgb { 255 128 0 }
-	color_ui = rgb { 204 102 0 }
+	color_ui = rgb { 255 128 0 }
 }
 YAM = {
 	color = rgb { 204 153 0 }
-	color_ui = rgb { 153 115 0 }
+	color_ui = rgb { 204 153 0 }
 }
 TAY = {
 	color = rgb { 0 102 153 }
-	color_ui = rgb { 0 68 102 }
+	color_ui = rgb { 0 102 153 }
 }
 OVO = {
 	color = rgb { 0 153 51 }
-	color_ui = rgb { 0 102 34 }
+	color_ui = rgb { 0 153 51 }
 }
 NEN = {
 	color = rgb { 204 255 204 }
-	color_ui = rgb { 102 255 102 }
+	color_ui = rgb { 204 255 204 }
 }
 KOM = {
 	color = rgb { 33 99 72 }
-	color_ui = rgb { 0 128 102 }
+	color_ui = rgb { 33 99 72 }
 }
 ABK = {
 	color = rgb { 51 204 51 }
-	color_ui = rgb { 36 143 36 }
+	color_ui = rgb { 51 204 51 }
 }
 KBK = {
 	color = rgb { 255 71 26 }
-	color_ui = rgb { 128 26 0 }
+	color_ui = rgb { 255 71 26 }
 }
 NOA = {
 	color = rgb { 255 170 0 }
-	color_ui = rgb { 204 136 0 }
+	color_ui = rgb { 255 170 0 }
 }
 VGE = {
 	color = rgb { 153 153 153 }
-	color_ui = rgb { 89 89 89 }
+	color_ui = rgb { 153 153 153 }
 }
 BSK = {
 	color = rgb { 133 146 94 }
-	color_ui = rgb { 36 143 36 }
+	color_ui = rgb { 133 146 94 }
 }
 BUK = {
 	color = rgb { 204 153 102 }
-	color_ui = rgb { 172 115 57 }
+	color_ui = rgb { 204 153 102 }
 }
 BRM = {
 	color = rgb { 149 149 75 }
-	color_ui = rgb { 172 115 57 }
+	color_ui = rgb { 149 149 75 }
 }
 KHI = {
 	color = rgb { 51 204 255 }
-	color_ui = rgb { 0 134 179 }
+	color_ui = rgb { 51 204 255 }
 }
 UDM = {
 	color = rgb { 64 64 64 }
-	color_ui = rgb { 13 13 13 }
+	color_ui = rgb { 64 64 64 }
 }
 MEL = {
 	color = rgb { 255 230 230 }
-	color_ui = rgb { 255 153 153 }
+	color_ui = rgb { 255 230 230 }
 }
 CHU = {
 	color = rgb { 191 128 64 }
-	color_ui = rgb { 134 89 45 }
+	color_ui = rgb { 191 128 64 }
 }
 AFA = {
 	color = rgb { 153 0 51 }
-	color_ui = rgb { 77 0 25 }
+	color_ui = rgb { 153 0 51 }
 }
 BEG = {
 	color = rgb { 255 212 128 }
@@ -958,7 +958,7 @@ GBA = {
 }
 HAR = {
 	color = rgb { 242 242 242 }
-	color_ui = rgb { 255 255 255 }
+	color_ui = rgb { 242 242 242 }
 }
 ORO = {
 	color = rgb { 255 77 77 }
@@ -978,235 +978,235 @@ QEM = {
 }
 KHA = {
 	color = rgb { 51 204 51 }
-	color_ui = rgb { 25 102 25 }
+	color_ui = rgb { 51 204 51 }
 }
 KUW = {
 	color = rgb { 111 52 63 }
-	color_ui = rgb { 25 102 25 }
+	color_ui = rgb { 111 52 63 }
 }
 AOI = {
 	color = rgb { 57 102 59 }
-	color_ui = rgb { 0 77 26 }
+	color_ui = rgb { 57 102 59 }
 }
 LBV = {
 	color = rgb { 179 11 0 }
-	color_ui = rgb { 102 0 0 }
+	color_ui = rgb { 179 11 0 }
 }
 PAP = {
 	color = rgb { 255 255 204 }
-	color_ui = rgb { 255 255 26 }
+	color_ui = rgb { 255 255 204 }
 }
 TOS = {
 	color = rgb { 255 128 128 }
-	color_ui = rgb { 204 0 0 }
+	color_ui = rgb { 255 128 128 }
 }
 SPM = {
 	color = rgb { 0 255 255 }
-	color_ui = rgb { 0 179 179 }
+	color_ui = rgb { 0 255 255 }
 }
 TTS = {
 	color = rgb { 230 230 0 }
-	color_ui = rgb { 179 179 0 }
+	color_ui = rgb { 230 230 0 }
 }
 GRN = {
 	color = rgb { 255 80 80 }
-	color_ui = rgb { 179 0 0 }
+	color_ui = rgb { 255 80 80 }
 }
 RAP = {
 	color = rgb { 204 0 0 }
-	color_ui = rgb { 102 0 0 }
+	color_ui = rgb { 204 0 0 }
 }
 GAR = {
 	color = rgb { 128 128 255 }
-	color_ui = rgb { 0 0 128 }
+	color_ui = rgb { 128 128 255 }
 }
 INC = {
 	color = rgb { 255 204 0 }
-	color_ui = rgb { 128 102 0 }
+	color_ui = rgb { 255 204 0 }
 }
 MIS = {
 	color = rgb { 255 51 0 }
-	color_ui = rgb { 153 31 0 }
+	color_ui = rgb { 255 51 0 }
 }
 MAY = {
 	color = rgb { 255 80 80 }
-	color_ui = rgb { 153 0 0 }
+	color_ui = rgb { 255 80 80 }
 }
 INU = {
 	color = rgb { 51 204 204 }
-	color_ui = rgb { 15 61 61 }
+	color_ui = rgb { 51 204 204 }
 }
 CHR = {
 	color = rgb { 204 122 0 }
-	color_ui = rgb { 77 46 0 }
+	color_ui = rgb { 204 122 0 }
 }
 ITZ = {
 	color = rgb { 204 204 0 }
-	color_ui = rgb { 102 102 0 }
+	color_ui = rgb { 204 204 0 }
 }
 NAH = {
 	color = rgb { 51 153 102 }
-	color_ui = rgb { 13 38 26 }
+	color_ui = rgb { 51 153 102 }
 }
 IAS = {
 	color = rgb { 0 153 51 }
-	color_ui = rgb { 0 51 17 }
+	color_ui = rgb { 0 153 51 }
 }
 YUC = {
 	color = rgb { 255 26 26 }
-	color_ui = rgb { 102 0 0 }
+	color_ui = rgb { 255 26 26 }
 }
 RIG = {
 	color = rgb { 0 0 128 }
-	color_ui = rgb { 0 0 51 }
+	color_ui = rgb { 0 0 128 }
 }
 QUE = {
 	color = rgb { 0 102 255 }
-	color_ui = rgb { 0 31 77 }
+	color_ui = rgb { 0 102 255 }
 }
 KAT = {
 	color = rgb { 204 41 0 }
-	color_ui = rgb { 128 26 0 }
+	color_ui = rgb { 204 41 0 }
 }
 BIA = {
 	color = rgb { 0 153 51 }
-	color_ui = rgb { 0 77 26 }
+	color_ui = rgb { 0 153 51 }
 }
 CBV = {
 	color = rgb { 0 102 204 }
-	color_ui = rgb { 00 51 102 }
+	color_ui = rgb { 0 102 204 }
 }
 BAR = {
 	color = rgb { 255 77 77 }
-	color_ui = rgb { 204 0 0 }
+	color_ui = rgb { 255 77 77 }
 }
 EVE = {
 	color = rgb { 153 221 255 }
-	color_ui = rgb { 0 119 179 }
+	color_ui = rgb { 153 221 255 }
 }
 SOK = {
 	color = rgb { 0 128 43 }
-	color_ui = rgb { 0 77 26 }
+	color_ui = rgb { 0 128 43 }
 }
 THU = {
 	color = rgb { 102 153 255 }
-	color_ui = rgb { 0 51 153 }
+	color_ui = rgb { 102 153 255 }
 }
 HES = {
 	color = rgb { 255 179 179 }
-	color_ui = rgb { 179 0 0 }
+	color_ui = rgb { 255 179 179 }
 }
 RHI = {
 	color = rgb { 0 153 51 }
-	color_ui = rgb { 0 77 26 }
+	color_ui = rgb { 0 153 51 }
 }
 UBD = {
 	color = rgb { 92 92 138 }
-	color_ui = rgb { 51 51 77 }
+	color_ui = rgb { 92 92 138 }
 }
 RKB = {
 	color = rgb { 115 115 115 }
-	color_ui = rgb { 122 145 93 }
+	color_ui = rgb { 115 115 115 }
 }
 RKN = {
 	color = rgb { 115 115 115 }
-	color_ui = rgb { 122 145 93 }
+	color_ui = rgb { 115 115 115 }
 }
 RKG = {
 	color = rgb { 115 115 115 }
-	color_ui = rgb { 122 145 93 }
+	color_ui = rgb { 115 115 115 }
 }
 RKU = {
 	color = rgb { 115 115 115 }
-	color_ui = rgb { 122 145 93 }
+	color_ui = rgb { 115 115 115 }
 }
 RKO = {
 	color = rgb { 115 115 115 }
-	color_ui = rgb { 122 145 93 }
+	color_ui = rgb { 115 115 115 }
 }
 RKK = {
 	color = rgb { 115 115 115 }
-	color_ui = rgb { 122 145 93 }
+	color_ui = rgb { 115 115 115 }
 }
 RKT = {
 	color = rgb { 115 115 115 }
-	color_ui = rgb { 122 145 93 }
+	color_ui = rgb { 115 115 115 }
 }
 RKM = {
 	color = rgb { 115 115 115 }
-	color_ui = rgb { 122 145 93 }
+	color_ui = rgb { 115 115 115 }
 }
 RKL = {
 	color = rgb { 115 115 115 }
-	color_ui = rgb { 122 145 93 }
+	color_ui = rgb { 115 115 115 }
 }
 GEN = {
 	color = rgb { 82 82 89 }
-	color_ui = rgb { 122 145 93 }
+	color_ui = rgb { 82 82 89 }
 }
 RKH = {
 	color = rgb { 90 86 88 }
-	color_ui = rgb { 122 145 93 }
+	color_ui = rgb { 90 86 88 }
 }
 RKI = {
 	color = rgb { 115 115 115 }
-	color_ui = rgb { 122 145 93 }
+	color_ui = rgb { 115 115 115 }
 }
 RKC = {
 	color = rgb { 115 115 115 }
-	color_ui = rgb { 122 145 93 }
+	color_ui = rgb { 115 115 115 }
 }
 RGB = {
 	color = rgb { 115 115 115 }
-	color_ui = rgb { 122 145 93 }
+	color_ui = rgb { 115 115 115 }
 }
 RKA = {
 	color = rgb { 115 115 115 }
-	color_ui = rgb { 122 145 93 }
+	color_ui = rgb { 115 115 115 }
 }
 RNA = {
 	color = rgb { 115 115 115 }
-	color_ui = rgb { 122 145 93 }
+	color_ui = rgb { 115 115 115 }
 }
 RKV = {
 	color = rgb { 115 115 115 }
-	color_ui = rgb { 122 145 93 }
+	color_ui = rgb { 115 115 115 }
 }
 RAN = {
 	color = rgb { 115 115 115 }
-	color_ui = rgb { 122 145 93 }
+	color_ui = rgb { 115 115 115 }
 }
 RCO = {
 	color = rgb { 115 115 115 }
-	color_ui = rgb { 122 145 93 }
+	color_ui = rgb { 115 115 115 }
 }
 RUS = {
 	color = rgb { 115 115 115 }
-	color_ui = rgb { 122 145 93 }
+	color_ui = rgb { 115 115 115 }
 }
 RHD = {
 	color = rgb { 115 115 115 }
-	color_ui = rgb { 122 145 93 }
+	color_ui = rgb { 115 115 115 }
 }
 RAR = {
 	color = rgb { 115 115 115 }
-	color_ui = rgb { 122 145 93 }
+	color_ui = rgb { 115 115 115 }
 }
 ROA = {
 	color = rgb { 115 115 115 }
-	color_ui = rgb { 122 145 93 }
+	color_ui = rgb { 115 115 115 }
 }
 RAA = {
 	color = rgb { 115 115 115 }
-	color_ui = rgb { 122 145 93 }
+	color_ui = rgb { 115 115 115 }
 }
 DON = {
 	color = rgb { 174 155 64 }
-	color_ui = rgb { 179 119 0 }
+	color_ui = rgb { 174 155 64 }
 }
 KUB = {
 	color = rgb { 138 35 67 }
-	color_ui = rgb { 61 61 92 }
+	color_ui = rgb { 138 35 67 }
 }
 DIP = {
 	color = rgb { 125 41 49 }
@@ -1222,171 +1222,171 @@ KLT = {
 }
 ASY = {
 	color = rgb { 128 0 96 }
-	color_ui = rgb { 77 0 57 }	
+	color_ui = rgb { 128 0 96 }	
 }
 IMO = {
 	color = rgb { 242 242 242 }
-	color_ui = rgb { 166 166 166 }	
+	color_ui = rgb { 242 242 242 }	
 }
 BLC = {
 	color = rgb { 77 153 0 }
-	color_ui = rgb { 38 77 0 }	
+	color_ui = rgb { 77 153 0 }	
 }
 KUR = {
 	color = rgb { 234 179 30 }
-	color_ui = rgb { 255 153 0 }	
+	color_ui = rgb { 234 179 30 }	
 }
 
 EZO = {
 	color = rgb { 102 102 153 }
-	color_ui = rgb { 71 71 107 }	
+	color_ui = rgb { 102 102 153 }	
 }
 OKN = {
 	color = rgb { 255 140 26 }
-	color_ui = rgb { 179 89 0 }	
+	color_ui = rgb { 255 140 26 }	
 }
 ANU = {
 	color = rgb { 128 191 255 }
-	color_ui = rgb { 0 102 204 }	
+	color_ui = rgb { 128 191 255 }	
 }
 PLU = {
 	color = rgb { 51 153 255 }
-	color_ui = rgb { 0 77 153 }	
+	color_ui = rgb { 51 153 255 }	
 }
 FOR = {
 	color = rgb { 0 128 128 }
-	color_ui = rgb { 0 77 77 }	
+	color_ui = rgb { 0 128 128 }	
 }
 TML = {
 	color = rgb { 128 0 0 }
-	color_ui = rgb { 51 0 0 }	
+	color_ui = rgb { 128 0 0 }	
 }
 CHM = {
 	color = rgb { 46 46 184 }
-	color_ui = rgb { 31 31 122 }	
+	color_ui = rgb { 46 46 184 }	
 }
 SNG = {
 	color = rgb { 204 0 0 }
-	color_ui = rgb { 128 0 0 }	
+	color_ui = rgb { 204 0 0 }	
 }
 SAR = {
 	color = rgb { 137 50 65 }
-	color_ui = rgb { 153 122 0 }	
+	color_ui = rgb { 137 50 65 }	
 }
 SAB = {
 	color = rgb { 135 52 66 }
-	color_ui = rgb { 0 96 128 }	
+	color_ui = rgb { 135 52 66 }	
 }
 BRN = {
 	color = rgb { 134 49 64 }
-	color_ui = rgb { 179 179 0 }	
+	color_ui = rgb { 134 49 64 }	
 }
 WPG = {
 	color = rgb { 172 57 57 }
-	color_ui = rgb { 115 38 38 }	
+	color_ui = rgb { 172 57 57 }	
 }
 KUM = {
 	color = rgb { 255 230 128 }
-	color_ui = rgb { 153 122 0 }	
+	color_ui = rgb { 255 230 128 }	
 }
 GSM = {
 	color = rgb { 105 60 100 } 
-	color_ui = rgb { 12 26 39 }
+	color_ui = rgb { 105 60 100 }
 }
 GDC = {
 	color = rgb { 45 134 89 }
-	color_ui = rgb { 25 77 51 }
+	color_ui = rgb { 45 134 89 }
 }
 KHM = {
 	color = rgb { 153 102 51 }
-	color_ui = rgb { 96 64 32 }
+	color_ui = rgb { 153 102 51 }
 }
 NXM = {
 	color = rgb { 105 125 150 } 
-	color_ui = rgb { 32 64 96 } 
+	color_ui = rgb { 105 125 150 } 
 }
 SND = {
 	color = rgb { 230 92 0 }
-	color_ui = rgb { 153 61 0 } 
+	color_ui = rgb { 230 92 0 } 
 }
 SIC = {
 	color = rgb { 0 96 128 }
-	color_ui = rgb { 0 77 102 } 
+	color_ui = rgb { 0 96 128 } 
 }
 XIC = {
 	color = rgb { 43 92 181 }
-	color_ui = rgb { 45 100 190 } 
+	color_ui = rgb { 43 92 181 } 
 }
 
 RNG = {
 	color = rgb { 255 191 0 }
-	color_ui = rgb { 204 153 0 } 
+	color_ui = rgb { 255 191 0 } 
 }
 
 PSR = {
 	color = rgb { 31 31 122 }
-	color_ui = rgb { 16 16 61 }
+	color_ui = rgb { 31 31 122 }
 }
 
 HBC = {
 	color = rgb { 156 27 22 }
-	color_ui = rgb { 94 17 14 }
+	color_ui = rgb { 156 27 22 }
 }
 
 CPS = {
 	color = rgb { 46 92 184 }
-	color_ui = rgb { 25 51 102 }
+	color_ui = rgb { 46 92 184 }
 }
 
 BOU = {
 	color = rgb { 0 128 43 }
-	color_ui = rgb { 0 77 26 }
+	color_ui = rgb { 0 128 43 }
 }
 
 VAN = {
 	color = rgb { 179 0 59 }
-	color_ui = rgb { 128 0 42 }
+	color_ui = rgb { 179 0 59 }
 }
 
 RUT = {
 	color = rgb { 10 67 199 }
-	color_ui = rgb { 10 68 199 }	
+	color_ui = rgb { 10 67 199 }	
 }
 GAL = {
 	color = rgb { 195 72 17 }
-	color_ui = rgb { 195 72 16 }	
+	color_ui = rgb { 195 72 17 }	
 }
 UBR = {
 	color = rgb { 64 75 80 }
-	color_ui = rgb { 195 72 16 }	
+	color_ui = rgb { 64 75 80 }	
 }
 GTN = {
 	color = rgb { 226 220 157 }
-	color_ui = rgb { 195 72 16 }	
+	color_ui = rgb { 226 220 157 }	
 }
 PSA = {
 	color = rgb { 137 38 50 }
-	color_ui = rgb { 195 72 16 }	
+	color_ui = rgb { 137 38 50 }	
 }
 PKG = {
 	color = rgb { 82 82 82 }
-	color_ui = rgb { 195 72 16 }	
+	color_ui = rgb { 82 82 82 }	
 }
 AIR = {
 	color = rgb { 192 161 112 }
-	color_ui = rgb { 195 72 16 }	
+	color_ui = rgb { 192 161 112 }	
 }
 FFR = {
 	color = rgb { 106 169 200 }
-	color_ui = rgb { 195 72 16 }	
+	color_ui = rgb { 106 169 200 }	
 }
 PMD = {
 	color = rgb { 82 82 81 }
-	color_ui = rgb { 195 72 16 }	
+	color_ui = rgb { 82 82 81 }	
 }
 GIB = {
 	color = rgb { 88 105 125 }
-	color_ui = rgb { 146 176 209 }
+	color_ui = rgb { 88 105 125 }
 }
 SNM = {
 	color = rgb { 105 155 182 }
@@ -1500,7 +1500,7 @@ PLS = {
 
 KAZ = {
 	color = rgb { 104 168 173 }
-	color_ui = rgb { 67 67 67 }
+	color_ui = rgb { 104 168 173 }
 }
 CAD = {
 	color = rgb { 138 60 60 }
@@ -1508,21 +1508,21 @@ CAD = {
 }
 TMS = {
 	color = rgb { 178 67 44 }
-	color_ui = rgb { 138 60 60 }
+	color_ui = rgb { 178 67 44 }
 }
 KKP = {
 	color = rgb { 107 111 135 }
-	color_ui = rgb { 138 60 60 }
+	color_ui = rgb { 107 111 135 }
 }
 UZB = {
 	color = rgb { 137 36 37 }
-	color_ui = rgb { 138 60 60 }
+	color_ui = rgb { 137 36 37 }
 }
 TAJ = {
 	color = rgb { 14 85 68 }
-	color_ui = rgb { 138 60 60 }
+	color_ui = rgb { 14 85 68 }
 }
 KYR = {
 	color = rgb { 180 180 180 }
-	color_ui = rgb { 138 60 60 }
+	color_ui = rgb { 180 180 180 }
 }

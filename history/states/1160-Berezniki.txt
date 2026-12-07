@@ -1,0 +1,23 @@
+state = {
+	id = 1160
+	name = "STATE_1160"
+	manpower = 900000
+	state_category = city
+	history = {
+		owner = PRM
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 4
+		}
+		victory_points = {
+			12527 3
+		}
+		add_core_of = PRM
+	}
+
+	provinces = {
+		1754 12527 10216 4874 12659 7824 4802 12187 11195 12175 12587 4314
+	}
+
+	local_supplies = 0.0
+}
