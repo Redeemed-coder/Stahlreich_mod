@@ -17,11 +17,11 @@ state = {
 		add_core_of = ZAM
 
 		victory_points = {
-			5199 2 #Lusaka
+			5199 15 #Lusaka
 		}
 
 		victory_points = {
-			5221 1 #Fort Jameson
+			5221 5 #Fort Jameson
 		}
 
 		buildings = {

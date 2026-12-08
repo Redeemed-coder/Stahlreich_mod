@@ -20,7 +20,7 @@ state = {
 			industrial_complex = 3
 		}
 		victory_points = { 
-			6583 5 # Luxembourg City
+			6583 10 # Luxembourg City
 		}
 		
 	}

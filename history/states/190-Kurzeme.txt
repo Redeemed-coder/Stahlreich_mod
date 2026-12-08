@@ -7,10 +7,10 @@ state={
 	
 	history={
 		victory_points = {
-			9262 3
+			9262 5
 		}
 		victory_points = {
-			3296 1 #Ventspils
+			3296 5 #Ventspils
 		}
 		owner = UBR
 		add_core_of = UBR

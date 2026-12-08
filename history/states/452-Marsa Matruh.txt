@@ -15,7 +15,7 @@ state={
 		}
 
 		victory_points = {
-			10061 2 # Mersa Matruh
+			10061 5 # Mersa Matruh
 		}
 
 		victory_points = {

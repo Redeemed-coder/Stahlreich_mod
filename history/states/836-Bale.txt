@@ -26,7 +26,7 @@ state = {
 		}
 		# Gaba
 		victory_points = { 
-			10775 1
+			10775 15
 		}
 		
 		owner = ETH

@@ -14,7 +14,7 @@ state={
 		add_core_of = UBR
 		add_core_of = LAT
 		victory_points = {
-			10493 1 #Valmiera
+			10493 5 #Valmiera
 		}
 		buildings = {
 			infrastructure = 3

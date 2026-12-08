@@ -9,7 +9,7 @@ state={
 	history={
 		owner = SYR
 		victory_points = {
-			13418 2 
+			13418 5 
 		}
 
 		buildings = {

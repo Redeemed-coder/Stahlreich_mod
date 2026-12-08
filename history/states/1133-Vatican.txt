@@ -5,7 +5,7 @@ state={
 	history={
 		owner = VAC
 		victory_points = {
-			13473 1 
+			13473 5 
 		}
 		buildings = {
 			infrastructure = 1

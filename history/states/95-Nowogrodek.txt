@@ -5,7 +5,7 @@ state={
 	history={
 
 		victory_points = {
-			9304 1
+			9304 5
 		}
 
 		

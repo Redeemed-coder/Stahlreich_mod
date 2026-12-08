@@ -17,19 +17,19 @@ state = {
 		add_core_of = SAB
 
 		victory_points = {
-			10199 2 # Sandakan
+			10199 10 # Sandakan
 		}
 
 		victory_points = {
-			12228 1 # Tawau
+			12228 5 # Tawau
 		}
 
 		victory_points = {
-			4282 1 # Kudat
+			4282 5 # Kudat
 		}
 
 		victory_points = {
-			10212 3 # Kota Kinabalu/Jesselton
+			10212 5 # Kota Kinabalu/Jesselton
 		}
 
 		buildings = {

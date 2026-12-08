@@ -17,7 +17,7 @@ state={
 		}
 
 		victory_points = {
-			7851 1 # Albazino
+			7851 10 # Albazino
 		}
 
 	}

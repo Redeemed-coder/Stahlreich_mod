@@ -1,0 +1,22 @@
+state = {
+	id = 1165
+	name = "STATE_1165"
+	manpower = 850000
+	state_category = rural
+
+	history = {
+		owner = TMS
+		add_core_of = TMS
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 1
+			air_base = 1
+		}
+	}
+
+	provinces = {
+		1593 4563 4599 7477 7563 10359 10406 10510 12359
+	}
+
+	local_supplies = 0.0
+}

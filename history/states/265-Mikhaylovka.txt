@@ -13,7 +13,7 @@ state={
 		}
 		add_core_of = DVG
 		victory_points = {
-			487 1
+			487 5
 		}
 	}
 

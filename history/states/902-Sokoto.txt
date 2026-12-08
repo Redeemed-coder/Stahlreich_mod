@@ -15,7 +15,7 @@ state = {
 		}
 
 		victory_points = {
-			1891 1 # Sokoto
+			1891 10 # Sokoto
 		}
 
 	}

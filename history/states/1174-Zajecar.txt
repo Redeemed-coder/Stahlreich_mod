@@ -1,0 +1,25 @@
+state = {
+	id = 1174
+	name = "STATE_1174"
+	manpower = 304000
+	state_category = town
+	history = {
+		owner = SER
+		victory_points = {
+			9756 1
+		}
+		victory_points = {
+			13494 1
+		}
+
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 1
+		}
+		add_core_of = SER
+	}
+	provinces = {
+		9756 13492 13494
+	}
+	local_supplies = 0.0
+}

@@ -10,7 +10,7 @@ state = {
 		add_core_of = UKR
 
 		victory_points = {
-			11405 1 # Zaporozhe
+			11405 5 # Zaporozhe
 		}
 
 		buildings = {

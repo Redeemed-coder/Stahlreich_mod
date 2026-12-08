@@ -13,7 +13,7 @@ state = {
 		add_claim_by = FRA
 
 		victory_points = {
-			11573 1 # Annecy
+			11573 5 # Annecy
 		}
 
 		buildings = {

@@ -1,7 +1,7 @@
 state = {
 	id = 1068
 	name = "STATE_1068"
-	manpower = 284000
+	manpower = 164000
 	
 	state_category = pastoral
 
@@ -11,11 +11,7 @@ state = {
 		add_core_of = LAO
 
 		victory_points = {
-			1592 1 # Champasak 
-		}
-
-		victory_points = {
-			1563 2 # Pakse 
+			1563 10 # Pakse 
 		}
 
 		buildings = {
@@ -25,7 +21,7 @@ state = {
 	}
 
 	provinces = {
-		1374 1592 1563 1577 4554 7426 10453 12210 
+		1374 1563 1577 4554 7426 10453 12210 
 	}
 
 	local_supplies = 0.0 

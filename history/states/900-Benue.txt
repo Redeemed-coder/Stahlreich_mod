@@ -16,7 +16,7 @@ state = {
 		add_core_of = BIA
 
 		victory_points = {
-			8034 2 # Enugu
+			8034 15 # Enugu
 		} 
 
 		buildings = {

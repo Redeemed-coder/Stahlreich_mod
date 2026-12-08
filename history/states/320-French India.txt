@@ -11,7 +11,7 @@ state = {
 		add_core_of = RAJ
 
 		victory_points = {
-			10149 1 # Pondicherry
+			10149 5 # Pondicherry
 		}
 
 		buildings = {

@@ -10,7 +10,7 @@ state={
 		owner = SYR
 
 		victory_points = {
-			4111 5 # Damascus 
+			4111 15 # Damascus 
 		}
 
 		buildings = {

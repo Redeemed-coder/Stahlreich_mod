@@ -6,7 +6,7 @@ state={
 		owner = GAM
 		add_core_of = GAM
 		victory_points = {
-			4989 1 
+			4989 10 
 		}
 		buildings = {
 			infrastructure = 2

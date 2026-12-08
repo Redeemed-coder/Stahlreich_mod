@@ -18,7 +18,7 @@ state={
 		owner = PAK
 
 		victory_points = {
-			12774 1 # Gwadar
+			12774 5 # Gwadar
 		}
 
 		buildings = {

@@ -10,10 +10,10 @@ state={
 		add_core_of = GEN
 		add_core_of = POL
 		victory_points = {
-			3544 25
+			3544 30
 		}
 		victory_points = {
-			402 1
+			402 5
 		}
 		buildings = {
 			infrastructure = 4

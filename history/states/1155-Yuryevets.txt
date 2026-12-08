@@ -8,7 +8,7 @@ state = {
 		owner = NZN
 		add_core_of = NZN
 		victory_points = {
-			11239 3 # Yuryevets
+			11239 5 # Yuryevets
 		}
 		buildings = {
 			infrastructure = 2

@@ -13,7 +13,7 @@ state=
 			infrastructure = 3
 		}
 		victory_points = {
-			665 1
+			665 5
 		}
 		owner = GER
 		add_core_of = GER

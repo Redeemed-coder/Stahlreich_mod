@@ -25,7 +25,7 @@ state = {
 		}
 
 		victory_points = {
-			2050 5 # Lagos
+			2050 20 # Lagos
 		}
 
 	}

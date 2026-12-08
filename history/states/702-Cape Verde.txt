@@ -11,7 +11,7 @@ state = {
 		add_core_of = CBV
 
 		victory_points = {
-			13014 1 # Praia
+			13014 10 # Praia
 		}
 
 		buildings = {

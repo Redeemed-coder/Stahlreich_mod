@@ -12,7 +12,7 @@ state={
 		add_core_of = AFA
 		add_core_of = SOM
 		victory_points = {
-			8124 1
+			8124 5
 		}
 		buildings = {
 			infrastructure = 2

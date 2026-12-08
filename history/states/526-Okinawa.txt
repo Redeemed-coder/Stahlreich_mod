@@ -24,7 +24,7 @@ state = {
 		}
 
 		victory_points = {
-			11932 10 # Naha
+			11932 15 # Naha
 		}
 		strategic_province_location = {
 		 	defensible_coastline = 11932

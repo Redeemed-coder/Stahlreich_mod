@@ -18,23 +18,23 @@ state = {
 		add_core_of = VIN
 		
 		victory_points = {
-			4075 10 # Hanoi 
+			4075 20 # Hanoi 
 		}
 
 		victory_points = {
-			9948 1 # Lang Son 
+			9948 5 # Lang Son 
 		}
 
 		victory_points = {
-			12065 1 # Cao Bang 
+			12065 5 # Cao Bang 
 		}
 
 		victory_points = {
-			12319 1 # Lào Cai
+			12319 5 # Lào Cai
 		}
 
 		victory_points = {
-			4119 2 # Haiphong
+			4119 10 # Haiphong
 		}
 
 		buildings = {

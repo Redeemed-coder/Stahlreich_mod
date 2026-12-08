@@ -13,7 +13,7 @@ state = {
 		add_core_of = FSA
 
 		victory_points = {
-			13468 2 # Aden 
+			13468 10 # Aden 
 		}
 
 		buildings = {

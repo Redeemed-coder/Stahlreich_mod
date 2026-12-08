@@ -1,0 +1,23 @@
+state = {
+	id = 1162
+	name = "STATE_1162"
+	manpower = 120000
+	state_category = rural
+
+	history = {
+		owner = SIA
+		add_core_of = SIA
+		buildings = {
+			infrastructure = 1
+		}
+		victory_points = {
+			1592 5 # Champasak
+		}
+	}
+
+	provinces = {
+		1592
+	}
+
+	local_supplies = 0.0
+}

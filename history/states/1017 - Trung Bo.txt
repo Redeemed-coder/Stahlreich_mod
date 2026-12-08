@@ -23,7 +23,7 @@ state = {
 		}
 
 		victory_points = {
-			4379 3 # Hué
+			4379 5 # Hué
 		}
 
 	}

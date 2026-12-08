@@ -6,7 +6,7 @@ state={
 
 	history={
 		victory_points = {
-			13417 2
+			13417 5
 		}
 		owner = ITA
 		add_core_of = ITA

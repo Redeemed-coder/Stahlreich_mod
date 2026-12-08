@@ -11,7 +11,7 @@ state={
 
 	history={
 		victory_points = {
-			10329 1
+			10329 5
 		}
 		owner = URL
 		buildings = {

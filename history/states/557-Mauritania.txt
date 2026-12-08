@@ -10,7 +10,7 @@ state={
 		owner = MRT
 		add_core_of = MRT
 		victory_points = {
-			5034 1
+			5034 10
 		}
 		buildings = {
 			infrastructure = 1

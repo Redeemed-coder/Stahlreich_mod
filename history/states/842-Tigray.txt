@@ -25,13 +25,13 @@ state={
 
 		}
 		victory_points = {
-			2072 2 
+			2072 15 
 		}
 		victory_points = {
-			13237 1 
+			13237 5 
 		}
 		victory_points = {
-			13238 1 
+			13238 5 
 		}
 		owner = ETH
 		add_core_of = ETH

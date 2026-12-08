@@ -17,7 +17,7 @@ state={
 		}
 		add_core_of = SDR
 		victory_points = {
-			7789 1
+			7789 5
 		}
 	}
 

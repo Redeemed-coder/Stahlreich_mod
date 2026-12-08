@@ -12,10 +12,10 @@ state = {
 		owner = CAD
 		add_core_of = CAD
 		victory_points = {
-			12594 2 # Seipalatinsk
+			12594 5 # Seipalatinsk
 		}
 		victory_points = {
-			7350 1 # Kurchatov
+			7350 5 # Kurchatov
 		}
 
 		buildings = {

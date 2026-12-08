@@ -12,7 +12,7 @@ state = {
 		add_claim_by = SOV
 
 		victory_points = {
-			11159 1 # Petrozavodsk/Äänislinna
+			11159 10 # Petrozavodsk/Äänislinna
 		}
 
 		buildings = {

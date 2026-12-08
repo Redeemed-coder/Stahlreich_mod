@@ -17,7 +17,7 @@ state = {
 		add_core_of = PRE
 
 		victory_points = {
-			587 5 # Köln
+			587 30 # Köln
 		}
 
 		#victory_points = {

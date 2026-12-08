@@ -14,7 +14,7 @@ state = {
 		}
 
 		victory_points = {
-			11448 1
+			11448 5
 		}
 
 		buildings = {

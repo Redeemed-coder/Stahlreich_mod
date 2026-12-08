@@ -13,7 +13,7 @@ state=
 		owner = AOI
 		add_core_of = SOM
 		victory_points = {
-			12991 3 
+			12991 15 
 		}
 		buildings = {
 			infrastructure = 2

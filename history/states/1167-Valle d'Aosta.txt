@@ -1,0 +1,24 @@
+state = {
+	id = 1167
+	name = "STATE_1167"
+	manpower = 100959
+	state_category = town
+	resources = {
+		steel = 2 # Cogne iron ore mining
+	}
+	history = {
+		owner = ITA
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 1 # Cogne special-steel works at Aosta
+		}
+		victory_points = {
+			611 5 # Aosta
+		}
+		add_core_of = ITA
+	}
+	provinces = {
+		611
+	}
+	local_supplies = 0.0
+}

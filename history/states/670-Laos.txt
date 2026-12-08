@@ -11,11 +11,11 @@ state = {
 		add_core_of = LAO
 
 		victory_points = {
-			1464 3 # Vientiane 
+			1464 15 # Vientiane 
 		}
 
 		victory_points = {
-			4613 2 # Luang Prabang 
+			4613 5 # Luang Prabang 
 		}
 
 		buildings = {

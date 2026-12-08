@@ -8,7 +8,7 @@ state = {
 
 	history = {
 		victory_points = {
-			9259 1 
+			9259 15 
 		}
 		owner = NZN
 		buildings = {

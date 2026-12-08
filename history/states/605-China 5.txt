@@ -12,7 +12,7 @@ state = {
 		add_core_of = PRC
 
 		victory_points = {
-			11865 1 # Wanxian
+			11865 5 # Wanxian
 		}
 
 		buildings = {

@@ -5,7 +5,7 @@ state={
 	history={
 		owner = SNM
 		victory_points = {
-			13474 1 
+			13474 5 
 		}
 		buildings = {
 			infrastructure = 2

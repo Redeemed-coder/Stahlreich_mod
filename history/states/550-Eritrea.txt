@@ -13,13 +13,13 @@ state=
 		owner = AOI
 		add_core_of = ERI
 		victory_points = { #Massaua
-			12766 1
+			12766 15
 		}
 		victory_points = { #Asmara
-			13250 3
+			13250 5
 		}
 		victory_points = { #Biscia
-			12723 1
+			12723 5
 		}
 		buildings = {
 			infrastructure = 2

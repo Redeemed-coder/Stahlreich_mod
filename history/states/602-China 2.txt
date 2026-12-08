@@ -27,11 +27,11 @@ state={
 		}
 
 		victory_points = {
-			7097 5 # Changsha 
+			7097 10 # Changsha 
 		}
 
 		victory_points = {
-			12350 1 # Hengyang 
+			12350 5 # Hengyang 
 		}
 
 	}

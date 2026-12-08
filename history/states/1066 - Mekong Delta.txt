@@ -15,7 +15,7 @@ state = {
 		add_core_of = VIN
 
 		victory_points = {
-			4401 5 # Saigon
+			4401 15 # Saigon
 		}
 
 		buildings = {

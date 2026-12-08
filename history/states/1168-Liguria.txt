@@ -1,0 +1,27 @@
+state = {
+	id = 1168
+	name = "STATE_1168"
+	manpower = 1735349
+	state_category = large_city
+	history = {
+		owner = ITA
+		buildings = {
+			infrastructure = 4
+			industrial_complex = 4
+			arms_factory = 2
+			dockyard = 4
+			air_base = 2
+			6788 = {
+				naval_base = 6 # Port of Genoa
+			}
+		}
+		victory_points = {
+			6788 15 # Genoa
+		}
+		add_core_of = ITA
+	}
+	provinces = {
+		3772 6788 11891
+	}
+	local_supplies = 0.0
+}

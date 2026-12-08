@@ -5,7 +5,7 @@ state = {
 	history = {
 		owner = GEO
 		victory_points = {
-			11617 1 
+			11617 10 
 		}
 		buildings = {
 			infrastructure = 2

@@ -16,11 +16,11 @@ state = {
 		add_claim_by = MAL
 
 		victory_points = {
-			1291 1 # Alor Setar
+			1291 5 # Alor Setar
 		}
 
 		victory_points = {
-			12144 1 # Kangar 
+			12144 5 # Kangar 
 		}
 
 		buildings = {

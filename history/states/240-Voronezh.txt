@@ -11,10 +11,10 @@ state = {
 		owner = STA
 		add_core_of = STA
 		victory_points = {
-			9449 1 # Belgorod
+			9449 15 # Belgorod
 		}
 		victory_points = {
-			534 3 # Stary Oskol
+			534 20 # Stary Oskol
 		}
 
 		buildings = {

@@ -17,15 +17,15 @@ state = {
 		}
 
 		victory_points = {
-			9958 2
+			9958 10
 		}
 
 		victory_points = {
-			7656 1
+			7656 5
 		}
 
 		victory_points = {
-			11931 1
+			11931 10
 		}
 	}
 

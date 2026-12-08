@@ -20,15 +20,15 @@ state = {
 		}
 
 		victory_points = {
-			12071 3 # Luxor
+			12071 5 # Luxor
 		}
 
 		victory_points = {
-			11974 1 # Asyut
+			11974 5 # Asyut
 		}
 
 		victory_points = {
-			11999 1 # Aswan
+			11999 5 # Aswan
 		}
 
 	}

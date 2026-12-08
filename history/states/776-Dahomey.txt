@@ -9,7 +9,7 @@ state={
 		owner = DAH
 		add_core_of = DAH
 		victory_points = {
-			10919 1
+			10919 15
 		}
 		buildings = {
 			infrastructure = 2

@@ -9,7 +9,7 @@ state={
 		owner = FFR
 		add_core_of = IVO
 		victory_points = {
-			10803 1
+			10803 20
 		}
 		buildings = {
 			infrastructure = 2

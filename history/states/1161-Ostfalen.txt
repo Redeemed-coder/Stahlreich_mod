@@ -1,0 +1,26 @@
+state = {
+	id = 1161
+	name = "STATE_1161"
+	manpower = 1200000
+	state_category = city
+
+	history = {
+		owner = GER
+		add_core_of = GER
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 3
+			arms_factory = 1
+			air_base = 1
+		}
+		victory_points = {
+			3522 10 # Magdeburg
+		}
+	}
+
+	provinces = {
+		3522 6487 9238 9560 11359 11468 9456
+	}
+
+	local_supplies = 0.0
+}

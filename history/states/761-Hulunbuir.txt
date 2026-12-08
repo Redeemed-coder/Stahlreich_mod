@@ -16,19 +16,19 @@ state={
 		add_core_of = PRC
 
 		victory_points = {
-			10612 1 # Manzhouli
+			10612 5 # Manzhouli
 		}
 
 		victory_points = {
-			1776 1 # Genhe
+			1776 5 # Genhe
 		}
 
 		victory_points = {
-			7697 1 # Hailar
+			7697 5 # Hailar
 		}
 
 		victory_points = {
-			12690 1 # Tauran
+			12690 5 # Tauran
 		}
 
 		buildings = {

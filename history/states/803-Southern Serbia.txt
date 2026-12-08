@@ -4,17 +4,21 @@ state={
 	name="STATE_803"
 
 	history={
-		owner = BUL
+		owner = SER
+		victory_points = {
+			13484 5
+		}
+
 		buildings = {
 			infrastructure = 2
 
 		}
-		add_core_of = BUL
+		add_core_of = SER
 
 	}
 
 	provinces={
-		11857 11868 11832 
+		 9890 13484 
 	}
 	manpower=210000
 	buildings_max_level_factor=1.000

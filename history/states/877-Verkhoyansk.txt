@@ -4,7 +4,7 @@ state = {
 
 	history = {
 		victory_points = {
-			12549 1 
+			12549 5 
 		}
 		buildings = {
 			infrastructure = 1

@@ -10,11 +10,11 @@ state = {
 		add_core_of = CHI
 
 		victory_points = {
-			7965 3
+			7965 5
 		}
 
 		victory_points = {
-			10863 1
+			10863 5
 		}
 
 		buildings = {

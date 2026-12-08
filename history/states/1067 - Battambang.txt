@@ -9,11 +9,15 @@ state = {
 		add_core_of = CAM
 
 		victory_points = {
-			4251 1 # Battambang
+			4251 5 # Battambang
 		}
 
 		victory_points = {
-			10467 1 # Angkor 
+			10467 5 # Angkor 
+		}
+
+		victory_points = {
+			4302 5 # Siem Reap
 		}
 
 		buildings = {
@@ -22,7 +26,7 @@ state = {
 	}
 
 	provinces = {
-		4251 10134 10177 10467 12460 12447 
+		4251 10134 10177 10467 12460 12447 4302 1353 
 	}
 
 	buildings_max_level_factor = 1.000

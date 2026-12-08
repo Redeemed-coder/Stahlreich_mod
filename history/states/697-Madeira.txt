@@ -8,7 +8,7 @@ state={
 	history={
 		owner = USA
 		victory_points = {
-			3118 1
+			3118 5
 		}
 		buildings = {
 			infrastructure = 2

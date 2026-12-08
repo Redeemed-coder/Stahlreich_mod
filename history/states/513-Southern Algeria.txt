@@ -10,7 +10,7 @@ state={
 		owner = ALG
 		add_core_of = ALG
 		victory_points = {
-			12034 1 
+			12034 5 
 		}
 		buildings = {
 			infrastructure = 1

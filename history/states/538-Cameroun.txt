@@ -14,7 +14,7 @@ state = {
 		add_core_of = COG
 
 		victory_points = {
-			988 2
+			988 5
 		}
 
 		buildings = {

@@ -18,11 +18,11 @@ state = {
 		add_core_of = PRE
 
 		victory_points = { 
-			11435 1 # Bitburg
+			11435 5 # Bitburg
 		}
 
 		victory_points = { 
-			3423 3 # Koblenz
+			3423 5 # Koblenz
 		}
 
 		buildings = {
@@ -64,7 +64,7 @@ state = {
 	}
 
 	provinces = {
-		563 3423 3558 11435 11470 11494 11547 
+		563 3423 3558 11435 11470 11494 11547 13479 529
 	}
 	
 	local_supplies = 0.0 

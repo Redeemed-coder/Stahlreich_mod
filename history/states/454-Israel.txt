@@ -20,7 +20,7 @@ state = {
 			}
 		}
 		victory_points = {
-			13457 3 # Jerusalem
+			13457 15 # Jerusalem
 		}
 		
 	}

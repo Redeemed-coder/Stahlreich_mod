@@ -9,7 +9,7 @@ state = {
 		add_core_of = SUD
 
 		victory_points = {
-			2096 1 
+			2096 5 
 		}
 		
 		buildings = {

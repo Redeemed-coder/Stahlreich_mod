@@ -18,7 +18,7 @@ state = {
 		}
 		add_core_of = SMR
 		victory_points = {
-			6502 1
+			6502 5
 		}
 	}
 

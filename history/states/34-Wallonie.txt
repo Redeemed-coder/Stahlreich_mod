@@ -23,7 +23,7 @@ state = {
 		}
 
 		victory_points = {
-			9536 3 # Charleroi
+			9536 10 # Charleroi
 		}
 
 		buildings = {

@@ -18,11 +18,11 @@ state = {
 		}
 
 		victory_points = {
-			6701 3 # Makhachkala
+			6701 15 # Makhachkala
 		}
 
 		victory_points = {
-			7624 1 # Derbent
+			7624 5 # Derbent
 		}
 
 		add_core_of = CIN

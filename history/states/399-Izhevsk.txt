@@ -16,7 +16,7 @@ state = {
 		add_core_of = PRM
 		
 		victory_points = {
-			6278 1 
+			6278 15 
 		}
 	}
 

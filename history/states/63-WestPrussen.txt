@@ -21,7 +21,7 @@ state = {
 		}
 
 		victory_points = {
-			11372 3 # Köslin
+			11372 5 # Köslin
 		}
 
 		buildings = {

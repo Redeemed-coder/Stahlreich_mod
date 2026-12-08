@@ -15,7 +15,7 @@ state = {
 		add_core_of = UAE
 
 		victory_points = {
-			7960 1 # Abu Dhabi
+			7960 10 # Abu Dhabi
 		}
 
 		buildings = {

@@ -12,7 +12,7 @@ state = {
 		add_core_of = NGR
 
 		victory_points = {
-			2056 1 # Niamey
+			2056 15 # Niamey
 		}
 
 		buildings = {

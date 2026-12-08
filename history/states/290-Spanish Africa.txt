@@ -15,13 +15,13 @@ state={
 		owner = MOR
 		add_core_of = MOR
 		victory_points = {
-			9945 3
+			9945 15
 		}
 		victory_points = {
-			12100 2
+			12100 5
 		}
 		victory_points = {
-			12087 1
+			12087 5
 		}
 		buildings = {
 			infrastructure = 2

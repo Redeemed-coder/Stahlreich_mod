@@ -17,7 +17,7 @@ state = {
 		add_core_of = BRN
 
 		victory_points = {
-			7387 2 # Brunei Town
+			7387 10 # Brunei Town
 		}
 
 		buildings = {

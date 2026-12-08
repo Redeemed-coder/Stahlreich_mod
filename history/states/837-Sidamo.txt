@@ -27,13 +27,13 @@ state = {
 		}
 		
 		victory_points = { 
-			8019 1 
+			8019 15 
 		}
 		victory_points = { 
-			13246 2 
+			13246 5 
 		}
 		victory_points = { 
-			13247 1 
+			13247 5 
 		}
 		
 		owner = ETH

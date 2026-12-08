@@ -10,7 +10,7 @@ state={
 		add_core_of = MAD
 		owner = PMD
 		victory_points = {
-			5128 1
+			5128 20
 		}
 		buildings = {
 			infrastructure = 1

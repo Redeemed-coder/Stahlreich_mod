@@ -9,7 +9,7 @@ state={
 	history={
 		owner = OMS
 		victory_points = {
-			4824 1
+			4824 5
 		}
 		buildings = {
 			infrastructure = 2

@@ -16,7 +16,7 @@ state={
 		}
 
 		victory_points = {
-			5105 3 # Quetta
+			5105 15 # Quetta
 		}
 
 	}

@@ -13,7 +13,7 @@ state={
 		}
 		add_core_of = SDR
 		victory_points = {
-			4800 1 #Oyrot-Tura/Gorno-Altaysk
+			4800 10 #Oyrot-Tura/Gorno-Altaysk
 		}
 	}
 

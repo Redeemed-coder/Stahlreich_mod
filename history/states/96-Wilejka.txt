@@ -7,7 +7,7 @@ state={
 	
 	history={
 		victory_points = {
-			406 1
+			406 5
 		}
 		owner = BLR
 		buildings = {

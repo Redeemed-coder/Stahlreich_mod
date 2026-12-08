@@ -1,0 +1,25 @@
+state = {
+	id = 1164
+	name = "STATE_1164"
+	manpower = 403500
+	state_category = city
+
+	history = {
+		owner = CAM
+		add_core_of = CAM
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 2
+			air_base = 1
+		}
+		victory_points = {
+			7376 10 # Phnom Penh
+		}
+	}
+
+	provinces = {
+		7376
+	}
+
+	local_supplies = 0.0
+}

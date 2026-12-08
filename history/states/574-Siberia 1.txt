@@ -11,7 +11,7 @@ state = {
 		add_core_of = YAK
 
 		victory_points = {
-			10641 1
+			10641 10
 		}
 		buildings = {
 			infrastructure = 1

@@ -17,10 +17,10 @@ state = {
 		add_core_of = URL
 
 		victory_points = {
-			10256 3 # Magnitogorsk
+			10256 15 # Magnitogorsk
 		}
 		victory_points = {
-			4311 1 # Beloretsk
+			4311 5 # Beloretsk
 		}
 
 	}

@@ -19,7 +19,7 @@ state={
 		}
 		
 		victory_points = {
-			1071 1 
+			1071 5 
 		}		
 		buildings = {
 			infrastructure = 3 #was: 5

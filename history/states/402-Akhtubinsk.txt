@@ -8,7 +8,7 @@ state={
 	history={
 		owner = KAZ
 		victory_points = {
-			7341 1
+			7341 5
 		}
 		add_core_of = KAZ
 		buildings = {

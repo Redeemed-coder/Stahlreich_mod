@@ -6,7 +6,7 @@ state={
 		add_core_of = KYR
 		owner = KYR
 		victory_points = {
-			12583 1
+			12583 15
 		}
 		buildings = {
 			infrastructure = 1

@@ -16,7 +16,7 @@ state = {
 			infrastructure = 2
 		}
 		victory_points = {
-			3672 5 
+			3672 15 
 		}
 		add_core_of = CIN
 	}

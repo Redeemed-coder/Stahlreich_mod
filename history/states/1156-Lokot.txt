@@ -7,7 +7,7 @@ state = {
 	history = {
 		owner = LKT
 		victory_points = {
-			6386 1
+			6386 5
 		}
 		add_core_of = LKT
 		buildings = {

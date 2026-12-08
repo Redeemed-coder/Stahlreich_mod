@@ -15,11 +15,11 @@ state = {
 		add_core_of = RCG
 
 		victory_points = {
-			8193 3 #Brazzaville
+			8193 15 #Brazzaville
 		}
 
 		victory_points = {
-			12975 1 #Loango
+			12975 5 #Loango
 		}
 
 		buildings = {

@@ -11,7 +11,7 @@ state={
 		add_core_of = UBR
 		add_core_of = EST
 		victory_points = {
-			3174 3 #Parnu
+			3174 5 #Parnu
 		}
 		buildings = {
 			infrastructure = 3

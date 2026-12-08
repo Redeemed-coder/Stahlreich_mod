@@ -12,7 +12,7 @@ state = {
 	history = {
 		owner = IRK
 		victory_points = {
-			4705 1 
+			4705 15 
 		}
 		buildings = {
 			infrastructure = 2

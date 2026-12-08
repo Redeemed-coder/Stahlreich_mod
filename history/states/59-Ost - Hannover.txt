@@ -16,19 +16,19 @@ state = {
 		add_core_of = PRE
 
 		victory_points = {
-			3326 5 # Bremen
+			3326 10 # Bremen
 		}
 
 		victory_points = {
-			374 2 # Cuxhaven
+			374 5 # Cuxhaven
 		}
 
 		victory_points = {
-			6298 1 # Lüneburg
+			6298 5 # Lüneburg
 		}
 
 		victory_points = {
-			6377 10 # Hannover
+			6377 20 # Hannover
 		}
 
 		buildings = {
@@ -56,7 +56,7 @@ state = {
 	}
 
 	provinces={
-		374 526 3271 3326 3395 6218 6263 6298 6325 6349 6377 6513 9264 9375 11402 11468 11493 9238 
+		374 526 3271 3326 3395 6218 6263 6298 6325 6349 6377 6513 9264 11402 11493 9375
 	}
 
 	local_supplies = 0.0 

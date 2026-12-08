@@ -19,7 +19,7 @@ state={
 			industrial_complex = 1
 		}
 		victory_points = {
-			2015 2 # Kashgar
+			2015 5 # Kashgar
 		}
 	}
 

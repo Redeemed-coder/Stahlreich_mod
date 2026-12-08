@@ -9,7 +9,7 @@ state={
 		owner = GNA
 		add_core_of = GNA
 		victory_points = {
-			1909 1 
+			1909 10 
 		}
 		buildings = {
 			infrastructure = 2

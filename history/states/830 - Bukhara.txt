@@ -9,7 +9,7 @@ state = {
 		owner = UZB
 		
 		victory_points = {
-			1573 2 
+			1573 20 
 		}
 		
 		buildings = {

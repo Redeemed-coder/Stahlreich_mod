@@ -15,7 +15,7 @@ state = {
 		add_core_of = UKR
 
 		victory_points = {
-			721 1 # Kherson
+			721 5 # Kherson
 		}
 		
 		buildings = {

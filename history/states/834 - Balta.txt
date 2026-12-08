@@ -12,10 +12,10 @@ state = {
 		add_core_of = UKR
 		add_claim_by = ROM
 		victory_points = {
-			3757 2 
+			3757 5 
 		}
 		victory_points = {
-			741 1 
+			741 5 
 		}
 		buildings = {
 		

@@ -9,7 +9,7 @@ state={
 	history={
 		owner = SDR
 		victory_points = {
-			7274 3 
+			7274 20 
 		}
 		buildings = {
 			infrastructure = 2

@@ -13,7 +13,7 @@ state = {
 		}
 		add_core_of = CIN
 		victory_points = {
-			11614 1
+			11614 10
 		}
 	}
 

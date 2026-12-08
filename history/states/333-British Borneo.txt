@@ -19,7 +19,7 @@ state = {
 		add_core_of = SAR
 
 		victory_points = {
-			1208 3 # Kuching
+			1208 15 # Kuching
 		}
 
 		buildings = {

@@ -18,7 +18,7 @@ state = {
 		add_core_of = PRE
 
 		victory_points = { 
-			9575 2 # Trier
+			9575 5 # Trier
 		}
 
 		victory_points = { 

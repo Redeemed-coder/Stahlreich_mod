@@ -9,7 +9,7 @@ state={
 	history={
 		owner = SVE
 		victory_points = {
-			1821 5
+			1821 20
 		}
 		buildings = {
 			infrastructure = 3 #was: 6

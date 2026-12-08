@@ -6,7 +6,7 @@ state = {
 	history = {
 	
 		victory_points = {
-			12465 1
+			12465 10
 		}
 		owner = KKP
 		buildings = {

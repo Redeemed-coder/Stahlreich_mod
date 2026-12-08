@@ -6,7 +6,7 @@ state={
 		owner = TOG
 		add_core_of = TOG
 		victory_points = {
-			1951 1
+			1951 15
 		}
 		buildings = {
 			infrastructure = 2

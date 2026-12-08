@@ -11,7 +11,7 @@ state = {
 		add_core_of = GER
 
 		victory_points = {
-			9263 5 # Gdynia
+			9263 15 # Gdynia
 		}
 
 		victory_points = {
@@ -19,7 +19,7 @@ state = {
 		}
 
 		victory_points = {
-			279 1 # Bydgoszcz
+			279 5 # Bydgoszcz
 		}
 
 		buildings = {

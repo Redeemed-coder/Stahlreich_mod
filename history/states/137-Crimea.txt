@@ -14,15 +14,15 @@ state = {
 		}
 
 		victory_points = {
-			9680 1 # Kerch
+			9680 5 # Kerch
 		}
 
 		victory_points = {
-			6704 1 # Yalta
+			6704 5 # Yalta
 		}
 
 		victory_points = {
-			705 3 # Simferopol
+			705 5 # Simferopol
 		}
 
 		buildings = {

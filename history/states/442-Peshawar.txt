@@ -10,7 +10,7 @@ state={
 
 	history={
 		victory_points = {
-			12763 3
+			12763 20
 		}
 		owner = PAK
 		buildings = {

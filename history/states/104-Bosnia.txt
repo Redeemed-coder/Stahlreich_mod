@@ -15,10 +15,10 @@ state={
 	history={
 		owner = CRO
 		victory_points = {
-			11899 5 
+			11899 20 
 		}
 		victory_points = {
-			6983 3
+			6983 5
 		}
 		buildings = {
 			infrastructure = 3

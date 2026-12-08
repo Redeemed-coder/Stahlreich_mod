@@ -15,7 +15,7 @@ state = {
 		}
 
 		victory_points = { #Tura
-			7805 1
+			7805 5
 		}
 
 	}

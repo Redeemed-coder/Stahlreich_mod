@@ -15,13 +15,13 @@ state = {
 
 		}
 		victory_points = {
-			3882 5
+			3882 15
 		}
 		add_core_of = BUL
 	}
 
 	provinces = {
-	 	907 974 3833 3865 3882 6886 11856 13416 
+	 	907 974 3833 3865 3882 6886 11856 13416 11832 
 	}
 	manpower = 1030650
 	buildings_max_level_factor = 1.000

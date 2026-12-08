@@ -27,11 +27,11 @@ state = {
 		}
 		# Gambeila
 		victory_points = { 
-			13244 2 
+			13244 15 
 		}
 		# Jiren (add VPs to this if creating the Jimma Sultanate)
 		victory_points = { 
-			7912 1  
+			7912 5  
 		}
 		
 		owner = ETH

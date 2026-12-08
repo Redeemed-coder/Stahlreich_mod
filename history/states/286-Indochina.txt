@@ -15,11 +15,11 @@ state = {
 		add_core_of = VIN
 
 		victory_points = {
-			12204 1 # Phan Rang
+			12204 20 # Phan Rang
 		}
 
 		victory_points = {
-			10309 2 # Tourane
+			10309 5 # Tourane
 		}
 
 		buildings = {

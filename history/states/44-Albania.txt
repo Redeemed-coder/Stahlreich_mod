@@ -11,16 +11,16 @@ state = {
 	history = {
 		owner = ALB
 		victory_points = {
-			9914 5 
+			9914 10 
 		}
 		victory_points = {
-			11767 2 
+			11767 5 
 		}
 		victory_points = {
-			13255 2
+			13255 5
 		}
 		victory_points = {
-			6900 2
+			6900 5
 		}
 		buildings = {
 			infrastructure = 2 

@@ -10,7 +10,7 @@ state = {
 
 		owner = TAJ
 		victory_points = {
-			1384 1
+			1384 20
 		}
 		buildings = {
 			infrastructure = 1

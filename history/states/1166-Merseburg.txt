@@ -1,0 +1,27 @@
+state = {
+	id = 1166
+	name = "STATE_1166"
+	manpower = 0
+	buildings_max_level_factor = 1
+	state_category = rural
+
+	history = {
+		owner = GER
+		add_core_of = GER
+		victory_points = {
+			425 5 # Weimar
+		}
+		victory_points = { 
+			538 5 # Jena
+		}
+		victory_points = { 
+			6582 10 # Halle
+		}
+	}
+
+	provinces = {
+		425 538 6441 6501 6582 11545
+	}
+
+	local_supplies = 0
+}

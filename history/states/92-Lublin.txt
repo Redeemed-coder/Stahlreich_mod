@@ -4,7 +4,7 @@ state={
 
 	history={
 		victory_points = {
-			11399 1 
+			11399 5 
 		}
 		owner = GEN
 		add_core_of = GEN

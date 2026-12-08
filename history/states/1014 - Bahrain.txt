@@ -10,7 +10,7 @@ state = {
 		add_core_of = BHR
 
 		victory_points = {
-			13313 2 # Manama
+			13313 5 # Manama
 		}
 
 		buildings = {
