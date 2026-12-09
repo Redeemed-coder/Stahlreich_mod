@@ -9,10 +9,10 @@ state = {
 	history = {
 		owner = SER
 		victory_points = {
-			630 5
+			6634 5
 		}
 		victory_points = {
-			6634 1
+			630 1
 		}
 
 		buildings = {
@@ -21,8 +21,6 @@ state = {
 		}
 		add_core_of = SER
 	}
-	provinces = {
-		630 6634
-	}
+	provinces = {630 6634}
 	local_supplies = 0.0
 }

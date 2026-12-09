@@ -24,9 +24,7 @@ state={
 		add_core_of = BHU
 	}
 
-	provinces={
-		8010 12860 
-	}
+	provinces={8010 12860}
 
 	local_supplies=0.0 
 }

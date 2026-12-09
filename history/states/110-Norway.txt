@@ -33,9 +33,7 @@ state = {
 		add_core_of = NOR
 	}
 
-	provinces={
-		14 3007 3171 6115 9103 11078 11151 11184  
-	}
+	provinces={14 3007 3171 6115 9103 11078 11151 11184}
 
 	local_supplies=0.0 
 }

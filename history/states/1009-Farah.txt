@@ -7,9 +7,7 @@ state={
 		chromium = 7
 	}
 
-	provinces={
-		2017 2062 2078 1948 2101
-	}
+	provinces={2017 2062 2078 1948 2101}
 	history={
 		owner = AFG
 		buildings = {

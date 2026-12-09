@@ -1,0 +1,22 @@
+state = {
+	id = 1189
+	name = "STATE_1189"
+	manpower = 250000
+	state_category = town
+	resources = {
+		coal = 3
+	}
+	history = {
+		owner = CRO
+				victory_points = {
+			13504 5 # Tuzla
+		}
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 1
+		}
+		add_core_of = CRO
+	}
+	provinces={13504 13505}
+	local_supplies = 0.0
+}

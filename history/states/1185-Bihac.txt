@@ -1,0 +1,18 @@
+state = {
+	id = 1185
+	name = "STATE_1185"
+	manpower = 81565
+	state_category = pastoral
+	history = {
+		owner = CRO
+				victory_points = {
+			6614 1 # Bihac
+		}
+		buildings = {
+			infrastructure = 1
+		}
+		add_core_of = CRO
+	}
+	provinces={6614}
+	local_supplies = 0.0
+}

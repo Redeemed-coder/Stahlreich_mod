@@ -29,9 +29,7 @@ state=
 		}
 
 	}
-	provinces={
-		2031 8017 12865
-	}
+	provinces={2031 8017 12865}
 
 	local_supplies=0.0 
 }

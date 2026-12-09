@@ -1,0 +1,23 @@
+state = {
+	id = 1180
+	name = "STATE_1180"
+	manpower = 260000
+	state_category = town
+	history = {
+		owner = CRO
+				victory_points = {
+			591 1 # Senj
+		}
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 1
+			dockyard = 1
+			11901 = {
+				naval_base = 1
+			}
+		}
+		add_core_of = CRO
+	}
+	provinces={591 11901}
+	local_supplies = 0.0
+}

@@ -34,9 +34,7 @@ state={
 		add_core_of = EGY
 	}
 
-	provinces={
-		1071 4076 4145 7091 7164 10073 11964  
-	}
+	provinces={1071 4076 4145 7091 7164 10073 11964}
 
 	local_supplies=0.0 
 }

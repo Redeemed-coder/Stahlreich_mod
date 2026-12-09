@@ -23,9 +23,7 @@ state = {
 
 	}
 
-	provinces = {
-		778 6609 9603 9745 11573 6784 764
-	}
+	provinces = {778 6609 9603 9745 11573 6784 764}
 	
 	buildings_max_level_factor = 1.000
 

@@ -1,9 +1,7 @@
 state={
 	id=748
 	name="STATE_748"
-	provinces={
-		1010 4325 9939 10763 
-	}
+	provinces={1010 4325 9939 10763}
 	history={
 		owner = CHI
 		add_core_of = CHI

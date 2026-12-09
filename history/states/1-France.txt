@@ -21,9 +21,7 @@ state={
 		add_core_of = FRA
 	}
 
-	provinces={
-		3838 9851 11804 
-	}
+	provinces={3838 9851 11804}
 
 	local_supplies=0.0 
 }

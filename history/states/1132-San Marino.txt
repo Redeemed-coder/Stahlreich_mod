@@ -14,9 +14,7 @@ state={
 
 	}
 
-	provinces={
-		13474 
-	}
+	provinces={13474}
 	manpower=15000
 	buildings_max_level_factor=1.000
 	

@@ -25,9 +25,7 @@ state = {
 		add_core_of = FRR
 	}
 
-	provinces={
-		105 3147 6192 10207 12530
-	}
+	provinces={105 3147 6192 10207 12530}
 
 	local_supplies = 0.0 
 }

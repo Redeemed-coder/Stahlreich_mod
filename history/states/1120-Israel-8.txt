@@ -15,10 +15,6 @@ state={
 			infrastructure = 4
 			industrial_complex = 2
 			arms_factory = 1
-			dockyard = 1
-			13463 = {
-				naval_base = 3
-			}
 		}
 
 		victory_points = {
@@ -26,9 +22,7 @@ state={
 		}
 	}
 
-	provinces={
-		13463
-	}
+	provinces={13463}
 	buildings_max_level_factor=1.000
 	local_supplies=4.000
 }

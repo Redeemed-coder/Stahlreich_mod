@@ -15,9 +15,7 @@ state = { # Jan Mayen
 	}
 
 
-	provinces = {
-		13272
-	}
+	provinces = {13272}
 	
 	local_supplies=0.000
 }

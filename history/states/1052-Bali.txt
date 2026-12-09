@@ -20,9 +20,7 @@ state={
 		}
 	}
 
-	provinces={
-		4273 13386 13385
-	}
+	provinces={4273 13386 13385}
 	manpower = 1029335
 	state_category = small_island
 

@@ -1,0 +1,19 @@
+state = {
+	id = 1191
+	name = "STATE_1191"
+	manpower = 200000
+	state_category = town
+	history = {
+		owner = CRO
+				victory_points = {
+			11741 1 # Visegrad
+		}
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 1
+		}
+		add_core_of = CRO
+	}
+	provinces={953 982 11741 13500 13502}
+	local_supplies = 0.0
+}

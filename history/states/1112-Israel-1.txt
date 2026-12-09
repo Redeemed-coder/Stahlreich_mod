@@ -20,9 +20,7 @@ state={
 		}
 	}
 
-	provinces={
-		1015 13450 13453
-	}
+	provinces={1015 13450 13453}
 	buildings_max_level_factor=1.000
 	local_supplies=1.000
 }

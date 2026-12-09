@@ -22,9 +22,7 @@ state = {
 		add_core_of = ECU
 	}
 
-	provinces = {
-		8149 10942 13289 13290
-	}
+	provinces = {8149 10942 13289 13290}
 
 	local_supplies = 6.0 
 }

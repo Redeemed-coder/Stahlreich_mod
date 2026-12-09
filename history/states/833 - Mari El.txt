@@ -17,9 +17,7 @@ state = {
 		add_core_of = NZN
 	}
 
-	provinces={
-		325 3361 6307 6372 6403 9270 9280 9402 11255
-	}
+	provinces={325 3361 6307 6372 6403 9270 9280 9402 11255}
 
 	local_supplies = 0.0 
 }

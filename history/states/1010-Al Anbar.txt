@@ -16,9 +16,7 @@ state = {
 		}
 	}
 
-	provinces = {
-		1631 4951 12413 
-	}
+	provinces = {1631 4951 12413}
 	
 	buildings_max_level_factor = 1.000
 	local_supplies = 0.000

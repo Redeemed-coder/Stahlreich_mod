@@ -22,9 +22,7 @@ state=
 		add_core_of = FIN
 	}
 	
-	provinces=	{
-		9228
-	}
+	provinces=	{9228}
 
 	local_supplies=0.0 
 }

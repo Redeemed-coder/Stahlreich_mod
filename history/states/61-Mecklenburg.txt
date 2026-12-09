@@ -20,6 +20,9 @@ state = {
 			11305 5 # Lübeck
 		}
 
+		victory_points = {
+			3258 5 # Neustrelitz 
+		}
 		buildings = {
 			infrastructure = 3
 			arms_factory = 3
@@ -32,9 +35,7 @@ state = {
 		
 	}
 
-	provinces={
-		268 293 321 9294 11276 11305 
-	}
+	provinces={268 293 321 9294 11276 11305 3258}
 
 	local_supplies=3.0 
 }

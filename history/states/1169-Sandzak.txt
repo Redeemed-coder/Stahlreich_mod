@@ -14,8 +14,6 @@ state = {
 		}
 		add_core_of = MNT
 	}
-	provinces = {
-		937 3922 13486 13489
-	}
+	provinces = {937 3922 13486 13489}
 	local_supplies = 0.0
 }

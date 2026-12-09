@@ -15,9 +15,7 @@ state={
 		}
 	}
 	
-	provinces={
-		13018 
-	}
+	provinces={13018}
 
 	local_supplies=0.0 
 }

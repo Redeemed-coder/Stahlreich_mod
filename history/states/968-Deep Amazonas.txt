@@ -1,9 +1,7 @@
 state={
 	id=968
 	name="STATE_968"
-	provinces={
-		5008 13277 13338 
-	}
+	provinces={5008 13277 13338}
 	history={
 		owner = BRA
 		add_core_of = BRA

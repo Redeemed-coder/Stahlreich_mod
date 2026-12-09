@@ -21,9 +21,7 @@ state={
 		add_core_of = AZR
 	}
 
-	provinces={
-		1896 2071 4755 4825 12793
-	}
+	provinces={1896 2071 4755 4825 12793}
 
 	local_supplies=4.0 
 }

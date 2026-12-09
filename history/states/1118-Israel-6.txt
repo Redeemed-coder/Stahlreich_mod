@@ -13,6 +13,9 @@ state={
 
 		buildings = {
 			infrastructure = 4
+			4206 = {
+				naval_base = 3
+			}
 			industrial_complex = 2
 			arms_factory = 1
 			air_base = 1
@@ -20,13 +23,14 @@ state={
 
 		victory_points = {
 			4206 15 # テルアビブ＝ヤッファ（経済・人口・外交の中心都市）
-			1065 5  # ネタニヤ（シャロン平野の主要都市）
+		}
+
+		victory_points = {
+			1065 5 # ネタニヤ（シャロン平野の主要都市）
 		}
 	}
 
-	provinces={
-		1065 1201 4206
-	}
+	provinces={1065 1201 4206}
 	buildings_max_level_factor=1.000
 	local_supplies=5.000
 }

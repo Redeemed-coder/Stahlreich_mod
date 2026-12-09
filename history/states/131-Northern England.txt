@@ -34,9 +34,7 @@ state={
 		}
 	}
 
-	provinces={
-		351 11270 11299 
-	}
+	provinces={351 11270 11299}
 
 	local_supplies=14.0 
 }

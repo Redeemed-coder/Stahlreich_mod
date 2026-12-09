@@ -24,9 +24,7 @@ state={
 
 	}
 
-	provinces={
-		4980 13276 
-	}
+	provinces={4980 13276}
 	manpower=350000
 	buildings_max_level_factor=1.000
 	state_category=pastoral

@@ -14,9 +14,7 @@ state={
 		add_core_of = UKR
 	}
 
-	provinces={
-		3256 3392 6415 6546 9520 11528 
-	}
+	provinces={3256 3392 6415 6546 9520 11528}
 	manpower=500000
 	buildings_max_level_factor=1.000
 	state_category=rural

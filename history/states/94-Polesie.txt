@@ -14,9 +14,7 @@ state={
 		add_core_of = BLR
 	}
 
-	provinces={
-		535 560 3496 3556 6280 6579 11285 11503 6306
-	}
+	provinces={535 560 3496 3556 6280 6579 11285 11503 6306}
 	manpower=1232200
 	buildings_max_level_factor=1.000
 	state_category=rural

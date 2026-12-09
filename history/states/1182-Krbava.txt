@@ -1,0 +1,18 @@
+state = {
+	id = 1182
+	name = "STATE_1182"
+	manpower = 125000
+	state_category = pastoral
+	history = {
+		owner = CRO
+				victory_points = {
+			13503 1 # Knin
+		}
+		buildings = {
+			infrastructure = 1
+		}
+		add_core_of = CRO
+	}
+	provinces={6611 13503}
+	local_supplies = 0.0
+}

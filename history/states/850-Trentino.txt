@@ -19,9 +19,7 @@ state = {
 		add_claim_by = AUS
 	}
 
-	provinces = {
-		6631 9598 
-	}
+	provinces = {6631 9598}
 
 	local_supplies = 0.0 
 }

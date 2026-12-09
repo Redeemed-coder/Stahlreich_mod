@@ -24,9 +24,7 @@ state={
 	
 
 
-	provinces={
-		 1549 1578 13448 13445 13440
-	}
+	provinces={1549 1578 13448 13445 13440}
 
 	local_supplies=2.0 
 }

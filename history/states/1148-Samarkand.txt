@@ -20,9 +20,7 @@ state = {
 		add_core_of = UZB
 	}
 
-	provinces={
-		10671 
-	}
+	provinces={10671}
 	manpower = 1400000
 	buildings_max_level_factor = 1.000
 	state_category = town

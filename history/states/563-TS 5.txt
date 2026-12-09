@@ -21,9 +21,7 @@ state = {
 		add_core_of = IRK
 	}
 
-	provinces={
-		1672 4705 7751 7860 10683 12507
-	}
+	provinces={1672 4705 7751 7860 10683 12507}
 
 	local_supplies = 0.0 
 }

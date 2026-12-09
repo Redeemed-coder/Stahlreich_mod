@@ -17,9 +17,7 @@ state = {
 		add_core_of = NNT
 	}
 
-	provinces={
-		4715 7689 7738 7867 9142 10592 10620 12602 
-	}
+	provinces={4715 7689 7738 7867 9142 10592 10620 12602}
 
 	local_supplies = 0.0 
 }

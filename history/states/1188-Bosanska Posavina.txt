@@ -1,0 +1,18 @@
+state = {
+	id = 1188
+	name = "STATE_1188"
+	manpower = 150000
+	state_category = rural
+	history = {
+		owner = CRO
+				victory_points = {
+			9591 1 # Brcko
+		}
+		buildings = {
+			infrastructure = 2
+		}
+		add_core_of = CRO
+	}
+	provinces={9591 13507}
+	local_supplies = 0.0
+}

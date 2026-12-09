@@ -17,9 +17,7 @@ state={
 		add_core_of = SMR
 	}
 
-	provinces={
-		326 3316 3343 3477 6366 
-	}
+	provinces={326 3316 3343 3477 6366}
 
 	local_supplies=0.0 
 }

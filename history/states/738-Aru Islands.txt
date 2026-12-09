@@ -25,9 +25,7 @@ state = {
 
 	}
 
-	provinces = {
-		4579 13400
-	}
+	provinces = {4579 13400}
 	manpower = 36146
 	buildings_max_level_factor = 1	
 	state_category = "small_island"

@@ -1,0 +1,18 @@
+state = {
+	id = 1186
+	name = "STATE_1186"
+	manpower = 70000
+	state_category = pastoral
+	history = {
+		owner = CRO
+				victory_points = {
+			3985 1 # Livno
+		}
+		buildings = {
+			infrastructure = 1
+		}
+		add_core_of = CRO
+	}
+	provinces={3985 9586}
+	local_supplies = 0.0
+}

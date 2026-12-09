@@ -23,9 +23,7 @@ state={
 		add_core_of = BOS
 	}
 
-	provinces={
-		953 6942 9894 11845 
-	}
+	provinces={9894 6942 11872 9922 6957}
 
 	local_supplies=0.0 
 }

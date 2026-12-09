@@ -15,9 +15,7 @@ state={
 	}
 
 
-	provinces={
-		2013 7513 12316 13432 13428 
-	}
+	provinces={2013 7513 12316 13432 13428}
 
 	local_supplies=4.0 
 }

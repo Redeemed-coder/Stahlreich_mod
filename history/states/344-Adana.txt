@@ -35,9 +35,7 @@ state={
 		add_claim_by = KUR
 	}
 
-	provinces={
-		806 3889 6813 7620 9893 9912 11746 
-	}
+	provinces={806 3889 6813 7620 9893 9912 11746}
 
 
 	local_supplies=0.0 

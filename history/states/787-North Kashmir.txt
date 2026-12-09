@@ -19,9 +19,7 @@ state={
 		add_core_of = KHL 
 	}
 
-	provinces={
-		1910 2041 
-	}
+	provinces={1910 2041}
 
 	local_supplies=0.0 
 }

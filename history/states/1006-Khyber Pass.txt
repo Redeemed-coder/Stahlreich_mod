@@ -3,9 +3,7 @@ state={
 	name="STATE_1006"
 	manpower = 949599
 	state_category = rural
-	provinces={
-		5082 12831 
-	}
+	provinces={5082 12831}
 	history={
 		owner = AFG
 		buildings = {

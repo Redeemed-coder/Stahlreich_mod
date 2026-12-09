@@ -23,9 +23,7 @@ state={
 		add_core_of = POR
 	}
 	
-	provinces={
-		1751 
-	}
+	provinces={1751}
 
 	local_supplies=0.0 
 }

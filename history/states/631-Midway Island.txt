@@ -19,9 +19,7 @@ state=
 		 }
 	}
 	
-	provinces={
-		13052 	
-	}
+	provinces={13052}
 
 	local_supplies=0.0 
 }

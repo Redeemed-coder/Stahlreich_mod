@@ -22,9 +22,7 @@ state={
 		add_core_of = ROM
 		add_core_of = UKR
 	}
-	provinces={
-		577 9548
-	}
+	provinces={577 9548}
 
 	local_supplies=0.0 
 }

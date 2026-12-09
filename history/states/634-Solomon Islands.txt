@@ -25,9 +25,7 @@ state = {
 
 	}
 
-	provinces = {
-		1042 1085 1269 1370 4252 4292 7437 10291 10319 12265 
-	}
+	provinces = {1042 1085 1269 1370 4252 4292 7437 10291 10319 12265}
 	
 	buildings_max_level_factor = 1
 	state_category = large_island

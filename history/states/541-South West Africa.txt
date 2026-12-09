@@ -19,9 +19,7 @@ state={
 
 	}
 
-	provinces={
-		2207 4879 7770 
-	}
+	provinces={2207 4879 7770}
 	
 	buildings_max_level_factor=1.000
 	

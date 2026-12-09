@@ -1,0 +1,19 @@
+state = {
+	id = 1179
+	name = "STATE_1179"
+	manpower = 446591
+	state_category = town
+	history = {
+		owner = CRO
+				victory_points = {
+			11577 1 # Vukovar
+		}
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 1
+		}
+		add_core_of = CRO
+	}
+	provinces={11577 11580}
+	local_supplies = 0.0
+}

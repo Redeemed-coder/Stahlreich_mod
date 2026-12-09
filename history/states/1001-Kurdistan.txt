@@ -21,9 +21,7 @@ state={
 		add_core_of = KUR
 	}
 
-	provinces={
-		4943 9816 5098 12773
-	}
+	provinces={4943 9816 5098 12773}
 
 	local_supplies=0.0 
 }

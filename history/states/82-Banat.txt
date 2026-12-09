@@ -23,9 +23,7 @@ state={
 		add_core_of = TRA
 	}
 
-	provinces={
-		646 662 3649 9606 11592 11608 
-	}
+	provinces={646 662 3649 9606 11592 11608}
 
 	local_supplies=11.0 
 }

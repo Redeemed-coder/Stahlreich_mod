@@ -1,9 +1,7 @@
 state={
 	id=818
 	name="STATE_818"
-	provinces={
-		4777 7773 7843 10563 10669 12520 12695 
-	}
+	provinces={4777 7773 7843 10563 10669 12520 12695}
 
 	history={
 		owner = CHI

@@ -20,9 +20,7 @@ state={
 
 	}
 
-	provinces={
-		11586 11583 13495 
-	}
+	provinces={11586 11583 13495}
 	manpower=1279121
 
 	resources = {

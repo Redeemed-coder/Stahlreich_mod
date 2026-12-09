@@ -20,9 +20,7 @@ state = {
 		add_core_of = VOR
 	}
 
-	provinces={
-		10551 10677 12393 12502 13076
-	}
+	provinces={10551 10677 12393 12502 13076}
 
 	local_supplies = 0.0 
 }

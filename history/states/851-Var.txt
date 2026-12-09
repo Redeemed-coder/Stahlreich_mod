@@ -39,9 +39,7 @@ state = {
 		}
 	}
 
-	provinces = {
-		911 956 3928 3961
-	}
+	provinces = {911 956 3928 3961}
 
 	local_supplies = 0.0 
 }

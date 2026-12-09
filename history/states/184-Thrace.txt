@@ -23,9 +23,7 @@ state={
 		add_core_of = BUL
 	}
 
-	provinces={
-		6990 9791 9930 11774 11905 13415
-	}
+	provinces={6990 9791 9930 11774 11905 13415}
 
 	local_supplies=9.0 
 }

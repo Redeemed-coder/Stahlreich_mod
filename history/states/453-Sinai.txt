@@ -16,9 +16,7 @@ state={
 
 	}
 
-	provinces={
-		 10099 12073 1112 13449 13150
-	}
+	provinces={10099 12073 1112 13449 13150}
 	manpower=15359
 	buildings_max_level_factor=1.000
 	state_category=wasteland

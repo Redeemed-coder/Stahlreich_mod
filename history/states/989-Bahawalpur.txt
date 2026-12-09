@@ -1,9 +1,7 @@
 state={
 	id=989
 	name="STATE_989"
-	provinces={
-		10843 10866 12041 12718 12792 12876
-	}
+	provinces={10843 10866 12041 12718 12792 12876}
 
 	history={
 		owner = RAJ

@@ -20,8 +20,6 @@ state = {
 		}
 		add_core_of = ITA
 	}
-	provinces = {
-		3772 6788 11891
-	}
+	provinces = {3772 6788 11891}
 	local_supplies = 0.0
 }

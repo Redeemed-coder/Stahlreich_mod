@@ -16,9 +16,7 @@ state={
 		add_core_of = BLR
 	}
 
-	provinces={
-		233 277 358 406 6340 9341 
-	}
+	provinces={233 277 358 406 6340 9341}
 
 	local_supplies=0.0 
 }

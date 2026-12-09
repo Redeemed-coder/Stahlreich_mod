@@ -1,9 +1,7 @@
 state={
 	id=1012
 	name="STATE_1012"
-	provinces={
-		8098 8066
-	}
+	provinces={8098 8066}
 	state_category = town
 	manpower = 480164
 

@@ -24,9 +24,7 @@ state={
 
 	buildings_max_level_factor=1.000
 
-	provinces={
-		7390 
-	}
+	provinces={7390}
 
 	local_supplies=0.0 
 }

@@ -20,9 +20,7 @@ state = {
 
 	}
 
-	provinces={
-		1459 
-	}
+	provinces={1459}
 	
 	manpower = 1200000 #Was 6275820 but was divided by 2 due to Bukhara (830) and then got 1M back
 	buildings_max_level_factor = 1.000

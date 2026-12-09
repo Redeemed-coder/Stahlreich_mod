@@ -17,14 +17,15 @@ state={
 		}
 
 		victory_points = {
-			7107 5  # ナブルス（西岸北部の中心都市・交通の要衝）
+			7107 5 # ナブルス（西岸北部の中心都市・交通の要衝）
+		}
+
+		victory_points = {
 			13458 5 # ラマッラー（エルサレム北郊の行政・経済拠点）
 		}
 	}
 
-	provinces={
-		7107 13458 13459 13460 13461
-	}
+	provinces={7107 13458 13459 13460 13461}
 	buildings_max_level_factor=1.000
 	local_supplies=3.000
 }

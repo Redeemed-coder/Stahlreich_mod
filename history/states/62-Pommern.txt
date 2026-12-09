@@ -15,10 +15,6 @@ state = {
 		victory_points = {
 			9388 5 # Stralsund
 		}
-
-		victory_points = {
-			3258 5 # Neustrelitz 
-		}
 		
 		buildings = {
 			infrastructure = 3
@@ -35,9 +31,7 @@ state = {
 		}
 	}
 
-	provinces = {
-		349 3258 3340 9388 13257
-	}
+	provinces = {349 3340 9388 13257}
 
 	local_supplies = 3.0 
 }

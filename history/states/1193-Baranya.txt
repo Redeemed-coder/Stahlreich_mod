@@ -1,0 +1,22 @@
+state = {
+	id = 1193
+	name = "STATE_1193"
+	manpower = 337698
+	state_category = town
+	resources = {
+		coal = 2
+	}
+	history = {
+		owner = HUN
+				victory_points = {
+			9608 1 # Beli Manastir
+		}
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 1
+		}
+		add_core_of = HUN
+	}
+	provinces={9608}
+	local_supplies = 0.0
+}

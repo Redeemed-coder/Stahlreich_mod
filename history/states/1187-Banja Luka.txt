@@ -1,0 +1,22 @@
+state = {
+	id = 1187
+	name = "STATE_1187"
+	manpower = 250000
+	state_category = town
+	resources = {
+		steel = 2
+	}
+	history = {
+		owner = CRO
+				victory_points = {
+			9588 5 # Banja Luka
+		}
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 1
+		}
+		add_core_of = CRO
+	}
+	provinces={6619 6983 9588 11572}
+	local_supplies = 0.0
+}

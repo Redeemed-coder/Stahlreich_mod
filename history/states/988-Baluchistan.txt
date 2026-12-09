@@ -1,9 +1,7 @@
 state={
 	id=988
 	name="STATE_988"
-	provinces={
-		5075 5105 8013 8044  
-	}
+	provinces={5075 5105 8013 8044}
 	state_category = rural
 	manpower = 512000
 	history={

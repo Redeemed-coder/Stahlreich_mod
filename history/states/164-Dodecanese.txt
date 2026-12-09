@@ -29,9 +29,7 @@ state=
 		#set_province_name = { id = 10007 name = VICTORY_POINTS_10007_ITA }
 	}
 
-	provinces = {
-		7003 10007
-	}
+	provinces = {7003 10007}
 
 	local_supplies=0.0 
 }

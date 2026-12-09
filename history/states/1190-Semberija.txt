@@ -1,0 +1,18 @@
+state = {
+	id = 1190
+	name = "STATE_1190"
+	manpower = 110000
+	state_category = rural
+	history = {
+		owner = CRO
+				victory_points = {
+			13506 1 # Bijeljina
+		}
+		buildings = {
+			infrastructure = 2
+		}
+		add_core_of = CRO
+	}
+	provinces={606 13506}
+	local_supplies = 0.0
+}

@@ -18,8 +18,6 @@ state = {
 		}
 		add_core_of = SER
 	}
-	provinces = {
-		797 3609 9599
-	}
+	provinces = {797 3609 9599}
 	local_supplies = 0.0
 }

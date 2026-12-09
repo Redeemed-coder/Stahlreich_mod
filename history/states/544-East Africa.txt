@@ -20,9 +20,7 @@ state={
 
 	}
 
-	provinces={
-		2193 5177 5212 8245 
-	}
+	provinces={2193 5177 5212 8245}
 
 	buildings_max_level_factor=1.000
 	state_category=rural

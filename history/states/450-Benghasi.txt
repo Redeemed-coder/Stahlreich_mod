@@ -22,9 +22,7 @@ state={
 		add_core_of = LBA
 	}
 
-	provinces={
-		1127 4120 10123 11954 
-	}
+	provinces={1127 4120 10123 11954}
 
 	local_supplies=0.0 
 }

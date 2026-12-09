@@ -13,9 +13,7 @@ state = {
 		add_core_of = OHO
 	}
 
-	provinces={
-		1714 1805 4810 4881 10572 10598 12518 12551
-	}
+	provinces={1714 1805 4810 4881 10572 10598 12518 12551}
 
 	local_supplies = 0.0 
 }

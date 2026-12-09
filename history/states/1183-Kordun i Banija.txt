@@ -1,0 +1,18 @@
+state = {
+	id = 1183
+	name = "STATE_1183"
+	manpower = 352871
+	state_category = rural
+	history = {
+		owner = CRO
+				victory_points = {
+			3596 1 # Sisak
+		}
+		buildings = {
+			infrastructure = 2
+		}
+		add_core_of = CRO
+	}
+	provinces={3596 13511}
+	local_supplies = 0.0
+}

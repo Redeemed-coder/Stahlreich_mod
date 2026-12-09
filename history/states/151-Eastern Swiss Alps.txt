@@ -16,8 +16,6 @@ state={
 		}
 		add_core_of = SWI
 	}
-	provinces={
-		658 661 3660 3662 11601 
-	}
+	provinces={658 661 3660 3662 11601}
 	local_supplies=0.0 
 }

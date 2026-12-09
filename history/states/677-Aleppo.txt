@@ -10,17 +10,12 @@ state={
 		}
 		buildings = {
 			infrastructure = 2
-			1088 = {
-				naval_base = 1
-			}
 		}
 		add_core_of = SNS
 		add_core_of = SYR	
 	}
 
-	provinces={
-		12473 13447 7671 13441 13442 
-	}
+	provinces={12473 13447 7671 13441 13442}
 	manpower=1325594
 	buildings_max_level_factor=1.000
 	state_category=town

@@ -17,9 +17,7 @@ state={
 		add_core_of = PER
 	}
 
-	provinces={
-		1986 10913 11249 12809 
-	}
+	provinces={1986 10913 11249 12809}
 
 	local_supplies=0.0 
 }

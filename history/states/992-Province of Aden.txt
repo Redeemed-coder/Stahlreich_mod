@@ -15,14 +15,14 @@ state = {
 		buildings = {
 			infrastructure = 2
 			air_base = 1
-			naval_base = 1
+			5074 = {
+				naval_base = 1
+			}
 		}
 
 	}
 
-	provinces = {
-		5074 13374 13470 13471
-	}
+	provinces = {5074 13374 13470 13471}
 	buildings_max_level_factor = 1.000
 	local_supplies = 0.000
 }

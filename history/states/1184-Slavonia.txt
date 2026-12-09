@@ -1,0 +1,22 @@
+state = {
+	id = 1184
+	name = "STATE_1184"
+	manpower = 520000
+	state_category = town
+	history = {
+		owner = CRO
+				victory_points = {
+			6647 10 # Osijek
+		}
+		victory_points = {
+			13510 5 # Slavonski Brod
+		}
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 1
+		}
+		add_core_of = CRO
+	}
+	provinces={3627 6647 9595 13509 13510 13512}
+	local_supplies = 0.0
+}

@@ -19,9 +19,7 @@ state={
 		add_claim_by = BLR
 	}
 
-	provinces={
-		323 3219 6249 6326 9323 11220 11241 
-	}
+	provinces={323 3219 6249 6326 9323 11220 11241}
 
 	local_supplies=5.0 
 }

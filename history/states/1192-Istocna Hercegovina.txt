@@ -1,0 +1,18 @@
+state = {
+	id = 1192
+	name = "STATE_1192"
+	manpower = 110000
+	state_category = pastoral
+	history = {
+		owner = CRO
+				victory_points = {
+			11845 1 # Trebinje
+		}
+		buildings = {
+			infrastructure = 1
+		}
+		add_core_of = CRO
+	}
+	provinces={11845 13498}
+	local_supplies = 0.0
+}

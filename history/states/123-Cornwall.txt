@@ -23,9 +23,7 @@ state= {
 		add_core_of = ENG
 	}
 
-	provinces= {
-		540 3422 3463 6526 9562 11406
- 	}
+	provinces= {540 3422 3463 6526 9562 11406}
 
 	local_supplies=0.0 
 }

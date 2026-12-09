@@ -19,9 +19,7 @@ state={
 		add_core_of = AFG
 	}
 
-	provinces={
-		1995 4893 8053 12788 12871 10476
-	}
+	provinces={1995 4893 8053 12788 12871 10476}
 
 	local_supplies=0.0 
 }

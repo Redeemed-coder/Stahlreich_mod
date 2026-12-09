@@ -14,9 +14,7 @@ state = {
 		add_claim_by = TAJ
 	}
 
-	provinces={
-		8027 10417 12805 
-	}
+	provinces={8027 10417 12805}
 	
 	manpower = 220000
 	buildings_max_level_factor = 1.000
