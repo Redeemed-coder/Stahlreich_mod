@@ -19,14 +19,10 @@ state = {
 		victory_points = {
 			6670 5 
 		}
-
-		victory_points = {
-			6700 5 
-		}
 		
 	}
 
-	provinces = {6670 6700 11625}
+	provinces = {6670}
 
 	local_supplies = 12.0 
 }

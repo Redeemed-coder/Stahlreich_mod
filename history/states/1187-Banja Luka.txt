@@ -9,7 +9,7 @@ state = {
 	history = {
 		owner = CRO
 				victory_points = {
-			9588 5 # Banja Luka
+			6983 5 # Banja Luka
 		}
 		buildings = {
 			infrastructure = 2

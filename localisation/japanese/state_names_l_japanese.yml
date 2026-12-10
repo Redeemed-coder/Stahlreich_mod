@@ -65,7 +65,7 @@
  STATE_40: "バルナウル"
  STATE_41: "マドリード"
  STATE_42: "ラインラント＝プファルツ"
- STATE_43: "ハンガリー北部"
+ STATE_43: "ペスト＝ピリシュ＝ショルト＝キシュクン"
  STATE_44: "中央アルバニア"
  STATE_45: "ヴォイヴォディナ"
  HUN_STATE_45: "バチュカ"
@@ -114,7 +114,7 @@
  CZE_STATE_72: "チェシンスコ"
  GER_STATE_72: "オルサ・ゲビート"
  STATE_73: "カルパティア・ルテニア"
- HUN_STATE_73: "カルパティア"
+ HUN_STATE_73: "マーラマロシュ"
  UKR_STATE_73: "ザカルパート"
  CZE_STATE_73: "ポドカルパツカー・ルス"
  SLO_STATE_73: "ポドカルパツカー・ルス"
@@ -127,9 +127,7 @@
  GER_STATE_75: "メーレン"
  AUS_STATE_75: "メーレン"
  RKH_STATE_75: "メーレン"
- STATE_76: "北トランシルヴァニア"
- HUN_STATE_76: "セーケイ地方"
- TRA_STATE_76: "セーケイ地方"
+ STATE_76: "セーケイ＝サトマール"
  STATE_77: "ドブロジャ"
  STATE_78: "ベッサラビア"
  STATE_79: "モルドヴァ"
@@ -257,11 +255,8 @@
  AUS_STATE_153: "チロル"
  GER_STATE_153: "チロル"
  BAY_STATE_153: "チロル"
- STATE_154: "トランスティスザ" #was Alföld
- HUN_STATE_154: "ティスザントゥル"
- POL_STATE_154: "クラージュ・ザチサンスキ"
- ROM_STATE_154: "クリシャナ・デ・ヴェスト"
- STATE_155: "ドナウ川西岸北部" #was Transdanubia
+ STATE_154: "デール・アルフェルド" #was Alföld
+ STATE_155: "キシュ・アルフェルド" #was Transdanubia
  STATE_156: "カラブリア"
  STATE_157: "アブルッツォ"
  STATE_158: "ピエモンテ"
@@ -820,7 +815,7 @@
  STATE_662: "スルト"
  STATE_663: "キレナイカ"
  STATE_664: "スロヴァキア南部"
- HUN_STATE_664: "フェルヴィデク" #was Abaúj-Torna
+ HUN_STATE_664: "フェルヴィデーク" #was Abaúj-Torna
  STATE_665: "ガベス"
  STATE_666: "ノールボッテン"
  STATE_667: "西ヌサ・トゥンガラ"
@@ -1179,7 +1174,7 @@
  STATE_972: "南ズデーテンラント"
  GER_STATE_972: "ベーマーヴァルトガウ"
  STATE_973: "バーチュ・キシュクン" #was Bács-Bodrog
- STATE_974: "ドナウ川西岸南部"
+ STATE_974: "ペーチ"
  STATE_975: "ブルゲンラント"
  HUN_STATE_975: "ブルゲンラント"
  CRO_STATE_975: "ブルゲンラント"
@@ -1441,3 +1436,8 @@
  STATE_1191: "ヴルフボスナ"
  STATE_1192: "イストチナ・ヘルツェゴヴィナ"
  STATE_1193: "バラニャ"
+ STATE_1194: "フェイェール"
+ STATE_1195: "ミシュコルツ"
+ STATE_1196: "エーサク・アルフェルド"
+ STATE_1197: "ビホル"
+ STATE_1198: "セーケイラント"

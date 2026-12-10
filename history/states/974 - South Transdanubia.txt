@@ -26,9 +26,17 @@ state = {
 			air_base = 2
 		}
 		
-	}
+	
+		victory_points = {
+			6685 1
+		}
 
-	provinces = {682 3680 6685 9624 9643 11610}
+		victory_points = {
+			9624 1
+		}
+}
+
+	provinces = {682 3680 6685 9624 9643 11610 13125}
 
 	local_supplies = 0.0 
 }

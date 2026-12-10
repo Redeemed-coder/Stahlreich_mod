@@ -1,0 +1,24 @@
+state = {
+	id = 1196
+	name = "STATE_1196"
+	manpower = 1100000
+	state_category = large_town
+	history = {
+		owner = HUN
+		add_core_of = HUN
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 1
+		}
+
+		victory_points = {
+			11659 5 
+		}
+	
+		victory_points = {
+			3730 1
+		}
+}
+	provinces = {730 3730 6735 9706 11659}
+	local_supplies = 0.0
+}

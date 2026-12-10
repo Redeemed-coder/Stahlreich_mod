@@ -18,16 +18,24 @@ state = {
 		}
 
 		victory_points = {
-			11659 5 
-		}
-
-		victory_points = {
 			11646 5 
 		}
 		
-	}
+	
+		victory_points = {
+			11644 1
+		}
 
-	provinces = {679 699 730 3730 6735 9656 9706 11644 11646 11659}
+		victory_points = {
+			9656 1
+		}
+
+		victory_points = {
+			6716 1
+		}
+}
+
+	provinces = {679 11646 9656 11644 699 6716}
 
 	local_supplies = 12.0 
 }
