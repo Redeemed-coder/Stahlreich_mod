@@ -1,0 +1,27 @@
+state={
+ id=1217
+ name="STATE_1217"
+ manpower = 350000
+ state_category = town
+ history={
+  owner = ALB
+		victory_points = {
+			13555 1
+		}
+		victory_points = {
+			3448 1
+		}
+		victory_points = {
+			3884 5
+		}
+  buildings = {
+   infrastructure = 2
+   industrial_complex = 1
+   air_base = 1
+   dockyard = 1
+   11767 = { naval_base = 4 }
+  }
+  add_core_of = ALB
+ }
+ provinces = { 3448 3884 11767 13555 }
+}

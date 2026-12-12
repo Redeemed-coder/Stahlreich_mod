@@ -7,12 +7,18 @@ state = {
 
 	history = {
 		victory_points = {
-			6940 15 
+			9874 15 
 		}
 		victory_points = {
 			9849 5 
 		}
 		owner = ALB
+		victory_points = {
+			13578 1
+		}
+		victory_points = {
+			6940 5
+		}
 		buildings = {
 			infrastructure = 1
 
@@ -21,7 +27,7 @@ state = {
 
 	}
 
-	provinces = {6940 9849 9874}
+	provinces = {6940 9849 9874 13578}
 	manpower = 616000
 	buildings_max_level_factor = 1.000
 	state_category = rural

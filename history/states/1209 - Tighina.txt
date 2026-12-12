@@ -1,0 +1,23 @@
+state = {
+	id = 1209
+	name = "STATE_1209"
+	manpower = 307629
+	state_category = town
+
+	history = {
+		owner = ROM
+		add_core_of = ROM
+		add_core_of = MOL
+		add_core_of = UKR
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 1
+		}
+	
+		victory_points = {
+			13534 1
+		}
+	}
+	provinces = {13534}
+	local_supplies = 0.0
+}

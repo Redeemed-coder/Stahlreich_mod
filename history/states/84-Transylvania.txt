@@ -2,10 +2,10 @@
 state={
 	id=84
 	name="STATE_84"
-	manpower = 1736100 # 1622300
+	manpower = 1293408
 	resources={
-		steel = 8 # 4 
-		coal = 3 # initial distribution
+		steel = 6 # 4 
+		coal = 2 # initial distribution
 	}
 	
 	state_category = town
@@ -16,16 +16,23 @@ state={
 			infrastructure = 2
 			arms_factory = 1
 			industrial_complex = 1
-			air_base = 2
-		}
-		victory_points = {
-			690 20 
+			air_base = 1
 		}
 		add_core_of = ROM
 		add_core_of = TRA
+	
+		victory_points = {
+			13529 1
+		}
+		victory_points = {
+			11622 1
+		}
+		victory_points = {
+			9619 1
+		}
 	}
 
-	provinces={676 690 693 3665 3676 3694 6679 6709 9619 11622 11639}
+	provinces={13529 9619 3665 11622 693 3694 676}
 
 	local_supplies=0.0 
 }

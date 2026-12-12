@@ -1,7 +1,7 @@
 state={
 	id=797
 	name="STATE_797"
-	provinces={9833 11829}
+	provinces={ 9833 11829 13566 }
 	manpower = 1042276
 	resources={
 		#chromium=45 # was: 84

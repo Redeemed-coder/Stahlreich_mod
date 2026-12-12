@@ -1,0 +1,23 @@
+state={
+ id=1222
+ name="STATE_1222"
+ manpower = 300000
+ state_category = rural
+ resources = {
+  coal = 1
+ }
+ history={
+  owner = GRE
+  victory_points = {
+   3980 1
+  }
+  buildings = {
+   infrastructure = 2
+   industrial_complex = 1
+   air_base = 1
+  }
+  add_core_of = GRE
+  add_claim_by = BUL
+ }
+ provinces = { 841 966 3980 9837 }
+}

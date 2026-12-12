@@ -1,0 +1,22 @@
+state={
+ id=1219
+ name="STATE_1219"
+ manpower = 500000
+ state_category = large_town
+ history={
+  owner = GRE
+  victory_points = {
+   7211 5
+  }
+  buildings = {
+   infrastructure = 2
+   industrial_complex = 2
+   arms_factory = 1
+   air_base = 1
+   dockyard = 1
+   7211 = { naval_base = 2 }
+  }
+  add_core_of = GRE
+ }
+ provinces = { 4193 7211 13540 13255}
+}

@@ -1,7 +1,7 @@
 state = {
 	id = 971
 	name = "STATE_971" # Northern Dobruja
-	manpower = 524400 # 490000
+	manpower = 702461
 	resources = {
 	}
 
@@ -29,9 +29,16 @@ state = {
 			dockyard = 1
 		}
 		
+	
+		victory_points = {
+			13526 1
+		}
+		victory_points = {
+			6677 1
+		}
 	}
 
-	provinces = {657 9635 3076 687}
+	provinces = {657 9635 13526 6677}
 
 	local_supplies = 0.0 
 }

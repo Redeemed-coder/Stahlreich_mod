@@ -2,10 +2,10 @@ state=
 {
 	id=79
 	name="STATE_79"
-	manpower = 3003300 # 2806400
+	manpower = 1973194
 	
 	resources = {
-		coal = 3 # initial distribution
+		coal = 2 # initial distribution
 	}
 
 	state_category = rural
@@ -21,13 +21,14 @@ state=
 		victory_points = {
 			9716 10 
 		}
-		victory_points = {
-			6706 5 
-		}
 		add_core_of = ROM
+	
+		victory_points = {
+			6584 1
+		}
 	}
 	provinces=
-	{723 744 3728 3741 6584 6706 6729 6747 6761 9701 9716 11534 11652 11655 11672 11689}
+	{13530 9716 13531 13532  6584 11534}
 
 	local_supplies=7.0 
 }

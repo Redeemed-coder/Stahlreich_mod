@@ -1,30 +1,27 @@
-state = {
-	id = 970
-	name = "STATE_970"
-	resources = {
-		chromium = 20.000
-		aluminium = 6.000
-	}
-
-	history = {
-		owner = ALB
-		buildings = {
-			infrastructure = 1
-			industrial_complex = 1
+state={
+ id=970
+ name="STATE_970"
+ manpower = 343550
+ state_category = rural
+ resources = {
+  chromium = 20
+  aluminium = 6
+ }
+ history={
+  owner = ALB
+		victory_points = {
+			833 1
 		}
 		victory_points = {
-			833 5
+			13569 1
 		}
 		victory_points = {
-			867 1
+			13571 5
 		}
-		add_core_of = ALB
-	}
-
-	provinces = {833 867} 
-	manpower = 343550
-	buildings_max_level_factor = 1.000
-	state_category = pastoral
-
-	local_supplies = 0.0 
+  buildings = {
+   infrastructure = 1
+  }
+  add_core_of = ALB
+ }
+ provinces = { 833 13569 13571 867 }
 }

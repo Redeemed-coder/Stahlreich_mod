@@ -1,0 +1,24 @@
+state={
+ id=1212
+ name="STATE_1212"
+ manpower = 550000
+ state_category = large_town
+ history={
+  owner = BUL
+  victory_points = {
+   9769 5
+  }
+  victory_points = {
+   9783 10
+  }
+  buildings = {
+   infrastructure = 3
+   industrial_complex = 2
+   air_base = 2
+   dockyard = 1
+   9783 = { naval_base = 4 }
+  }
+  add_core_of = BUL
+ }
+ provinces = { 9769 9783 }
+}

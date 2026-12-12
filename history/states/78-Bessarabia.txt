@@ -2,7 +2,7 @@ state=
 {
 	id=78
 	name="STATE_78"
-	manpower = 2458000 # 2296800
+	manpower = 1173919 # 2296800
 	
 	state_category = town
 	
@@ -10,7 +10,7 @@ state=
 		add_core_of = MOL
 		owner = ROM
 		victory_points = {
-			3707 20
+			565 20
 		}
 		buildings = {
 			infrastructure = 2
@@ -18,9 +18,13 @@ state=
 			air_base = 2
 		}
 		add_core_of = ROM
+	
+		victory_points = {
+			11705 1
+		}
 	}
 	provinces=
-	{414 565 3407 3577 3707 3724 6600 9683 11686 11705}
+	{3707 565 11705 11686}
 
 	local_supplies=4.0 
 }

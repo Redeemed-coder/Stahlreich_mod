@@ -1,31 +1,28 @@
 state={
-	id=801
-	name="STATE_801"
-	manpower = 1218780
-
-	state_category=rural
-
-	history={
-		owner = BUL
-		victory_points = { #Ruse
-			9612 5
-		}
-		victory_points = { #Pleven
-			3796 5
-		}
-		buildings = {
-			infrastructure = 2
-			industrial_complex =1
-
-		}
-		add_core_of = BUL
-
-	}
-
-	provinces={3796 3819 3952 6842 9610 9612}
-#	resources={
-#		oil=1
-#	}
-
-	local_supplies=0.0 
+ id=801
+ name="STATE_801"
+ manpower = 380000
+ state_category = town
+ history={
+  owner = BUL
+  victory_points = {
+   6842 1
+  }
+  victory_points = {
+   3819 1
+  }
+  victory_points = {
+   3796 5
+  }
+  victory_points = {
+   3952 1
+  }
+  buildings = {
+   infrastructure = 2
+   industrial_complex = 1
+   air_base = 1
+  }
+  add_core_of = BUL
+ }
+ provinces = { 3796 3952 9610 3819 6842}
 }

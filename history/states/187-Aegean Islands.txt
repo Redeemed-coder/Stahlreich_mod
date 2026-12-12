@@ -12,6 +12,15 @@ state={
 
 	history={
 		owner = GRE
+		victory_points = {
+			13579 1
+		}
+		victory_points = {
+			13543 1
+		}
+		victory_points = {
+			13544 1
+		}
 		buildings = {
 			infrastructure = 1
 			dockyard = 1
@@ -31,7 +40,7 @@ state={
 		add_core_of = GRE
 	}
 
-	provinces={3401 6550 8435}
+	provinces={13538 13539 13542 13543 13544 6550 13551 8435 13579}
 
 	local_supplies=9.0 
 }

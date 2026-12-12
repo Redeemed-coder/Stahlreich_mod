@@ -28,7 +28,10 @@ state = {
 		victory_points = {
 			9704 1
 		}
-}
+
+		victory_points = {
+			6731 1
+		}}
 
 	provinces = {9672 6731 727 9704 11676 746 13519 13516}
 

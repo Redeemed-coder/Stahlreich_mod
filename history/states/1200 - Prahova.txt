@@ -1,0 +1,31 @@
+state = {
+	id = 1200
+	name = "STATE_1200"
+	manpower = 701057
+	state_category = large_town
+	resources = {
+		oil = 44
+	}
+	history = {
+		owner = ROM
+		add_core_of = ROM
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 2
+			arms_factory = 1
+			air_base = 1
+		}
+		victory_points = {
+			3663 5
+		}
+	
+		victory_points = {
+			9651 1
+		}
+		victory_points = {
+			660 1
+		}
+	}
+	provinces = {660 3663 9651 11619 11652 13525}
+	local_supplies = 2.0
+}

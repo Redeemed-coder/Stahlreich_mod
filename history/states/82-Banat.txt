@@ -21,6 +21,16 @@ state={
 		}
 		add_core_of = ROM
 		add_core_of = TRA
+	
+		victory_points = {
+			11592 1
+		}
+		victory_points = {
+			662 1
+		}
+		victory_points = {
+			11608 1
+		}
 	}
 
 	provinces={646 662 3649 9606 11592 11608}
