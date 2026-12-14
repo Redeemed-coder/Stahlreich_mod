@@ -21,3 +21,20 @@ communism = 10
 liberalism = 10
 }
 recruit_character = ITA_dino_grandi
+
+# 地中海盟約の作成（盟主：イタリア）
+create_faction = "Mediterranean_Pact"
+
+# 1947年発足の原加盟国（イベリア2国）
+add_to_faction = SPR
+add_to_faction = POR
+add_to_faction = MOR
+
+# イタリアの衛星国・影響圏（Mod内の実際のタグに合わせて有効化してください）
+add_to_faction = LBA # リビア
+add_to_faction = AOI # イタリア領東アフリカ / エチオピア
+add_to_faction = ALB # アルバニア
+add_to_faction = CRO # クロアチア
+add_to_faction = MNT # モンテネグロ
+add_to_faction = GRE # ギリシャ
+add_to_faction = TUN # チュニジア

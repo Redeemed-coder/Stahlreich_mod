@@ -1,0 +1,25 @@
+state = {
+	id = 1226
+	name = "STATE_1226"
+	resources = {
+		oil = 70
+	}
+	history = {
+		owner = AZR
+		victory_points = {
+			7661 20
+		}
+		buildings = {
+			infrastructure = 4
+			industrial_complex = 3
+			fuel_silo = 1
+			air_base = 2
+		}
+		add_core_of = AZR
+	}
+	provinces = { 7661 }
+	manpower = 670000
+	buildings_max_level_factor = 1.0
+	state_category = city
+	local_supplies = 0.0
+}

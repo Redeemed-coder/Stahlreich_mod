@@ -31,3 +31,31 @@ set_popularities = {
 }
 
 recruit_character = GER_ludwig_beck
+
+set_autonomy = {
+	target = GEN
+	autonomous_state = autonomy_protectorate
+	freedom_level = 0.5
+}
+
+create_faction = "Hamburg_Treaty_Organization"
+
+add_to_faction = GEN
+add_to_faction = RKH
+add_to_faction = SLO
+add_to_faction = LIT
+add_to_faction = UBR
+add_to_faction = BLR
+add_to_faction = UKR
+add_to_faction = GTN
+add_to_faction = ROM
+add_to_faction = BUL
+add_to_faction = SER
+add_to_faction = HUN
+add_to_faction = DEN
+add_to_faction = NOR
+add_to_faction = HOL
+add_to_faction = FRA
+add_to_faction = PKG
+add_to_faction = TOG
+add_to_faction = PMD

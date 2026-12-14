@@ -1,0 +1,570 @@
+spriteTypes = {
+	SpriteType = {
+		name = "GFX_profile_picture_goal_continuous_armor_production"
+		texturefile = "gfx/interface/career_profile/profile_pictures/goals/goal_continuous_armor_production.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_profile_picture_goal_continuous_air_production"
+		texturefile = "gfx/interface/career_profile/profile_pictures/goals/goal_continuous_air_production.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_profile_picture_goal_generic_air_bomber"
+		texturefile = "gfx/interface/career_profile/profile_pictures/goals/goal_generic_air_bomber.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_profile_picture_focus_eng_special_air_service"
+		texturefile = "gfx/interface/career_profile/profile_pictures/goals/focus_eng_special_air_service.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_profile_picture_focus_usa_tank_destroyer_doctrine"
+		texturefile = "gfx/interface/career_profile/profile_pictures/goals/focus_usa_tank_destroyer_doctrine.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_profile_picture_focus_GRE_hellenic_armed_forces"
+		texturefile = "gfx/interface/career_profile/profile_pictures/goals/focus_GRE_hellenic_armed_forces.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_profile_picture_focus_BUL_bulgarian_administration_of_the_balkans"
+		texturefile = "gfx/interface/career_profile/profile_pictures/goals/focus_BUL_bulgarian_administration_of_the_balkans.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_profile_picture_goal_generic_air_fighter"
+		texturefile = "gfx/interface/career_profile/profile_pictures/goals/goal_generic_air_fighter.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_profile_picture_focus_chi_flying_tigers"
+		texturefile = "gfx/interface/career_profile/profile_pictures/goals/focus_chi_flying_tigers.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_profile_picture_focus_GRE_a_long_and_proud_tradition"
+		texturefile = "gfx/interface/career_profile/profile_pictures/goals/focus_GRE_a_long_and_proud_tradition.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_profile_picture_focus_chi_legislative_yuan"
+		texturefile = "gfx/interface/career_profile/profile_pictures/goals/focus_chi_legislative_yuan.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_profile_picture_focus_GRE_reviving_the_spartan_warrior_spirit"
+		texturefile = "gfx/interface/career_profile/profile_pictures/goals/focus_GRE_reviving_the_spartan_warrior_spirit.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_profile_picture_focus_eng_imperial_federation"
+		texturefile = "gfx/interface/career_profile/profile_pictures/goals/focus_eng_imperial_federation.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_profile_picture_focus_usa_recruit_the_free_corps"
+		texturefile = "gfx/interface/career_profile/profile_pictures/goals/focus_usa_recruit_the_free_corps.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_profile_picture_focus_CZE_military_aeronautical_institute"
+		texturefile = "gfx/interface/career_profile/profile_pictures/goals/focus_cze_military_aeronautical_institute.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_profile_picture_focus_eng_concessions_to_the_trade_unions"
+		texturefile = "gfx/interface/career_profile/profile_pictures/goals/focus_eng_concessions_to_the_trade_unions.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_profile_picture_focus_YUG_banovina_of_croatia"
+		texturefile = "gfx/interface/career_profile/profile_pictures/goals/focus_yug_banovina_of_croatia.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_profile_picture_focus_jap_zero"
+		texturefile = "gfx/interface/career_profile/profile_pictures/goals/focus_jap_zero.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_profile_picture_focus_chi_whampoa_military_academy"
+		texturefile = "gfx/interface/career_profile/profile_pictures/goals/focus_chi_whampoa_military_academy.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_profile_picture_focus_GRE_an_orthodox_state"
+		texturefile = "gfx/interface/career_profile/profile_pictures/goals/focus_GRE_an_orthodox_state.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_profile_picture_focus_mex_soldaderas"
+		texturefile = "gfx/interface/career_profile/profile_pictures/goals/focus_mex_soldaderas.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_profile_picture_focus_por_the_fifth_empire"
+		texturefile = "gfx/interface/career_profile/profile_pictures/goals/focus_por_the_fifth_empire.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_profile_picture_focus_usa_escort_fighters"
+		texturefile = "gfx/interface/career_profile/profile_pictures/goals/focus_usa_escort_fighters.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_profile_picture_focus_focus_fra_national_resistance_council"
+		texturefile = "gfx/interface/career_profile/profile_pictures/goals/focus_focus_fra_national_resistance_council.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_profile_picture_focus_SOV_the_road_of_life"
+		texturefile = "gfx/interface/career_profile/profile_pictures/goals/focus_SOV_the_road_of_life.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_profile_picture_focus_hol_daf"
+		texturefile = "gfx/interface/career_profile/profile_pictures/goals/focus_hol_daf.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_profile_picture_focus_RAJ_indian_gurkhas"
+		texturefile = "gfx/interface/career_profile/profile_pictures/goals/focus_RAJ_indian_gurkhas.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_profile_picture_focus_ger_great_red_menace"
+		texturefile = "gfx/interface/career_profile/profile_pictures/goals/focus_ger_great_red_menace.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_profile_picture_focus_mex_caudillo_private_armies"
+		texturefile = "gfx/interface/career_profile/profile_pictures/goals/focus_mex_caudillo_private_armies.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_profile_picture_focus_focus_fra_orleans_restoration"
+		texturefile = "gfx/interface/career_profile/profile_pictures/goals/focus_focus_fra_orleans_restoration.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_profile_picture_focus_ger_return_of_the_kaiser"
+		texturefile = "gfx/interface/career_profile/profile_pictures/goals/focus_ger_return_of_the_kaiser.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_profile_picture_focus_fra_regiment_normandie"
+		texturefile = "gfx/interface/career_profile/profile_pictures/goals/focus_fra_regiment_normandie.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_profile_picture_focus_focus_fra_liberte_egalite_solidarite"
+		texturefile = "gfx/interface/career_profile/profile_pictures/goals/focus_focus_fra_liberte_egalite_solidarite.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_profile_picture_focus_LIT_restore_order"
+		texturefile = "gfx/interface/career_profile/profile_pictures/goals/focus_LIT_restore_order.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_profile_picture_focus_GRE_a_land_of_mountains"
+		texturefile = "gfx/interface/career_profile/profile_pictures/goals/focus_GRE_a_land_of_mountains.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_profile_picture_focus_RAJ_lions_of_the_great_war"
+		texturefile = "gfx/interface/career_profile/profile_pictures/goals/focus_RAJ_lions_of_the_great_war.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_profile_picture_focus_LIT_claim_livonia"
+		texturefile = "gfx/interface/career_profile/profile_pictures/goals/focus_LIT_claim_livonia.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_profile_picture_focus_hol_continue_the_war_in_batavia"
+		texturefile = "gfx/interface/career_profile/profile_pictures/goals/focus_hol_continue_the_war_in_batavia.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_profile_picture_focus_SOV_proclaim_soviet_hegemony"
+		texturefile = "gfx/interface/career_profile/profile_pictures/goals/focus_SOV_proclaim_soviet_hegemony.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_profile_picture_focus_SOV_mobilization_plan"
+		texturefile = "gfx/interface/career_profile/profile_pictures/goals/focus_SOV_mobilization_plan.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_profile_picture_focus_POL_nationalist_education"
+		texturefile = "gfx/interface/career_profile/profile_pictures/goals/focus_POL_nationalist_education.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_profile_picture_focus_ger_revive_kaiserreich"
+		texturefile = "gfx/interface/career_profile/profile_pictures/goals/focus_ger_revive_kaiserreich.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_profile_picture_focus_usa_reestablish_the_gold_standard"
+		texturefile = "gfx/interface/career_profile/profile_pictures/goals/focus_usa_reestablish_the_gold_standard.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_profile_picture_focus_mex_privatisation"
+		texturefile = "gfx/interface/career_profile/profile_pictures/goals/focus_mex_privatisation.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_profile_picture_focus_SOV_patriarch_of_all_russia"
+		texturefile = "gfx/interface/career_profile/profile_pictures/goals/focus_SOV_patriarch_of_all_russia.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_profile_picture_focus_POL_belarus_army"
+		texturefile = "gfx/interface/career_profile/profile_pictures/goals/focus_POL_belarus_army.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_profile_picture_focus_SOV_rebuild_the_savior_cathedral"
+		texturefile = "gfx/interface/career_profile/profile_pictures/goals/focus_SOV_rebuild_the_savior_cathedral.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_profile_picture_focus_spa_save_the_alcazar"
+		texturefile = "gfx/interface/career_profile/profile_pictures/goals/focus_spa_save_the_alcazar.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_profile_picture_focus_usa_build_the_pentagon"
+		texturefile = "gfx/interface/career_profile/profile_pictures/goals/focus_usa_build_the_pentagon.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_profile_picture_focus_SOV_my_brothers_keeper"
+		texturefile = "gfx/interface/career_profile/profile_pictures/goals/focus_SOV_my_brothers_keeper.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_profile_picture_focus_hol_united_netherlands"
+		texturefile = "gfx/interface/career_profile/profile_pictures/goals/focus_hol_united_netherlands.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_profile_picture_focus_eng_god_save_the_king"
+		texturefile = "gfx/interface/career_profile/profile_pictures/goals/focus_eng_god_save_the_king.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_profile_picture_focus_BUL_consolidate_the_third_bulgarian_state"
+		texturefile = "gfx/interface/career_profile/profile_pictures/goals/focus_BUL_consolidate_the_third_bulgarian_state.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_profile_picture_focus_SOV_builder_of_the_red_army"
+		texturefile = "gfx/interface/career_profile/profile_pictures/goals/focus_SOV_builder_of_the_red_army.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_profile_picture_focus_jap_pacific_guardian"
+		texturefile = "gfx/interface/career_profile/profile_pictures/goals/focus_jap_pacific_guardian.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_profile_picture_focus_EST_national_pride_in_finland"
+		texturefile = "gfx/interface/career_profile/profile_pictures/goals/focus_EST_national_pride_in_finland.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_profile_picture_focus_SOV_the_glory_of_the_red_army_communism"
+		texturefile = "gfx/interface/career_profile/profile_pictures/goals/focus_SOV_the_glory_of_the_red_army_communism.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_profile_picture_focus_eng_the_sun_never_sets"
+		texturefile = "gfx/interface/career_profile/profile_pictures/goals/focus_eng_the_sun_never_sets.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_profile_picture_focus_SOV_international_union_of_soviet_republics"
+		texturefile = "gfx/interface/career_profile/profile_pictures/goals/focus_SOV_international_union_of_soviet_republics.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_profile_picture_focus_ITA_bersaglieri"
+		texturefile = "gfx/interface/career_profile/profile_pictures/goals/focus_ITA_bersaglieri.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_profile_picture_focus_ITA_ferrea_mole_ferreo_cuore"
+		texturefile = "gfx/interface/career_profile/profile_pictures/goals/focus_ITA_ferrea_mole_ferreo_cuore.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_profile_picture_focus_SWI_embrace_rote_drei"
+		texturefile = "gfx/interface/career_profile/profile_pictures/goals/focus_SWI_embrace_rote_drei.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_profile_picture_focus_ETH_continuous_strengthen_the_black_lions"
+		texturefile = "gfx/interface/career_profile/profile_pictures/goals/focus_ETH_continuous_strengthen_the_black_lions.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_profile_picture_focus_SWI_helvetic_junta"
+		texturefile = "gfx/interface/career_profile/profile_pictures/goals/focus_SWI_helvetic_junta.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_profile_picture_focus_ETH_the_abuna"
+		texturefile = "gfx/interface/career_profile/profile_pictures/goals/focus_ETH_the_abuna.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_profile_picture_focus_ITA_albanian_fascist_militia"
+		texturefile = "gfx/interface/career_profile/profile_pictures/goals/focus_ITA_albanian_fascist_militia.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_profile_picture_focus_ITA_mare_nostrum"
+		texturefile = "gfx/interface/career_profile/profile_pictures/goals/focus_ITA_mare_nostrum.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_profile_picture_focus_SWI_establish_pro_helvetia"
+		texturefile = "gfx/interface/career_profile/profile_pictures/goals/focus_SWI_establish_pro_helvetia.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_profile_picture_focus_ETH_negusa_nagast"
+		texturefile = "gfx/interface/career_profile/profile_pictures/goals/focus_ETH_negusa-nagast.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_profile_picture_focus_ETH_the_italo_ethiopian_empire"
+		texturefile = "gfx/interface/career_profile/profile_pictures/goals/focus_ETH_the-italo_ethiopian_empire.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_profile_picture_focus_SWI_spirit_of_saint_bernard"
+		texturefile = "gfx/interface/career_profile/profile_pictures/goals/focus_SWI_spirit_of_saint_bernard.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_profile_picture_focus_generic_air_carrier"
+		texturefile = "gfx/interface/career_profile/profile_pictures/goals/focus_generic_air_carrier.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_profile_picture_focus_generic_sheep"
+		texturefile = "gfx/interface/career_profile/profile_pictures/goals/focus_generic_sheep.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_profile_picture_focus_HABSBURG_for_the_glory_of_the_empire"
+		texturefile = "gfx/interface/career_profile/profile_pictures/goals/focus_HABSBURG_for_the_glory_of_the_empire.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_profile_picture_focus_IRQ_royal_iraqi_army"
+		texturefile = "gfx/interface/career_profile/profile_pictures/goals/focus_IRQ_royal_iraqi_army.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_profile_picture_focus_DEN_danish_freedom"
+		texturefile = "gfx/interface/career_profile/profile_pictures/goals/focus_DEN_danish_freedom.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_profile_picture_focus_SWE_exchange_of_holdings"
+		texturefile = "gfx/interface/career_profile/profile_pictures/goals/focus_SWE_exchange_of_holdings.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_profile_picture_focus_JAP_sea_the_showa_restoration"
+		texturefile = "gfx/interface/career_profile/profile_pictures/goals/focus_JAP_sea_the_showa_restoration.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_profile_picture_focus_NOR_broken_gun_policies"
+		texturefile = "gfx/interface/career_profile/profile_pictures/goals/focus_NOR_broken_gun_policies.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_profile_picture_focus_CHI_a_new_middle_kingdom"
+		texturefile = "gfx/interface/career_profile/profile_pictures/goals/focus_CHI_a_new_middle_kingdom.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_profile_picture_focus_FIN_the_lone_wolf"
+		texturefile = "gfx/interface/career_profile/profile_pictures/goals/focus_FIN_the_lone_wolf.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_profile_picture_focus_PRC_burn_the_paper_tigers"
+		texturefile = "gfx/interface/career_profile/profile_pictures/goals/focus_PRC_burn_the_paper_tigers.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_profile_picture_focus_ICE_the_viking_spirit"
+		texturefile = "gfx/interface/career_profile/profile_pictures/goals/focus_ICE_the_viking_spirit.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_profile_picture_focus_PHI_pearl_of_the_orient_seas"
+		texturefile = "gfx/interface/career_profile/profile_pictures/goals/focus_PHI_pearl_of_the_orient_seas.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_profile_picture_focus_CHL_protect_the_easter_island"
+		texturefile = "gfx/interface/career_profile/profile_pictures/goals/focus_CHL_protect_the_easter_island.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_profile_picture_focus_CZE_slovak_arrow"
+		texturefile = "gfx/interface/career_profile/profile_pictures/goals/focus_CZE_slovak_arrow.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_profile_picture_focus_ARG_our_own_path"
+		texturefile = "gfx/interface/career_profile/profile_pictures/goals/focus_ARG_our_own_path.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_profile_picture_focus_AST_off_leash"
+		texturefile = "gfx/interface/career_profile/profile_pictures/goals/focus_AST_off_leash.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_profile_picture_focus_BRA_jaguar_diplomacy"
+		texturefile = "gfx/interface/career_profile/profile_pictures/goals/focus_BRA_jaguar_diplomacy.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_profile_picture_focus_AST_call_that_a_knife"
+		texturefile = "gfx/interface/career_profile/profile_pictures/goals/focus_AST_call_that_a_knife.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_profile_picture_focus_HUN_elect_a_democratic_king"
+		texturefile = "gfx/interface/career_profile/profile_pictures/goals/focus_HUN_elect_a_democratic_king.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_profile_picture_focus_INS_the_peoples_security_army"
+		texturefile = "gfx/interface/career_profile/profile_pictures/goals/focus_INS_the_peoples_security_army.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_profile_picture_focus_AUS_bring_phonix_insurance_from_the_ashes"
+		texturefile = "gfx/interface/career_profile/profile_pictures/goals/focus_AUS_bring_phonix_insurance_from_the_ashes.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_profile_picture_focus_SIA_boon_rawd_brewery"
+		texturefile = "gfx/interface/career_profile/profile_pictures/goals/focus_SIA_boon_rawd_brewery.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_profile_picture_focus_GER_the_proud_eagle_and_the_rising_dragon"
+		texturefile = "gfx/interface/career_profile/profile_pictures/goals/focus_GER_the_proud_eagle_and_the_rising_dragon.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_profile_picture_focus_SIA_the_king_of_the_white_elephant"
+		texturefile = "gfx/interface/career_profile/profile_pictures/goals/focus_SIA_the_king_of_the_white_elephant.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_profile_picture_focus_COG_the_mwami_of_burundi"
+		texturefile = "gfx/interface/career_profile/profile_pictures/goals/focus_COG_the_mwami_of_burundi.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_profile_picture_focus_CZE_czechoslovak_legion"
+		texturefile = "gfx/interface/career_profile/profile_pictures/goals/focus_CZE_czechoslovak_legion.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_profile_picture_focus_SIA_pad_thai"
+		texturefile = "gfx/interface/career_profile/profile_pictures/goals/focus_SIA_pad_thai.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_profile_picture_focus_AFG_contact_amanullah_loyalists_alt"
+		texturefile = "gfx/interface/career_profile/profile_pictures/goals/focus_AFG_contact_amanullah_loyalists_alt.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_profile_picture_focus_RAJ_thunder_elephants"
+		texturefile = "gfx/interface/career_profile/profile_pictures/goals/focus_RAJ_thunder_elephants.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_profile_picture_focus_PER_glory_of_cyrus"
+		texturefile = "gfx/interface/career_profile/profile_pictures/goals/focus_PER_glory_of_cyrus.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_profile_picture_focus_BEL_stk"
+		texturefile = "gfx/interface/career_profile/profile_pictures/goals/focus_BEL_stk.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_profile_picture_focus_AFG_retire_the_uncles"
+		texturefile = "gfx/interface/career_profile/profile_pictures/goals/focus_AFG_retire_the_uncles.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_profile_picture_focus_GER_wunderwaffe"
+		texturefile = "gfx/interface/career_profile/profile_pictures/goals/focus_GER_wunderwaffe.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_profile_picture_focus_generic_nuclear_development"
+		texturefile = "gfx/interface/career_profile/profile_pictures/goals/focus_generic_nuclear_development.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_profile_picture_focus_generic_phoenix"
+		texturefile = "gfx/interface/career_profile/profile_pictures/goals/focus_generic_phoenix.dds"
+	}
+		
+	SpriteType = {
+		name = "GFX_profile_picture_focus_JAP_an_integrated_union"
+		texturefile = "gfx/interface/career_profile/profile_pictures/goals/focus_JAP_an_integrated_union.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_profile_picture_focus_RAJ_i_am_death"
+		texturefile = "gfx/interface/career_profile/profile_pictures/goals/focus_RAJ_i_am_death.dds"
+	}
+
+	spriteType = {
+		name = "GFX_profile_picture_bg_default"
+		texturefile = "gfx/interface/career_profile/profile_picture_bg_default.dds"
+		effectFile = "gfx/FX/buttonstate_nodownordisableeffect.lua"
+	}
+
+	spriteType = {
+		name = "GFX_profile_picture_selected"
+		texturefile = "gfx/interface/career_profile/profile_picture_selected.dds"
+		effectFile = "gfx/FX/buttonstate_nodowneffect.lua"
+	}
+
+	spriteType = {
+		name = "GFX_profile_picture_bg_default_locked"
+		texturefile = "gfx/interface/career_profile/profile_picture_bg_default_locked.dds"
+		effectFile = "gfx/FX/buttonstate_onlydisable.lua"
+	}
+
+	spriteType = {
+		name = "GFX_profile_picture_lock"
+		texturefile = "gfx/interface/career_profile/profile_picture_lock.dds"
+		effectFile = "gfx/FX/buttonstate_nodowneffect.lua"
+	}
+}

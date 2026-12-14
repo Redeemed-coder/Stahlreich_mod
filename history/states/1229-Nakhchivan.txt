@@ -1,0 +1,17 @@
+state = {
+	id = 1229
+	name = "STATE_1229"
+	history = {
+		owner = TUR
+		buildings = {
+			infrastructure = 1
+		}
+		add_core_of = TUR
+		add_claim_by = AZR
+	}
+	provinces = { 6997 13580 }
+	manpower = 95000
+	buildings_max_level_factor = 1.0
+	state_category = rural
+	local_supplies = 0.0
+}

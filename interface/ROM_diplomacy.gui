@@ -1,0 +1,96 @@
+
+guiTypes = {
+
+	containerWindowType = {
+		name = "ROM_diplomacy_ui_container"
+		position = { x = 0 y = 0 }
+		size = { width = 516 height = 255 }
+		orientation = UPPER_RIGHT
+		origo = upper_right
+
+		gridBoxType = {
+		    name = "rom_diplomacy_list_gridbox"
+		    position = { x = -140 y = 0 }
+		    size = { width = 516 height = 20 }
+		    slotsize = { width = 165 height = 50 }
+		    max_slots_horizontal = 3
+			max_slots_vertical = 5
+	    }
+		instantTextboxType = {
+			name = "rom_diplomacy_explanation_text"
+			position = { x= 5 y= 190 }
+			text = ROM_relation_explanation
+			maxWidth = 500
+			maxHeight = 50
+			format = center
+			font = hoi_16mbs
+		}
+	}
+	containerWindowType = {
+		name = "rom_diplomacy_list_entry"
+		position = { x= 0 y=0}
+		size = {width=80 height=50}
+
+		buttonType = {
+			name = "rom_diplomacy_partner_flag_icon"
+			spriteType = "GFX_flag_small2"
+			position = { x= 0 y= 0 }
+			pdx_tooltip = "ROM_manage_relations_dynamic"
+		}
+
+		iconType = {
+			name = "country_flag_frame"
+			position = { x = -4 y = -4 }
+			spriteType = "GFX_small_flag_frame_thin2"
+			alwaystransparent = yes
+		}
+
+		instantTextboxType = {
+			name = "rom_diplomacy_partner_country_name_text"
+			position = { x= 50 y= -3 }
+			text = "[THIS.GetName]"
+			maxWidth = 90
+			maxHeight = 50
+			format = left
+			font = hoi_16mbs
+		}
+
+		buttonType = {
+			name = "rom_relation_background"
+			position = { x = -24 y = 3 }
+			spriteType = "GFX_icon_button_32x32"
+			frame = 1
+			scale = 0.68
+			pdx_tooltip = "ROM_build_relations"
+		}
+
+		buttonType = {
+			name = "rom_relation_background_active"
+			position = { x = -24 y = 3 }
+			spriteType = "GFX_icon_button_32x32"
+			frame = 2
+			scale = 0.68
+			pdx_tooltip = "ROM_build_relations"
+		}
+
+		instantTextboxType = {
+			name = "rom_diplomacy_partner_influence"
+			position = { x= -22 y= 4 }
+			text = "[THIS.GetRomaniaRelation]"
+			maxWidth = 19
+			maxHeight = 50
+			format = center
+			font = hoi_16mbs
+			alwaystransparent = yes
+		}
+
+		iconType = {
+			name = "rom_nearly_decreasing_relation"
+			spriteType = "GFX_alerts_category"
+			position = { x = -11 y = -3 }
+			alwaystransparent = yes
+			frame = 2
+			scale = 0.8
+		}
+	}
+}

@@ -14,7 +14,7 @@ state = {
 
 	history = {
 
-		owner = CZE
+		owner = SLO
 		
 		buildings = {
 			infrastructure = 3
@@ -44,13 +44,7 @@ state = {
 			541 5 # Nitra
 		}
 
-		add_core_of = CZE
 		add_core_of = SLO
-
-		1939.3.14 = {
-			owner = SLO
-			controller = SLO
-		}
 		
 	}
 

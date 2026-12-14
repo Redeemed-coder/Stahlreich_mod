@@ -495,16 +495,6 @@ if = {
 		set_country_flag = indonesia_volksraad_passed_1
 		set_country_flag = indonesia_volksraad_passed_2
 		
-		HOL = {
-			set_autonomy = {
-				target=INS
-				autonomy_state = autonomy_colony
-				freedom_level = 0.6
-				end_wars  = yes
-				end_civil_wars = yes
-			}
-		}
-
 		set_politics = {
 			ruling_party = neutrality
 			last_election = "1933.4.26"

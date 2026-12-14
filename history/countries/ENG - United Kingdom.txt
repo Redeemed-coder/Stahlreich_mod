@@ -24,3 +24,26 @@ set_popularities = {
 }
 
 recruit_character = ENG_harold_macmillan
+
+# 保護領
+set_autonomy = { target = UGA autonomous_state = autonomy_protectorate }
+set_autonomy = { target = KEN autonomous_state = autonomy_protectorate }
+set_autonomy = { target = TZN autonomous_state = autonomy_protectorate }
+set_autonomy = { target = BOT autonomous_state = autonomy_protectorate }
+set_autonomy = { target = GAM autonomous_state = autonomy_protectorate }
+set_autonomy = { target = BRN autonomous_state = autonomy_protectorate }
+
+# 直轄植民地
+set_autonomy = { target = SAB autonomous_state = autonomy_crown_colony }
+set_autonomy = { target = SAR autonomous_state = autonomy_crown_colony }
+
+# 自治領
+set_autonomy = { target = SIE autonomous_state = autonomy_custom_dominion }
+set_autonomy = { target = ZIM autonomous_state = autonomy_custom_dominion }
+
+# アラビア半島・ペルシア湾岸のイギリス保護領
+set_autonomy = { target = PSA autonomous_state = autonomy_protectorate }
+set_autonomy = { target = FSA autonomous_state = autonomy_protectorate }
+set_autonomy = { target = UAE autonomous_state = autonomy_protectorate }
+set_autonomy = { target = QAT autonomous_state = autonomy_protectorate }
+set_autonomy = { target = BHR autonomous_state = autonomy_protectorate }

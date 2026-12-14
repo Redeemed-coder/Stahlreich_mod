@@ -1,4 +1,52 @@
 bitmapfonts = {
+    # --- smartfont_24 ---
+    bitmapfont = {
+        name = "smartfont_cyan_24"
+        fontfiles = { "gfx/fonts/hoi_24header" }
+        color = 0xffa4fcff
+    }
+    bitmapfont_override = {
+        name = "smartfont_cyan_24"
+        fontfiles = { "gfx/fonts/japanese/smartfont_cyan_24" }
+        languages = { "l_japanese" }
+        color = 0xffa4fcff
+    }
+    bitmapfont = {
+        name = "smartfont_white_24"
+        fontfiles = { "gfx/fonts/hoi_24header" }
+        color = 0xffffffff
+    }
+    bitmapfont_override = {
+        name = "smartfont_white_24"
+        fontfiles = { "gfx/fonts/japanese/smartfont_white_24" }
+        languages = { "l_japanese" }
+        color = 0xffffffff
+    }
+
+    # --- smartfont_20 ---
+    bitmapfont = {
+        name = "smartfont_cyan_20"
+        fontfiles = { "gfx/fonts/hoi_24header" }
+        color = 0xffa4fcff
+    }
+    bitmapfont_override = {
+        name = "smartfont_cyan_20"
+        fontfiles = { "gfx/fonts/japanese/smartfont_cyan_20" }
+        languages = { "l_japanese" }
+        color = 0xffa4fcff
+    }
+    bitmapfont = {
+        name = "smartfont_white_20"
+        fontfiles = { "gfx/fonts/hoi_24header" }
+        color = 0xffffffff
+    }
+    bitmapfont_override = {
+        name = "smartfont_white_20"
+        fontfiles = { "gfx/fonts/japanese/smartfont_white_20" }
+        languages = { "l_japanese" }
+        color = 0xffffffff
+    }
+
     # --- smartfont_18 ---
     bitmapfont = {
         name = "smartfont_cyan_18"
