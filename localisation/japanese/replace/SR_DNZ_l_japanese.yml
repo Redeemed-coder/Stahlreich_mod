@@ -1,0 +1,22 @@
+﻿l_japanese:
+ # === Countries ===
+ DNZ: "ダンツィヒ"
+ DNZ_ADJ: "ダンツィヒ"
+ DNZ_DEF: "ダンツィヒ"
+ DNZ_GER_fascism_subject: "ダンツィヒ帝国大管区"
+ DNZ_GER_fascism_subject_DEF: "ダンツィヒ帝国大管区"
+ DNZ_communism: "ダンツィヒ・コミューン"
+ DNZ_communism_DEF: "ダンツィヒ・コミューン"
+ DNZ_democratic: "自由都市ダンツィヒ"
+ DNZ_democratic_DEF: "自由都市ダンツィヒ"
+ DNZ_fascism: "自由都市ダンツィヒ"
+ DNZ_fascism_DEF: "自由都市ダンツィヒ"
+ # === Parties ===
+ DNZ_communism_party: "KPD"
+ DNZ_communism_party_long: "ダンツィヒ共産党"
+ DNZ_democratic_party: "SPD"
+ DNZ_democratic_party_long: "自由都市ダンツィヒ社会民主党"
+ DNZ_despotism_party: "DNVP"
+ DNZ_despotism_party_long: "自由都市ダンツィヒ国家人民党"
+ DNZ_fascism_party: "NSDAP"
+ DNZ_fascism_party_long: "ダンツィヒ国家社会主義ドイツ労働者党同志"

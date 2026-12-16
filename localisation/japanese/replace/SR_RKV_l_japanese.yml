@@ -1,0 +1,20 @@
+﻿l_japanese:
+ # === Countries ===
+ RKV: "小ヴェネツィア国家弁務管理区"
+ RKV_ADJ: "小ヴェネツィア"
+ RKV_DEF: "小ヴェネツィア国家弁務管理区"
+ RKV_communism: "小ヴェネツィア国家人民委員部"
+ RKV_communism_ADJ: "小ヴェネツィア"
+ RKV_communism_DEF: "小ヴェネツィア国家人民委員部"
+ RKV_democratic: "小ヴェネツィア連邦"
+ RKV_democratic_ADJ: "小ヴェネツィア"
+ RKV_democratic_DEF: "小ヴェネツィア連邦"
+ RKV_fascism: "小ヴェネツィア国家弁務管理区"
+ RKV_fascism_ADJ: "小ヴェネツィア"
+ RKV_fascism_DEF: "小ヴェネツィア国家弁務管理区"
+ RKV_neutrality: "小ヴェネツィア大公国"
+ RKV_neutrality_ADJ: "小ヴェネツィア"
+ RKV_neutrality_DEF: "小ヴェネツィア大公国"
+ # === Parties ===
+ RKV_fascism_party: "NSDAP"
+ RKV_fascism_party_long: "国家社会主義ドイツ労働者党"

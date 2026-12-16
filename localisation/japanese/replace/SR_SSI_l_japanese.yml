@@ -1,0 +1,17 @@
+﻿l_japanese:
+ # === Countries ===
+ SSI: "シアク"
+ SSI_ADJ: "シアク・マレー"
+ SSI_DEF: "シアク"
+ SSI_communism: "シアク・スリ・インドラプラ・ソビエト共和国"
+ SSI_communism_ADJ: "シアク・マレー"
+ SSI_communism_DEF: "シアク・スリ・インドラプラ・ソビエト共和国"
+ SSI_democratic: "シアク共和国"
+ SSI_democratic_ADJ: "シアク・マレー"
+ SSI_democratic_DEF: "シアク共和国"
+ SSI_fascism: "大シアク王国"
+ SSI_fascism_ADJ: "シアク・マレー"
+ SSI_fascism_DEF: "大シアク王国"
+ SSI_neutrality: "シアク・スリ・インドラプラ・スルタン国"
+ SSI_neutrality_ADJ: "シアク・マレー"
+ SSI_neutrality_DEF: "シアク・スリ・インドラプラ・スルタン国"

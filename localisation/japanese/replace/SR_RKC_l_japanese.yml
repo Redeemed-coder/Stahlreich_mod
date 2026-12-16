@@ -1,0 +1,21 @@
+﻿l_japanese:
+ # === Countries ===
+ RKC: "バルカン国家弁務管理区"
+ RKC_ADJ: "バルカン"
+ RKC_DEF: "バルカン国家弁務管理区"
+ RKC_VICTORY_POINTS_11581: "アグラム"
+ RKC_communism: "バルカン国家人民委員部"
+ RKC_communism_ADJ: "バルカン"
+ RKC_communism_DEF: "バルカン国家人民委員部"
+ RKC_democratic: "バルカン連邦"
+ RKC_democratic_ADJ: "バルカン"
+ RKC_democratic_DEF: "バルカン連邦"
+ RKC_fascism: "バルカン国家弁務管理区"
+ RKC_fascism_ADJ: "バルカン"
+ RKC_fascism_DEF: "バルカン国家弁務管理区"
+ RKC_neutrality: "バルカン大公国"
+ RKC_neutrality_ADJ: "バルカン"
+ RKC_neutrality_DEF: "バルカン大公国"
+ # === Parties ===
+ RKC_fascism_party: "NSDAP"
+ RKC_fascism_party_long: "国家社会主義ドイツ労働者党"

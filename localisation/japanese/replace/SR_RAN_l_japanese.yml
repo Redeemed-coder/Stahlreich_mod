@@ -1,0 +1,20 @@
+﻿l_japanese:
+ # === Countries ===
+ RAN: "アンデン国家弁務管理区"
+ RAN_ADJ: "アンデン"
+ RAN_DEF: "アンデン国家弁務管理区"
+ RAN_communism: "アンデン国家人民委員部"
+ RAN_communism_ADJ: "アンデン"
+ RAN_communism_DEF: "アンデン国家人民委員部"
+ RAN_democratic: "アンデン連邦"
+ RAN_democratic_ADJ: "アンデン"
+ RAN_democratic_DEF: "アンデン連邦"
+ RAN_fascism: "アンデン国家弁務管理区"
+ RAN_fascism_ADJ: "アンデン"
+ RAN_fascism_DEF: "アンデン国家弁務管理区"
+ RAN_neutrality: "アンデス大公国"
+ RAN_neutrality_ADJ: "アンデン"
+ RAN_neutrality_DEF: "アンデス大公国"
+ # === Parties ===
+ RAN_fascism_party: "NSDAP"
+ RAN_fascism_party_long: "国家社会主義ドイツ労働者党"

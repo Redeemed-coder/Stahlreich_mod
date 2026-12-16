@@ -1,0 +1,23 @@
+﻿l_japanese:
+ # === Countries ===
+ PSR_communism: "フィリピン第二人民共和国"
+ PSR_communism_ADJ: "フィリピン"
+ PSR_communism_DEF: "フィリピン第二人民共和国"
+ PSR_democratic: "フィリピン第二共和国"
+ PSR_democratic_ADJ: "フィリピン"
+ PSR_democratic_DEF: "フィリピン第二共和国"
+ PSR_fascism: "フィリピン第二共和国"
+ PSR_fascism_ADJ: "フィリピン"
+ PSR_fascism_DEF: "フィリピン第二共和国"
+ PSR_neutrality: "フィリピン第二共和国"
+ PSR_neutrality_ADJ: "フィリピン"
+ PSR_neutrality_DEF: "フィリピン第二共和国"
+ # === Parties ===
+ PSR_communism_party: "PKP"
+ PSR_communism_party_long: "フィリピン共産党"
+ PSR_democratic_party: "国民党"
+ PSR_democratic_party_long: "国民党"
+ PSR_despotism_party: "サクダル党"
+ PSR_despotism_party_long: "サクダル党"
+ PSR_fascism_party: "ガナップ"
+ PSR_fascism_party_long: "ガナップ党"

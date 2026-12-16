@@ -1,0 +1,10 @@
+﻿l_japanese:
+ # === Countries ===
+ CUB: "キューバ共和国"
+ CUB_ADJ: "キューバ"
+ CUB_DEF: "キューバ共和国"
+ # === Parties ===
+ CUB_communism_party: "PCC"
+ CUB_communism_party_long: "キューバ共産党"
+ CUB_democratic_party: "連合"
+ CUB_democratic_party_long: "国民連合"

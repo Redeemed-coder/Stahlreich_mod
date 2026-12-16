@@ -1,0 +1,10 @@
+﻿l_japanese:
+ # === Countries ===
+ ECU: "エクアドル共和国"
+ ECU_ADJ: "エクアドル"
+ ECU_DEF: "エクアドル共和国"
+ # === Parties ===
+ ECU_communism_party: "PCE"
+ ECU_communism_party_long: "エクアドル共産党"
+ ECU_democratic_party: "エクアドル"
+ ECU_democratic_party_long: "エクアドル共和党"

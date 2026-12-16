@@ -1,0 +1,17 @@
+﻿l_japanese:
+ # === Countries ===
+ WLA: "イ・ウラドファ"
+ WLA_ADJ: "ウェールズ・アルゼンチン"
+ WLA_DEF: "イ・ウラドファ"
+ WLA_communism: "サイマン・パタゴニア"
+ WLA_communism_ADJ: "ウェールズ・アルゼンチン"
+ WLA_communism_DEF: "サイマン・パタゴニア"
+ WLA_democratic: "イ・ウラドファ"
+ WLA_democratic_ADJ: "ウェールズ・アルゼンチン"
+ WLA_democratic_DEF: "イ・ウラドファ"
+ WLA_fascism: "パタゴニア帝国"
+ WLA_fascism_ADJ: "ウェールズ・アルゼンチン"
+ WLA_fascism_DEF: "パタゴニア帝国"
+ WLA_neutrality: "イ・ウラディクファ・ジムレイグ"
+ WLA_neutrality_ADJ: "ウェールズ・アルゼンチン"
+ WLA_neutrality_DEF: "イ・ウラディクファ・ジムレイグ"

@@ -1,0 +1,17 @@
+﻿l_japanese:
+ # === Countries ===
+ RCG: "コンゴ"
+ RCG_ADJ: "コンゴ"
+ RCG_DEF: "コンゴ"
+ RCG_communism: "西コンゴ民主共和国"
+ RCG_communism_ADJ: "コンゴ"
+ RCG_communism_DEF: "西コンゴ民主共和国"
+ RCG_democratic: "コンゴ共和国"
+ RCG_democratic_ADJ: "コンゴ"
+ RCG_democratic_DEF: "コンゴ共和国"
+ RCG_fascism: "コンゴ"
+ RCG_fascism_ADJ: "コンゴ"
+ RCG_fascism_DEF: "コンゴ"
+ RCG_neutrality: "コンゴ＝ブラザヴィル"
+ RCG_neutrality_ADJ: "コンゴ"
+ RCG_neutrality_DEF: "コンゴ＝ブラザヴィル"

@@ -1,0 +1,10 @@
+﻿l_japanese:
+ # === Countries ===
+ COS: "コスタリカ共和国"
+ COS_ADJ: "コスタリカ"
+ COS_DEF: "コスタリカ共和国"
+ # === Parties ===
+ COS_communism_party: "PVP"
+ COS_communism_party_long: "人民前衛党"
+ COS_democratic_party: "PR"
+ COS_democratic_party_long: "共和党"

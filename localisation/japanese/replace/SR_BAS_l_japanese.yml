@@ -1,0 +1,17 @@
+﻿l_japanese:
+ # === Countries ===
+ BAS: "アンティル"
+ BAS_ADJ: "アンティル"
+ BAS_DEF: "アンティル"
+ BAS_communism: "イギリス領アンティル・コミューン"
+ BAS_communism_ADJ: "イギリス領アンティル"
+ BAS_communism_DEF: "イギリス領アンティル・コミューン"
+ BAS_democratic: "イギリス領アンティル共和国"
+ BAS_democratic_ADJ: "イギリス領アンティル"
+ BAS_democratic_DEF: "イギリス領アンティル共和国"
+ BAS_fascism: "イギリス領西インド解放国"
+ BAS_fascism_ADJ: "イギリス領西インド"
+ BAS_fascism_DEF: "イギリス領アンティル解放国"
+ BAS_neutrality: "イギリス領アンティル連邦"
+ BAS_neutrality_ADJ: "イギリス領アンティル"
+ BAS_neutrality_DEF: "イギリス領アンティル連邦"

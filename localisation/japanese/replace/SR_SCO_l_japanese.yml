@@ -1,0 +1,17 @@
+﻿l_japanese:
+ # === Countries ===
+ SCO: "スコットランド"
+ SCO_ADJ: "スコットランド"
+ SCO_DEF: "スコットランド"
+ SCO_communism: "アルバ共和国"
+ SCO_communism_ADJ: "アルバ"
+ SCO_communism_DEF: "アルバ共和国"
+ SCO_democratic: "スコットランド"
+ SCO_democratic_ADJ: "スコットランド"
+ SCO_democratic_DEF: "スコットランド"
+ SCO_fascism: "カレドニア"
+ SCO_fascism_ADJ: "カレドニア"
+ SCO_fascism_DEF: "カレドニア"
+ SCO_neutrality: "スコットランド王国"
+ SCO_neutrality_ADJ: "スコットランド"
+ SCO_neutrality_DEF: "スコットランド王国"

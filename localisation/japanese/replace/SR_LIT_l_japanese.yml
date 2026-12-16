@@ -1,0 +1,21 @@
+﻿l_japanese:
+ # === Countries ===
+ LIT: "リトアニア国"
+ LIT_ADJ: "リトアニア"
+ LIT_DEF: "リトアニア国"
+ LIT_STATE_188: "クライペダ"
+ LIT_STATE_763: "カリーニングラード"
+ LIT_STATE_784: "ヴィリニュス"
+ LIT_VICTORY_POINTS_3288: "クライペダ"
+ LIT_VICTORY_POINTS_3320: "ヴィリニュス"
+ LIT_VICTORY_POINTS_6332: "カリーニングラード"
+ LIT_kazys_skirpa: "カジース・シュキルパ"
+ # === Parties ===
+ LIT_communism_party: "LKP"
+ LIT_communism_party_long: "リトアニア共産党"
+ LIT_democratic_party: "LKDP"
+ LIT_democratic_party_long: "リトアニア・キリスト教民主党"
+ LIT_despotism_party: "LTS"
+ LIT_despotism_party_long: "リトアニア国民連合"
+ LIT_fascism_party: "鉄の狼"
+ LIT_von_urach_party: "フォン・ウラッハ家"

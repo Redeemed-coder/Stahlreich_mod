@@ -1,0 +1,16 @@
+﻿l_japanese:
+ # === Countries ===
+ ICE: "アイスランド共和国"
+ ICE_ADJ: "アイスランド"
+ ICE_DEF: "アイスランド共和国"
+ ICE_STATE_130: "ヨーヴィック"
+ ICE_VICTORY_POINTS_11293: "ディフリン"
+ ICE_olafur_thors: "オラフ・トール"
+ ICE_trade_partner: "貿易協定"
+ # === Parties ===
+ ICE_communism_party: "共産党"
+ ICE_communism_party_long: "アイスランド共産党"
+ ICE_democratic_party: "進歩党"
+ ICE_despotism_party: "自治党"
+ ICE_fascism_party: "国民党"
+ ICE_fascism_party_long: "国民党"

@@ -1,0 +1,13 @@
+﻿l_japanese:
+ # === Countries ===
+ SHX: "山西軍閥"
+ SHX_ADJ: "山西"
+ SHX_DEF: "山西軍閥"
+ # === Parties ===
+ SHX_communism_party: "中国共産党"
+ SHX_communism_party_long: "中国共産党"
+ SHX_democratic_party: "CDL"
+ SHX_democratic_party_long: "中国民主同盟"
+ SHX_despotism_party: "中国国民党"
+ SHX_fascism_party: "BSS"
+ SHX_fascism_party_long: "藍衣社"

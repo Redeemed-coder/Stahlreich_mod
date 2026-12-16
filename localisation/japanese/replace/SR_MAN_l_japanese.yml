@@ -1,0 +1,18 @@
+﻿l_japanese:
+ # === Countries ===
+ MAN: "満洲国"
+ MAN_ADJ: "満洲"
+ MAN_DEF: "満洲国"
+ MAN_cpc: "CPC"
+ MAN_cpc_long: "中国共産党"
+ # === Parties ===
+ MAN_communism_party: "NAJUA"
+ MAN_communism_party_long: "東北抗日聯軍"
+ MAN_democratic_party: "匪賊"
+ MAN_democratic_party_long: "馬占山の匪賊"
+ MAN_despotism_party: "清王朝"
+ MAN_despotism_party_long: "清王朝"
+ MAN_fascism_party: "満州国協和会"
+ MAN_fascism_party_long: "満州国協和会"
+ MAN_republican_party: "RPC"
+ MAN_republican_party_long: "中国共和党"

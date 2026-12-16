@@ -1,0 +1,17 @@
+﻿l_japanese:
+ # === Countries ===
+ JAN: "ヤンマイエン"
+ JAN_ADJ: "極地"
+ JAN_DEF: "ヤンマイエン島"
+ JAN_communism: "ヤンマイエン"
+ JAN_communism_ADJ: "ウルシン"
+ JAN_communism_DEF: "ウルシン社会主義零下共和国"
+ JAN_democratic: "ヤンマイエン"
+ JAN_democratic_ADJ: "極地"
+ JAN_democratic_DEF: "ヤンマイエン共和国"
+ JAN_fascism: "ヤンマイエン"
+ JAN_fascism_ADJ: "極地"
+ JAN_fascism_DEF: "ヤンマイエン極地帝国"
+ JAN_neutrality: "ヤンマイエン"
+ JAN_neutrality_ADJ: "極地"
+ JAN_neutrality_DEF: "ヤンマイエン大提督"

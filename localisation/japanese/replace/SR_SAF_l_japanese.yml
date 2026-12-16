@@ -1,0 +1,16 @@
+﻿l_japanese:
+ # === Countries ===
+ SAF: "南アフリカ共和国"
+ SAF_ADJ: "南アフリカ"
+ SAF_DEF: "南アフリカ共和国"
+ SAF_anti_british_sentiment: "反英感情"
+ SAF_anti_colonialist_crusaders: "反植民主義十字軍"
+ # === Parties ===
+ SAF_communism_party: "SACP"
+ SAF_communism_party_long: "南アフリカ共産党"
+ SAF_democratic_party: "統一党"
+ SAF_democratic_party_long: "南アフリカ国家統一党"
+ SAF_despotism_party: "ANC"
+ SAF_despotism_party_long: "アフリカ民族会議"
+ SAF_fascism_party: "GNP"
+ SAF_fascism_party_long: "浄化国民党"

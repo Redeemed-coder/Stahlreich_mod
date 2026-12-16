@@ -1,0 +1,17 @@
+﻿l_japanese:
+ # === Countries ===
+ SIN: "シンド"
+ SIN_ADJ: "シンド"
+ SIN_DEF: "シンド"
+ SIN_communism: "カラチ・コミューン"
+ SIN_communism_ADJ: "シンド"
+ SIN_communism_DEF: "カラチ・コミューン"
+ SIN_democratic: "シンド自由民主共和国"
+ SIN_democratic_ADJ: "シンド"
+ SIN_democratic_DEF: "シンド自由民主共和国"
+ SIN_fascism: "カラチ帝国"
+ SIN_fascism_ADJ: "シンド"
+ SIN_fascism_DEF: "カラチ帝国"
+ SIN_neutrality: "シンド"
+ SIN_neutrality_ADJ: "シンド"
+ SIN_neutrality_DEF: "シンド"

@@ -1,0 +1,8 @@
+﻿l_japanese:
+ # === Countries ===
+ NIC: "ニカラグア共和国"
+ NIC_ADJ: "ニカラグア"
+ NIC_DEF: "ニカラグア共和国"
+ # === Parties ===
+ NIC_democratic_party: "PLN"
+ NIC_democratic_party_long: "自由国民党"

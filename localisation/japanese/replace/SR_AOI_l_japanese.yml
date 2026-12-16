@@ -1,0 +1,10 @@
+﻿l_japanese:
+ # === Countries ===
+ AOI: "イタリア領東アフリカ帝国"
+ AOI_ADJ: "東アフリカ"
+ AOI_DEF: "イタリア領東アフリカ帝国"
+ # === Parties ===
+ AOI_communism_party: "イタリア共産党"
+ AOI_democratic_party: "イタリア人民党"
+ AOI_despotism_party: "君主国家党"
+ AOI_fascism_party: "国家ファシスト党"

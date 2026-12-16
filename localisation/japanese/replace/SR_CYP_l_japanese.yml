@@ -1,0 +1,17 @@
+﻿l_japanese:
+ # === Countries ===
+ CYP: "キプロス"
+ CYP_ADJ: "キプロス"
+ CYP_DEF: "キプロス"
+ CYP_communism: "キプロス民主主義人民共和国"
+ CYP_communism_ADJ: "キプロス"
+ CYP_communism_DEF: "キプロス民主主義人民共和国"
+ CYP_democratic: "キプロス共和国"
+ CYP_democratic_ADJ: "キプロス"
+ CYP_democratic_DEF: "キプロス共和国"
+ CYP_fascism: "キプロス帝国"
+ CYP_fascism_ADJ: "キプロス"
+ CYP_fascism_DEF: "キプロス帝国"
+ CYP_neutrality: "キプロス"
+ CYP_neutrality_ADJ: "キプロス"
+ CYP_neutrality_DEF: "キプロス"

@@ -1,0 +1,14 @@
+﻿l_japanese:
+ # === Countries ===
+ MEX: "メキシコ合衆国"
+ MEX_ADJ: "メキシコ"
+ MEX_DEF: "メキシコ合衆国"
+ # === Parties ===
+ MEX_communism_party: "PCM"
+ MEX_communism_party_long: "メキシコ共産党"
+ MEX_democratic_party: "PLC"
+ MEX_democratic_party_long: "立憲自由党"
+ MEX_despotism_party: "PNR"
+ MEX_despotism_party_long: "国民革命党"
+ MEX_fascism_party: "UNS"
+ MEX_fascism_party_long: "シナルキスタ国民同盟"

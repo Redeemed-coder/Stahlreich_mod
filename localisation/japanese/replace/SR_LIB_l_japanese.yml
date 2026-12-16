@@ -1,0 +1,8 @@
+﻿l_japanese:
+ # === Countries ===
+ LIB: "リベリア共和国"
+ LIB_ADJ: "リベリア"
+ LIB_DEF: "リベリア共和国"
+ # === Parties ===
+ LIB_democratic_party: "TWP"
+ LIB_democratic_party_long: "真正ホイッグ党"

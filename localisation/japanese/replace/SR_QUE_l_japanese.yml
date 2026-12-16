@@ -1,0 +1,22 @@
+﻿l_japanese:
+ # === Countries ===
+ QUE: "ケベック"
+ QUE_ADJ: "ケベック"
+ QUE_DEF: "ケベック"
+ QUE_communism: "ケベック人民共和国"
+ QUE_communism_ADJ: "ケベック"
+ QUE_communism_DEF: "ケベック人民共和国"
+ QUE_democratic: "ケベック"
+ QUE_democratic_ADJ: "ケベック"
+ QUE_democratic_DEF: "ケベック"
+ QUE_fascism: "カナディアン・メティス・ファースト・ネーション国"
+ QUE_fascism_ADJ: "ケベック"
+ QUE_fascism_DEF: "カナディアン・メティス・ファースト・ネーション国"
+ QUE_neutrality: "愛国ケベック"
+ QUE_neutrality_ADJ: "ケベック"
+ QUE_neutrality_DEF: "愛国ケベック"
+ # === Parties ===
+ QUE_communism_party: "ケベック共産党"
+ QUE_democratic_party: "急進党"
+ QUE_despotism_party: "ケベック運動"
+ QUE_fascism_party: "国民運動"

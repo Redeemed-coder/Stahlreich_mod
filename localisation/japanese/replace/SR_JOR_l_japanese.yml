@@ -1,0 +1,10 @@
+﻿l_japanese:
+ # === Countries ===
+ JOR: "ヨルダン・ハシェミット王国"
+ JOR_ADJ: "ヨルダン"
+ JOR_DEF: "ヨルダン・ハシェミット王国"
+ # === Parties ===
+ JOR_communism_party: "ヨルダン労働組合"
+ JOR_democratic_party: "国民自由党"
+ JOR_despotism_party: "ハーシム家"
+ JOR_fascism_party: "ヨルダン・ファランヘ党"

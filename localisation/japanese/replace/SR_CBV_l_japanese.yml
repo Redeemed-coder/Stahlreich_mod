@@ -1,0 +1,22 @@
+﻿l_japanese:
+ # === Countries ===
+ CBV: "カーボベルデ"
+ CBV_ADJ: "カーボベルデ"
+ CBV_DEF: "カーボベルデ"
+ CBV_communism: "カーボベルデ民主共和国"
+ CBV_communism_ADJ: "カーボベルデ"
+ CBV_communism_DEF: "カーボベルデ民主共和国"
+ CBV_democratic: "カーボベルデ共和国"
+ CBV_democratic_ADJ: "カーボベルデ"
+ CBV_democratic_DEF: "カーボベルデ共和国"
+ CBV_fascism: "マカロネシア群島帝国"
+ CBV_fascism_ADJ: "カーボベルデ"
+ CBV_fascism_DEF: "マカロネシア群島帝国"
+ CBV_neutrality: "カーボベルデ公国"
+ CBV_neutrality_ADJ: "カーボベルデ"
+ CBV_neutrality_DEF: "カーボベルデ公国"
+ # === Parties ===
+ CBV_communism_party: "PAICV"
+ CBV_communism_party_long: "カーボベルデ独立アフリカ党"
+ CBV_democratic_party: "MpD"
+ CBV_democratic_party_long: "民主運動"

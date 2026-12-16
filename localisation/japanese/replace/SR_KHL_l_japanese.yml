@@ -1,0 +1,17 @@
+﻿l_japanese:
+ # === Countries ===
+ KHL: "カリスタン"
+ KHL_ADJ: "シーク教徒"
+ KHL_DEF: "カリスタン"
+ KHL_communism: "社会主義カリスタン"
+ KHL_communism_ADJ: "カリスタン"
+ KHL_communism_DEF: "カリスタン社会主義共和国"
+ KHL_democratic: "カリスタン共和国"
+ KHL_democratic_ADJ: "シーク教徒"
+ KHL_democratic_DEF: "カリスタン共和国"
+ KHL_fascism: "シーク帝国"
+ KHL_fascism_ADJ: "シーク教徒"
+ KHL_fascism_DEF: "シーク帝国"
+ KHL_neutrality: "カリスタン"
+ KHL_neutrality_ADJ: "シーク教徒"
+ KHL_neutrality_DEF: "カリスタン"

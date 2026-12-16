@@ -1,0 +1,17 @@
+﻿l_japanese:
+ # === Countries ===
+ HAN: "ハノーファー"
+ HAN_ADJ: "ハノーファー"
+ HAN_DEF: "ハノーファー"
+ HAN_communism: "ニーダーザクセン人民共和国"
+ HAN_communism_ADJ: "ニーダーザクセン"
+ HAN_communism_DEF: "ニーダーザクセン人民共和国"
+ HAN_democratic: "ハノーファー自由国"
+ HAN_democratic_ADJ: "ハノーファー"
+ HAN_democratic_DEF: "ハノーファー自由国"
+ HAN_fascism: "大ハノーファー"
+ HAN_fascism_ADJ: "ハノーファー"
+ HAN_fascism_DEF: "大ハノーファー"
+ HAN_neutrality: "ヴェストファーレン王国"
+ HAN_neutrality_ADJ: "ヴェストファーレン"
+ HAN_neutrality_DEF: "ヴェストファーレン王国"

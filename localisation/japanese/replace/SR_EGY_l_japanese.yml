@@ -1,0 +1,10 @@
+﻿l_japanese:
+ # === Countries ===
+ EGY: "エジプト共和国"
+ EGY_ADJ: "エジプト"
+ EGY_DEF: "エジプト共和国"
+ # === Parties ===
+ EGY_communism_party: "エジプト共産党"
+ EGY_democratic_party: "エジプト解放運動"
+ EGY_despotism_party: "王党派"
+ EGY_fascism_party: "青年エジプト党"

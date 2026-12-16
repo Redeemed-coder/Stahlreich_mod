@@ -1,0 +1,17 @@
+﻿l_japanese:
+ # === Countries ===
+ WIS: "グジャラート"
+ WIS_ADJ: "グジャラート"
+ WIS_DEF: "グジャラート"
+ WIS_communism: "西インド・プロレタリアート・コミューン"
+ WIS_communism_ADJ: "西インド"
+ WIS_communism_DEF: "西インド・プロレタリアート・コミューン"
+ WIS_democratic: "グジャラート"
+ WIS_democratic_ADJ: "グジャラート"
+ WIS_democratic_DEF: "グジャラート共和国"
+ WIS_fascism: "グジャラート・スルタン国"
+ WIS_fascism_ADJ: "グジャラート"
+ WIS_fascism_DEF: "グジャラート・スルタン国"
+ WIS_neutrality: "西インド諸州"
+ WIS_neutrality_ADJ: "グジャラート"
+ WIS_neutrality_DEF: "西インド諸州"

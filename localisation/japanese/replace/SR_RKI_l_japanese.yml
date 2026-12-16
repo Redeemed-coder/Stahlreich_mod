@@ -1,0 +1,20 @@
+﻿l_japanese:
+ # === Countries ===
+ RKI: "イベリア国家弁務管理区"
+ RKI_ADJ: "イベリア"
+ RKI_DEF: "イベリア国家弁務管理区"
+ RKI_communism: "イベリア国家人民委員部"
+ RKI_communism_ADJ: "イベリア"
+ RKI_communism_DEF: "イベリア国家人民委員部"
+ RKI_democratic: "イベリア連邦"
+ RKI_democratic_ADJ: "イベリア"
+ RKI_democratic_DEF: "イベリア連邦"
+ RKI_fascism: "イベリア国家弁務管理区"
+ RKI_fascism_ADJ: "イベリア"
+ RKI_fascism_DEF: "イベリア国家弁務管理区"
+ RKI_neutrality: "イベリア大公国"
+ RKI_neutrality_ADJ: "イベリア"
+ RKI_neutrality_DEF: "イベリア大公国"
+ # === Parties ===
+ RKI_fascism_party: "NSDAP"
+ RKI_fascism_party_long: "国家社会主義ドイツ労働者党"

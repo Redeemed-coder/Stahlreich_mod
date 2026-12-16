@@ -1,0 +1,12 @@
+﻿l_japanese:
+ # === Countries ===
+ SYR: "シリア共和国"
+ SYR_ADJ: "南シリア"
+ SYR_DEF: "シリア共和国"
+ SYR_STATE_799: "アレクサンドレッタ"
+ # === Parties ===
+ SYR_communism_party: "シリア共産党"
+ SYR_democratic_party: "国民ブロック"
+ SYR_despotism_party: "王党派"
+ SYR_fascism_party: "SSNP"
+ SYR_fascism_party_long: "シリア社会民族党"

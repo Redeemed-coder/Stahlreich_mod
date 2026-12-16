@@ -1,0 +1,20 @@
+﻿l_japanese:
+ # === Countries ===
+ RUS: "北アメリカ国家弁務管理区"
+ RUS_ADJ: "北アメリカ"
+ RUS_DEF: "北アメリカ国家弁務管理区"
+ RUS_communism: "北アメリカ国家人民委員部"
+ RUS_communism_ADJ: "北アメリカ"
+ RUS_communism_DEF: "北アメリカ国家人民委員部"
+ RUS_democratic: "北アメリカ連邦"
+ RUS_democratic_ADJ: "北アメリカ"
+ RUS_democratic_DEF: "北アメリカ連邦"
+ RUS_fascism: "北アメリカ国家弁務管理区"
+ RUS_fascism_ADJ: "北アメリカ"
+ RUS_fascism_DEF: "北アメリカ国家弁務管理区"
+ RUS_neutrality: "北アメリカ大公国"
+ RUS_neutrality_ADJ: "北アメリカ"
+ RUS_neutrality_DEF: "北アメリカ大公国"
+ # === Parties ===
+ RUS_fascism_party: "NSDAP"
+ RUS_fascism_party_long: "国家社会主義ドイツ労働者党"

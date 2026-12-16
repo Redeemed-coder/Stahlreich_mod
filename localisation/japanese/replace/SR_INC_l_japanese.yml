@@ -1,0 +1,17 @@
+﻿l_japanese:
+ # === Countries ===
+ INC: "ネオ・インカ国"
+ INC_ADJ: "インカ"
+ INC_DEF: "ネオ・インカ国"
+ INC_communism: "タワンティン・スウユ人民連合"
+ INC_communism_ADJ: "インカ"
+ INC_communism_DEF: "タワンティン・スウユ人民連合"
+ INC_democratic: "ネオ・インカ国"
+ INC_democratic_ADJ: "インカ"
+ INC_democratic_DEF: "ネオ・インカ国"
+ INC_fascism: "大インカ帝国"
+ INC_fascism_ADJ: "インカ"
+ INC_fascism_DEF: "大インカ帝国"
+ INC_neutrality: "インカ帝国"
+ INC_neutrality_ADJ: "インカ"
+ INC_neutrality_DEF: "インカ帝国"

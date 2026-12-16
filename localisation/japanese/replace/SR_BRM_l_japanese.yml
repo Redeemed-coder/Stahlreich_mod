@@ -1,0 +1,14 @@
+﻿l_japanese:
+ # === Countries ===
+ BRM: "ビルマ国"
+ BRM_ADJ: "ビルマ"
+ BRM_DEF: "ビルマ国"
+ # === Parties ===
+ BRM_communism_party: "BSPP"
+ BRM_communism_party_long: "ビルマ社会主義計画党"
+ BRM_democratic_party: "タキン党"
+ BRM_democratic_party_long: "ドバマ・アシアヨン"
+ BRM_despotism_party: "コンバウン"
+ BRM_despotism_party_long: "コンバウン王朝"
+ BRM_fascism_party: "モン"
+ BRM_fascism_party_long: "モン王朝"

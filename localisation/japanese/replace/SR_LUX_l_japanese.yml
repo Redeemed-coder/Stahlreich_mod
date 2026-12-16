@@ -1,0 +1,16 @@
+﻿l_japanese:
+ # === Countries ===
+ LUX: "ルクセンブルク"
+ LUX_ADJ: "ルクセンブルク"
+ LUX_DEF: "ルクセンブルク"
+ LUX_STATE_34: "ワロン"
+ LUX_VICTORY_POINTS_9418: "アレル"
+ # === Parties ===
+ LUX_communism_party: "KPL"
+ LUX_communism_party_long: "ルクセンブルク共産党"
+ LUX_democratic_party: "PD"
+ LUX_democratic_party_long: "右翼党"
+ LUX_despotism_party: "ナッサウ家"
+ LUX_despotism_party_long: "ナッサウ＝ヴァイルブルク家"
+ LUX_fascism_party: "VdB"
+ LUX_fascism_party_long: "フォルクスドイッチェ・ベヴェグング"

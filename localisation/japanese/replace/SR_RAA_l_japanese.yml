@@ -1,0 +1,20 @@
+﻿l_japanese:
+ # === Countries ===
+ RAA: "オーストラレーシア国家弁務管理区"
+ RAA_ADJ: "オーストラレーシア"
+ RAA_DEF: "オーストラレーシア国家弁務管理区"
+ RAA_communism: "オーストラレーシア国家人民委員部"
+ RAA_communism_ADJ: "オーストラレーシア"
+ RAA_communism_DEF: "オーストラレーシア国家人民委員部"
+ RAA_democratic: "オーストラレーシア連邦"
+ RAA_democratic_ADJ: "オーストラレーシア"
+ RAA_democratic_DEF: "オーストラレーシア連邦"
+ RAA_fascism: "オーストラレーシア国家弁務管理区"
+ RAA_fascism_ADJ: "オーストラレーシア"
+ RAA_fascism_DEF: "オーストラレーシア国家弁務管理区"
+ RAA_neutrality: "オーストラレーシア大公国"
+ RAA_neutrality_ADJ: "オーストラレーシア"
+ RAA_neutrality_DEF: "オーストラレーシア大公国"
+ # === Parties ===
+ RAA_fascism_party: "NSDAP"
+ RAA_fascism_party_long: "国家社会主義ドイツ労働者党"

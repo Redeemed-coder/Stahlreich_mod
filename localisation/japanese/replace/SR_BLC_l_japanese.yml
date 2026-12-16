@@ -1,0 +1,17 @@
+﻿l_japanese:
+ # === Countries ===
+ BLC: "バロチスタン"
+ BLC_ADJ: "バローチ"
+ BLC_DEF: "バロチスタン"
+ BLC_communism: "バローチ人民共和国"
+ BLC_communism_ADJ: "バローチ"
+ BLC_communism_DEF: "バローチ人民共和国"
+ BLC_democratic: "バロチスタン・イスラム共和国"
+ BLC_democratic_ADJ: "バローチ"
+ BLC_democratic_DEF: "バロチスタン・イスラム共和国"
+ BLC_fascism: "バローチ・ハン国"
+ BLC_fascism_ADJ: "バローチ"
+ BLC_fascism_DEF: "バローチ・ハン国"
+ BLC_neutrality: "バロチスタン"
+ BLC_neutrality_ADJ: "バローチ"
+ BLC_neutrality_DEF: "バロチスタン"

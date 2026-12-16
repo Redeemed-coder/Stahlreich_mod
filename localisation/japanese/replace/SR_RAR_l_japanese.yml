@@ -1,0 +1,20 @@
+﻿l_japanese:
+ # === Countries ===
+ RAR: "アラビア国家弁務管理区"
+ RAR_ADJ: "アラビア"
+ RAR_DEF: "アラビア国家弁務管理区"
+ RAR_communism: "アラビア国家人民委員部"
+ RAR_communism_ADJ: "アラビア"
+ RAR_communism_DEF: "アンデン国家人民委員部"
+ RAR_democratic: "アラビア連邦"
+ RAR_democratic_ADJ: "アラビア"
+ RAR_democratic_DEF: "アラビア連邦"
+ RAR_fascism: "アラビア国家弁務管理区"
+ RAR_fascism_ADJ: "アラビア"
+ RAR_fascism_DEF: "アラビア国家弁務管理区"
+ RAR_neutrality: "アラビア大公国"
+ RAR_neutrality_ADJ: "アラビア"
+ RAR_neutrality_DEF: "アラビア大公国"
+ # === Parties ===
+ RAR_fascism_party: "NSDAP"
+ RAR_fascism_party_long: "国家社会主義ドイツ労働者党"

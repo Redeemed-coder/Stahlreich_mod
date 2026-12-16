@@ -1,0 +1,13 @@
+﻿l_japanese:
+ # === Countries ===
+ EST: "エストニア共和国"
+ EST_ADJ: "エストニア"
+ EST_DEF: "エストニア共和国"
+ # === Parties ===
+ EST_communism_party: "EKP"
+ EST_communism_party_long: "エストニア共産党"
+ EST_democratic_party: "RKE"
+ EST_democratic_party_long: "国家中央党"
+ EST_despotism_party: "祖国連合"
+ EST_fascism_party: "ヴァプス"
+ EST_fascism_party_long: "エストニア独立戦争連合"

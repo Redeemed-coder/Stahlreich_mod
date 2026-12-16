@@ -1,0 +1,17 @@
+﻿l_japanese:
+ # === Countries ===
+ PLU: "パラオ"
+ PLU_ADJ: "パラオ"
+ PLU_DEF: "パラオ"
+ PLU_communism: "パラオ兵士評議会"
+ PLU_communism_ADJ: "パラオ"
+ PLU_communism_DEF: "パラオ兵士評議会"
+ PLU_democratic: "パラオ共和国"
+ PLU_democratic_ADJ: "パラオ"
+ PLU_democratic_DEF: "パラオ共和国"
+ PLU_fascism: "南海帝国"
+ PLU_fascism_ADJ: "パラオ"
+ PLU_fascism_DEF: "南海帝国"
+ PLU_neutrality: "パラオ"
+ PLU_neutrality_ADJ: "パラオ"
+ PLU_neutrality_DEF: "パラオ"

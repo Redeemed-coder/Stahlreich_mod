@@ -1,0 +1,10 @@
+﻿l_japanese:
+ # === Countries ===
+ PRC: "中国共産党"
+ PRC_ADJ: "中共"
+ PRC_DEF: "中国共産党"
+ # === Parties ===
+ PRC_communism_party: "中国共産党"
+ PRC_communism_party_long: "中国共産党"
+ PRC_democratic_party: "中国国民党革命委員会"
+ PRC_democratic_party_long: "中国国民党革命委員会"

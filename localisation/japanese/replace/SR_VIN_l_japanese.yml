@@ -1,0 +1,11 @@
+﻿l_japanese:
+ # === Countries ===
+ VIN: "ベトナム帝国"
+ VIN_ADJ: "ベトナム"
+ VIN_DEF: "ベトナム帝国"
+ VIN_STATE_286: "ナム・チュン・ボ"
+ # === Parties ===
+ VIN_communism_party: "ベトナム共産党" #Viet Minh was more important in early years
+ VIN_democratic_party: "勤労党" #formed in early 50s
+ VIN_despotism_party: "Nguyen Dynasty" #was Viêt Nam Quoc Dân Đang
+ VIN_fascism_party: "大越国家社会党" #was Vietnamese Restoration League or Reformation Society

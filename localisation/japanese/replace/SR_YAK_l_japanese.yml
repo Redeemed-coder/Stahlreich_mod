@@ -1,0 +1,13 @@
+﻿l_japanese:
+ # === Countries ===
+ YAK: "サハ共和国"
+ YAK_ADJ: "サハ"
+ YAK_DEF: "サハ共和国"
+ # === Parties ===
+ YAK_communism_party: "YBA"
+ YAK_communism_party_long: "ヤクート地方ボリシェヴィキ会議"
+ YAK_democratic_party: "SIT"
+ YAK_democratic_party_long: "サハ会議"
+ YAK_despotism_party: "白ロシア軍"
+ YAK_fascism_party: "USM"
+ YAK_fascism_party_long: "統一シベリア運動"

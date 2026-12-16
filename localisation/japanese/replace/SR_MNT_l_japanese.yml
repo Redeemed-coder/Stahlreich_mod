@@ -1,0 +1,11 @@
+﻿l_japanese:
+ # === Countries ===
+ MNT: "モンテネグロ王国"
+ MNT_ADJ: "モンテネグロ"
+ MNT_DEF: "モンテネグロ王国"
+ MNT_mihailo_petrovic_njegos: "ミハイロ1世"
+ # === Parties ===
+ MNT_communism_party: "モンテネグロ共産党" #or KPCG
+ MNT_democratic_party: "民主連盟"
+ MNT_despotism_party: "連邦党" #Montenegrin ultra nationalists, start democratic right wing but went full fascist collaboration in 41'
+ MNT_fascism_party: "緑"

@@ -1,0 +1,10 @@
+﻿l_japanese:
+ # === Countries ===
+ HAI: "ハイチ共和国"
+ HAI_ADJ: "ハイチ"
+ HAI_DEF: "ハイチ共和国"
+ # === Parties ===
+ HAI_communism_party: "PKA"
+ HAI_communism_party_long: "ハイチ共産党"
+ HAI_democratic_party: "ヴァンサン"
+ HAI_democratic_party_long: "ステニオ・ヴァンサン大統領"

@@ -1,0 +1,17 @@
+﻿l_japanese:
+ # === Countries ===
+ WES: "西サハラ"
+ WES_ADJ: "サハラ"
+ WES_DEF: "西サハラ"
+ WES_communism: "西サハラ・コミューン"
+ WES_communism_ADJ: "西サハラ"
+ WES_communism_DEF: "西サハラ・コミューン"
+ WES_democratic: "サハラ共和国"
+ WES_democratic_ADJ: "サハラ"
+ WES_democratic_DEF: "サハラ共和国"
+ WES_fascism: "砂漠帝国"
+ WES_fascism_ADJ: "西サハラ"
+ WES_fascism_DEF: "砂漠帝国"
+ WES_neutrality: "サハラ・アラブ民主共和国"
+ WES_neutrality_ADJ: "サハラ"
+ WES_neutrality_DEF: "サハラ・アラブ民主共和国"

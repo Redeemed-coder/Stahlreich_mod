@@ -1,0 +1,14 @@
+﻿l_japanese:
+ # === Countries ===
+ MAL: "マラヤ連邦"
+ MAL_ADJ: "マラヤ"
+ MAL_DEF: "マラヤ連邦"
+ # === Parties ===
+ MAL_communism_party: "MCP"
+ MAL_communism_party_long: "Malayan Communist Party"
+ MAL_democratic_party: "UMNO"
+ MAL_democratic_party_long: "United Malays National Organisation"
+ MAL_despotism_party: "KMM"
+ MAL_despotism_party_long: "Kesatuan Melayu Muda"
+ MAL_fascism_party: "HAMIM"
+ MAL_fascism_party_long: "ヒズプール・ムスリミン"

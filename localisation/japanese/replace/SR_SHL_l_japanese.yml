@@ -1,0 +1,17 @@
+﻿l_japanese:
+ # === Countries ===
+ SHL: "シュレースヴィヒ"
+ SHL_ADJ: "シュレースヴィヒ"
+ SHL_DEF: "シュレースヴィヒ"
+ SHL_communism: "シュレースヴィヒ＝ホルシュタイン自由人民共和国"
+ SHL_communism_ADJ: "シュレースヴィヒ＝ホルシュタイン"
+ SHL_communism_DEF: "シュレースヴィヒ＝ホルシュタイン自由人民共和国"
+ SHL_democratic: "シュレースヴィヒ＝ホルシュタイン"
+ SHL_democratic_ADJ: "シュレースヴィヒ＝ホルシュタイン"
+ SHL_democratic_DEF: "シュレースヴィヒ＝ホルシュタイン"
+ SHL_fascism: "シュレースヴィヒ＝ホルシュタイン帝国"
+ SHL_fascism_ADJ: "シュレースヴィヒ＝ホルシュタイン"
+ SHL_fascism_DEF: "シュレースヴィヒ＝ホルシュタイン帝国"
+ SHL_neutrality: "シュレースヴィヒ＝ホルシュタイン公国"
+ SHL_neutrality_ADJ: "シュレースヴィヒ＝ホルシュタイン"
+ SHL_neutrality_DEF: "シュレースヴィヒ＝ホルシュタイン公国"

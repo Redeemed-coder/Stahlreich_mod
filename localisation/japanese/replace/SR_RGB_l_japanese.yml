@@ -1,0 +1,20 @@
+﻿l_japanese:
+ # === Countries ===
+ RGB: "グロスブリタンニエン国家弁務管理区"
+ RGB_ADJ: "イギリス"
+ RGB_DEF: "グロスブリタンニエン国家弁務管理区"
+ RGB_communism: "グロスブリタンニエン国家人民委員部"
+ RGB_communism_ADJ: "イギリス"
+ RGB_communism_DEF: "グロスブリタンニエン国家人民委員部"
+ RGB_democratic: "グロスブリタンニエン連邦"
+ RGB_democratic_ADJ: "イギリス"
+ RGB_democratic_DEF: "グロスブリタンニエン連邦"
+ RGB_fascism: "グロスブリタンニエン国家弁務管理区"
+ RGB_fascism_ADJ: "イギリス"
+ RGB_fascism_DEF: "グロスブリタンニエン国家弁務管理区"
+ RGB_neutrality: "グレートブリテン大公国"
+ RGB_neutrality_ADJ: "イギリス"
+ RGB_neutrality_DEF: "グレートブリテン大公国"
+ # === Parties ===
+ RGB_fascism_party: "NSDAP"
+ RGB_fascism_party_long: "国家社会主義ドイツ労働者党"

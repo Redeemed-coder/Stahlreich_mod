@@ -1,0 +1,17 @@
+﻿l_japanese:
+ # === Countries ===
+ FOR: "フォルモサ"
+ FOR_ADJ: "フォルモサ"
+ FOR_DEF: "フォルモサ"
+ FOR_communism: "台湾労働者・兵士・農民ソビエト"
+ FOR_communism_ADJ: "台湾"
+ FOR_communism_DEF: "台湾労働者・兵士・農民ソビエト"
+ FOR_democratic: "台湾原住民共和国"
+ FOR_democratic_ADJ: "台湾原住民"
+ FOR_democratic_DEF: "台湾原住民共和国"
+ FOR_fascism: "フォルモサ国"
+ FOR_fascism_ADJ: "フォルモサ"
+ FOR_fascism_DEF: "フォルモサ国"
+ FOR_neutrality: "台湾共和国"
+ FOR_neutrality_ADJ: "台湾"
+ FOR_neutrality_DEF: "台湾共和国"

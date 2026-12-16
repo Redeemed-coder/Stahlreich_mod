@@ -1,0 +1,16 @@
+﻿l_japanese:
+ # === Countries ===
+ IRE: "アイルランド共和国"
+ IRE_ADJ: "アイルランド"
+ IRE_DEF: "アイルランド共和国"
+ IRE_VICTORY_POINTS_385: "デリー"
+ IRE_sean_lemass: "ショーン・レーマス"
+ # === Parties ===
+ IRE_communism_party: "CPI"
+ IRE_communism_party_long: "アイルランド共産党"
+ IRE_democratic_party: "フィアナ・フォイル"
+ IRE_democratic_party_long: "フィアナ・フォイル - 共和党"
+ IRE_despotism_party: "労働党"
+ IRE_despotism_party_long: "労働党"
+ IRE_fascism_party: "PNC"
+ IRE_fascism_party_long: "国民連合党"

@@ -1,0 +1,21 @@
+﻿l_japanese:
+ # === Countries ===
+ RKK: "コーカサス国家弁務官区"
+ RKK_ADJ: "カフカース"
+ RKK_DEF: "コーカサス国家弁務官区"
+ RKK_VICTORY_POINTS_1599: "ティフリス"
+ RKK_communism: "コーカサス国家人民委員部"
+ RKK_communism_ADJ: "カフカース"
+ RKK_communism_DEF: "コーカサス国家人民委員部"
+ RKK_democratic: "コーカサス連邦"
+ RKK_democratic_ADJ: "カフカース"
+ RKK_democratic_DEF: "コーカサス連邦"
+ RKK_fascism: "コーカサス国家弁務官区"
+ RKK_fascism_ADJ: "カフカース"
+ RKK_fascism_DEF: "コーカサス国家弁務官区"
+ RKK_neutrality: "コーカサス大公国"
+ RKK_neutrality_ADJ: "カフカース"
+ RKK_neutrality_DEF: "コーカサス大公国"
+ # === Parties ===
+ RKK_fascism_party: "NSDAP"
+ RKK_fascism_party_long: "国家社会主義ドイツ労働者党"

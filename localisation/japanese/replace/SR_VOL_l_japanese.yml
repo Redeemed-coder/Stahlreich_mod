@@ -1,0 +1,7 @@
+﻿l_japanese:
+ # === Countries ===
+ VOL: "オートボルタ共和国"
+ VOL_ADJ: "オートボルタ"
+ VOL_DEF: "オートボルタ共和国"
+ VOL_MULTIPLE_DIVISIONS: "$COUNT$個師団"
+ VOL_SINGLE_DIVISION: "1個師団"

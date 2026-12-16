@@ -1,0 +1,10 @@
+﻿l_japanese:
+ # === Countries ===
+ LAO: "ラオス王国"
+ LAO_ADJ: "ラオス"
+ LAO_DEF: "ラオス王国"
+ # === Parties ===
+ LAO_communism_party: "パテート・ラーオ"
+ LAO_democratic_party: "民主党"
+ LAO_despotism_party: "王党派"
+ LAO_fascism_party: "部族中央集権党"

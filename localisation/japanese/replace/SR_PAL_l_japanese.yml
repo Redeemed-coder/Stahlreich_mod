@@ -1,0 +1,14 @@
+﻿l_japanese:
+ # === Countries ===
+ PAL: "パレスチナ国"
+ PAL_ADJ: "パレスチナ"
+ PAL_DEF: "パレスチナ国"
+ PAL_VICTORY_POINTS_1065: "アル・ナシラ"
+ # === Parties ===
+ PAL_communism_party: "NLL"
+ PAL_communism_party_long: "民族解放連盟"
+ PAL_democratic_party: "SMC"
+ PAL_democratic_party_long: "最高イスラム評議会"
+ PAL_despotism_party: "高等弁務官"
+ PAL_despotism_party_long: "パレスチナの高等弁務官"
+ PAL_fascism_party: "アラブ・ファシスト連盟"

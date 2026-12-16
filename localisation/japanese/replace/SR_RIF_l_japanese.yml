@@ -1,0 +1,14 @@
+﻿l_japanese:
+ # === Countries ===
+ RIF_communism: "リーフ人民共和国"
+ RIF_communism_ADJ: "リーフ"
+ RIF_communism_DEF: "リーフ人民共和国"
+ RIF_democratic: "リーフ共和国"
+ RIF_democratic_ADJ: "リーフ"
+ RIF_democratic_DEF: "リーフ共和国"
+ RIF_fascism: "リーフ帝国"
+ RIF_fascism_ADJ: "リーフ"
+ RIF_fascism_DEF: "リーフ帝国"
+ RIF_neutrality: "リーフ共和国"
+ RIF_neutrality_ADJ: "リーフ"
+ RIF_neutrality_DEF: "リーフ共和国"

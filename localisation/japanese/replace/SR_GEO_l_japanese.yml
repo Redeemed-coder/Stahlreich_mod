@@ -1,0 +1,13 @@
+﻿l_japanese:
+ # === Countries ===
+ GEO: "グルジア民主共和国"
+ GEO_ADJ: "グルジア"
+ GEO_DEF: "グルジア民主共和国"
+ # === Parties ===
+ GEO_communism_party: "グルジア共産党"
+ GEO_democratic_party: "グルジアアメンシェヴィキ党"
+ GEO_democratic_party_long: "グルジア社会民主党"
+ GEO_despotism_party: "グルジア伝統主義者同盟"
+ GEO_despotism_party_long: "グルジア伝統主義者同盟"
+ GEO_fascism_party: "テトリジョージ"
+ GEO_fascism_party_long: "テトリジョージ愛国同盟"

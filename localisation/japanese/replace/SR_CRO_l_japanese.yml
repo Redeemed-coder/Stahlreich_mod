@@ -1,0 +1,16 @@
+﻿l_japanese:
+ # === Countries ===
+ CRO: "クロアチア王国"
+ CRO_ADJ: "クロアチア"
+ CRO_DEF: "クロアチア王国"
+ CRO_STATE_975: "ブルゲンラント"
+ CRO_VICTORY_POINTS_11610: "ペーチ"
+ CRO_VICTORY_POINTS_3700: "アイゼンシュタット"
+ CRO_tomislav_ii: "トミスラヴ2世"
+ # === Parties ===
+ CRO_communism_party: "KPH"
+ CRO_communism_party_long: "クロアチア共産主義連盟"
+ CRO_democratic_party: "HSS"
+ CRO_democratic_party_long: "クロアチア農民党"
+ CRO_fascism_party: "ウスタシャ"
+ CRO_fascism_party_long: "クロアチア革命運動"

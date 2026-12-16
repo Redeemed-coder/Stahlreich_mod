@@ -1,0 +1,13 @@
+﻿l_japanese:
+ # === Countries ===
+ BOL: "ボリビア共和国"
+ BOL_ADJ: "ボリビア"
+ BOL_DEF: "ボリビア共和国"
+ # === Parties ===
+ BOL_communism_party: "POR"
+ BOL_communism_party_long: "革命労働党"
+ BOL_democratic_party: "PL"
+ BOL_democratic_party_long: "自由党"
+ BOL_despotism_party: "社会主義軍事政権"
+ BOL_fascism_party: "FSB"
+ BOL_fascism_party_long: "ボリビア社会ファランヘ党"

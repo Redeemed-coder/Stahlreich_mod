@@ -1,0 +1,14 @@
+﻿l_japanese:
+ # === Countries ===
+ DON: "ドン共和国"
+ DON_ADJ: "ドン・コサック"
+ DON_DEF: "ドン共和国"
+ # === Parties ===
+ DON_communism_party: "DPB"
+ DON_communism_party_long: "クバーニ人民ボリシェヴィキ連合"
+ DON_democratic_party: "クルド"
+ DON_democratic_party_long: "クルド軍"
+ DON_despotism_party: "アタマン"
+ DON_despotism_party_long: "神のドン軍のアタマン"
+ DON_fascism_party: "神のアタマン"
+ DON_fascism_party_long: "ドン軍の神のアタマン"

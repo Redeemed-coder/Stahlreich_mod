@@ -1,0 +1,22 @@
+﻿l_japanese:
+ # === Countries ===
+ COG: "コンゴ保護領"
+ COG_ADJ: "コンゴ"
+ COG_DEF: "コンゴ保護領"
+ # === Parties ===
+ COG_clan_abanyiginya_party: "アバニギニャ族"
+ COG_clan_abanyiginya_party_long: "ルワンダのアバニギニャ族"
+ COG_communism_party: "FLNC"
+ COG_communism_party_long: "コンゴ解放民族戦線"
+ COG_democratic_party: "ABAKO"
+ COG_democratic_party_long: "コンゴ人同盟"
+ COG_despotism_party: "州総督"
+ COG_despotism_party_long: "コンゴ州総督"
+ COG_fascism_party: "MPR"
+ COG_fascism_party_long: "革命民衆運動"
+ COG_house_ntwero_party: "ントウェロ家"
+ COG_house_ntwero_party_long: "ブルンジのントウェロ家"
+ COG_ma_loango_party: "コンディ族"
+ COG_ma_loango_party_long: "ロアンゴのコンディ族"
+ COG_nyim_of_kuba_party: "ニムの支持者"
+ COG_nyim_of_kuba_party_long: "ニムの支持者"

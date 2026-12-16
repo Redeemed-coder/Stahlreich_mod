@@ -1,0 +1,14 @@
+﻿l_japanese:
+ # === Countries ===
+ KKP: "カラカルパクスタン共和国"
+ KKP_ADJ: "カラカルパク"
+ KKP_DEF: "カラカルパクスタン共和国"
+ # === Parties ===
+ KKP_communism_party: "KKB"
+ KKP_communism_party_long: "カラカルパクスタン・ボリシェヴィキ党"
+ KKP_democratic_party: "KCL"
+ KKP_democratic_party_long: "カラカルパクスタン立憲主義党"
+ KKP_despotism_party: "KUF"
+ KKP_despotism_party_long: "カラカルパクスタン統一戦線"
+ KKP_fascism_party: "KNS"
+ KKP_fascism_party_long: "カラカルパクスタン民族優越党"

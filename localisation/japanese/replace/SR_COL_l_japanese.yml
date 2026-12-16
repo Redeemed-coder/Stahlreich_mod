@@ -1,0 +1,12 @@
+﻿l_japanese:
+ # === Countries ===
+ COL: "コロンビア共和国"
+ COL_ADJ: "コロンビア"
+ COL_DEF: "コロンビア共和国"
+ # === Parties ===
+ COL_communism_party: "PCC"
+ COL_communism_party_long: "コロンビア共産党"
+ COL_democratic_party: "PLC"
+ COL_democratic_party_long: "コロンビア自由党"
+ COL_despotism_party: "保守党"
+ COL_despotism_party_long: "コロンビア保守党"

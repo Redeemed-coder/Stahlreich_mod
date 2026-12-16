@@ -1,0 +1,14 @@
+﻿l_japanese:
+ # === Countries ===
+ CIN: "北カフカース山岳共和国"
+ CIN_ADJ: "北カフカース"
+ CIN_DEF: "北カフカース山岳共和国"
+ # === Parties ===
+ CIN_communism_party: "SSC"
+ CIN_communism_party_long: "チェチェン・イングーシ自治ソビエト社会主義共和国最高ソビエト"
+ CIN_democratic_party: "CCP"
+ CIN_democratic_party_long: "チェチェン人全国会議"
+ CIN_despotism_party: "CIS"
+ CIN_despotism_party_long: "チェチェン・イングーシ救済統一戦線"
+ CIN_fascism_party: "RGC"
+ CIN_fascism_party_long: "チェチェン・イングーシ暫定大衆革命政府"

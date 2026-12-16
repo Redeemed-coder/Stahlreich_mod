@@ -1,0 +1,11 @@
+﻿l_japanese:
+ # === Countries ===
+ USA: "アメリカ合衆国"
+ USA_ADJ: "アメリカ"
+ USA_DEF: "アメリカ合衆国"
+ USA_special_relationship: "特別な関係"
+ # === Parties ===
+ USA_communism_party: "アメリカ共産党"
+ USA_democratic_party: "民主党"
+ USA_fascism_party: "アメリカ白銀軍団"
+ USA_republican_party: "共和党"

@@ -1,0 +1,14 @@
+﻿l_japanese:
+ # === Countries ===
+ KUW: "クウェート国"
+ KUW_ADJ: "クウェート"
+ KUW_DEF: "クウェート国"
+ # === Parties ===
+ KUW_communism_party: "KPM"
+ KUW_communism_party_long: "クウェート進歩運動"
+ KUW_democratic_party: "NDA"
+ KUW_democratic_party_long: "アル＝テハレフ・アル＝ワタニ・アル＝デモクラティ"
+ KUW_despotism_party: "アルサバ"
+ KUW_despotism_party_long: "サバ家"
+ KUW_fascism_party: "ハシュド"
+ KUW_fascism_party_long: "人民行動連合"

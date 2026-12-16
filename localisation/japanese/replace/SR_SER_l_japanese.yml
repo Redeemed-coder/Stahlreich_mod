@@ -1,0 +1,17 @@
+﻿l_japanese:
+ # === Countries ===
+ SER: "セルビア独立国"
+ SER_ADJ: "セルビア"
+ SER_DEF: "セルビア独立国"
+ SER_STATE_764: "バナト"
+ SER_VICTORY_POINTS_9606: "ティミショアラ"
+ SER_milan_acimovic: "ミラン・アチモヴィッチ"
+ # === Parties ===
+ SER_communism_party: "共産主義者同盟"
+ SER_communism_party_long: "共産主義者同盟"
+ SER_democratic_party: "ミハイロヴィッチ派チェトニック"
+ SER_democratic_party_long: "ミハイロヴィッチ派チェトニック"
+ SER_despotism_party: "王党派"
+ SER_despotism_party_long: "王党派"
+ SER_fascism_party: "救国政府"
+ SER_fascism_party_long: "セルビア救国政府"

@@ -1,0 +1,17 @@
+﻿l_japanese:
+ # === Countries ===
+ RAS: "マドラス州"
+ RAS_ADJ: "マドラス"
+ RAS_DEF: "マドラス州"
+ RAS_communism: "マドラス民主共和国"
+ RAS_communism_ADJ: "マドラス"
+ RAS_communism_DEF: "マドラス民主共和国"
+ RAS_democratic: "タミル・ナードゥ"
+ RAS_democratic_ADJ: "タミル"
+ RAS_democratic_DEF: "タミル・ナードゥ"
+ RAS_fascism: "ヴィジャヤナガラ帝国"
+ RAS_fascism_ADJ: "ヴィジャヤナガラ"
+ RAS_fascism_DEF: "ヴィジャヤナガラ帝国"
+ RAS_neutrality: "マドラス藩王国"
+ RAS_neutrality_ADJ: "マドラス"
+ RAS_neutrality_DEF: "マドラス藩王国"

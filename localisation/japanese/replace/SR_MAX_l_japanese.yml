@@ -1,0 +1,6 @@
+﻿l_japanese:
+ # === Countries ===
+ MAX: "最大"
+ # === Ideas / Others ===
+ MAX_EXPERIENCE_TEXT: "経験値の上限は$VAL|Y0$である。"
+ MAX_FUEL_BY_STATES_FACTOR_TOOLTIP: "燃料キャパシティは$FACTOR|+%.0$補正され、$TOTAL|.2H$に"

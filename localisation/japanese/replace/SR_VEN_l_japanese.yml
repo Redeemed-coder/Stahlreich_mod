@@ -1,0 +1,14 @@
+﻿l_japanese:
+ # === Countries ===
+ VEN: "ベネズエラ共和国"
+ VEN_ADJ: "ベネズエラ"
+ VEN_DEF: "ベネズエラ共和国"
+ # === Parties ===
+ VEN_communism_party: "PCV"
+ VEN_communism_party_long: "ベネズエラ共産党"
+ VEN_democratic_party: "コペイ党"
+ VEN_democratic_party_long: "コペイ党"
+ VEN_despotism_party: "AD"
+ VEN_despotism_party_long: "民主行動党"
+ VEN_fascism_party: "閣僚会議"
+ VEN_fascism_party_long: "閣僚会議"

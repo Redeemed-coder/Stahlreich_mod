@@ -1,0 +1,20 @@
+﻿l_japanese:
+ # === Countries ===
+ RKN: "ニーダーランド国家弁務官区"
+ RKN_ADJ: "オランダ"
+ RKN_DEF: "ニーダーランド国家弁務官区"
+ RKN_communism: "ニーダーランド国家人民委員部"
+ RKN_communism_ADJ: "オランダ"
+ RKN_communism_DEF: "ニーダーランド国家人民委員部"
+ RKN_democratic: "ニーダーランド連邦"
+ RKN_democratic_ADJ: "オランダ"
+ RKN_democratic_DEF: "ニーダーランド連邦"
+ RKN_fascism: "ニーダーランド国家弁務官区"
+ RKN_fascism_ADJ: "オランダ"
+ RKN_fascism_DEF: "ニーダーランド国家弁務官区"
+ RKN_neutrality: "オランダ大公国"
+ RKN_neutrality_ADJ: "オランダ"
+ RKN_neutrality_DEF: "オランダ大公国"
+ # === Parties ===
+ RKN_fascism_party: "NSDAP"
+ RKN_fascism_party_long: "国家社会主義ドイツ労働者党"

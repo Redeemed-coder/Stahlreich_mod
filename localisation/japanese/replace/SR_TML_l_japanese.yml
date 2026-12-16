@@ -1,0 +1,17 @@
+﻿l_japanese:
+ # === Countries ===
+ TML: "東ティモール"
+ TML_ADJ: "ティモール"
+ TML_DEF: "東ティモール"
+ TML_communism: "東ティモール革命派民主共和国"
+ TML_communism_ADJ: "ティモール"
+ TML_communism_DEF: "東ティモール革命派民主共和国"
+ TML_democratic: "東ティモール民主共和国"
+ TML_democratic_ADJ: "ティモール"
+ TML_democratic_DEF: "東ティモール民主共和国"
+ TML_fascism: "ティモール独立国"
+ TML_fascism_ADJ: "ティモール"
+ TML_fascism_DEF: "ティモール独立国"
+ TML_neutrality: "ティモール国民連合"
+ TML_neutrality_ADJ: "ティモール"
+ TML_neutrality_DEF: "ティモール国民連合"

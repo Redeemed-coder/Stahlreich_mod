@@ -1,0 +1,17 @@
+﻿l_japanese:
+ # === Countries ===
+ PRE: "プロイセン"
+ PRE_ADJ: "プロイセン"
+ PRE_DEF: "プロイセン"
+ PRE_communism: "プロイセン民主共和国"
+ PRE_communism_ADJ: "プロイセン"
+ PRE_communism_DEF: "プロイセン民主共和国"
+ PRE_democratic: "プロイセン自由国"
+ PRE_democratic_ADJ: "プロイセン"
+ PRE_democratic_DEF: "プロイセン自由国"
+ PRE_fascism: "プロイセン帝国"
+ PRE_fascism_ADJ: "プロイセン"
+ PRE_fascism_DEF: "プロイセン帝国"
+ PRE_neutrality: "プロイセン王国"
+ PRE_neutrality_ADJ: "プロイセン"
+ PRE_neutrality_DEF: "プロイセン王国"

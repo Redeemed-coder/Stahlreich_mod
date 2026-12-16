@@ -1,0 +1,20 @@
+﻿l_japanese:
+ # === Countries ===
+ RKG: "ノルヴェーゲン国家弁務官区"
+ RKG_ADJ: "ノルウェー"
+ RKG_DEF: "ノルヴェーゲン国家弁務官区"
+ RKG_communism: "ノルヴェーゲン国家人民委員部"
+ RKG_communism_ADJ: "ノルウェー"
+ RKG_communism_DEF: "ノルヴェーゲン国家人民委員部"
+ RKG_democratic: "ノルヴェーゲン連邦"
+ RKG_democratic_ADJ: "ノルウェー"
+ RKG_democratic_DEF: "ノルヴェーゲン連邦"
+ RKG_fascism: "ノルヴェーゲン国家弁務官区"
+ RKG_fascism_ADJ: "ノルウェー"
+ RKG_fascism_DEF: "ノルヴェーゲン国家弁務官区"
+ RKG_neutrality: "ノルウェー大公国"
+ RKG_neutrality_ADJ: "ノルウェー"
+ RKG_neutrality_DEF: "ノルウェー大公国"
+ # === Parties ===
+ RKG_fascism_party: "NSDAP"
+ RKG_fascism_party_long: "国家社会主義ドイツ労働者党"

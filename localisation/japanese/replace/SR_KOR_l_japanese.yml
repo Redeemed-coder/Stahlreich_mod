@@ -1,0 +1,17 @@
+﻿l_japanese:
+ # === Countries ===
+ KOR: "朝鮮人民共和国"
+ KOR_ADJ: "朝鮮"
+ KOR_DEF: "朝鮮人民共和国"
+ # === Parties ===
+ KOR_communism_namro_party: "南朝鮮労働党"
+ KOR_communism_namro_party_long: "南朝鮮労働党"
+ KOR_communism_party: "WPK"
+ KOR_communism_party_long: "朝鮮労働党"
+ KOR_democratic_party: "自由党"
+ KOR_despotism_party: "中央人民委員会"
+ KOR_fascism_party: "李朝"
+ KOR_japanese_governor_general_democratic_party: "朝鮮忠勲府"
+ KOR_japanese_governor_general_democratic_party_long: "朝鮮総督府"
+ KOR_japanese_governor_general_despotism_party: "朝鮮総督府"
+ KOR_japanese_governor_general_despotism_party_long: "朝鮮総督"

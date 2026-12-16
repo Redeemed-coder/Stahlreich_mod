@@ -1,0 +1,12 @@
+﻿l_japanese:
+ # === Countries ===
+ RUT: "カルパト＝ウクライナ"
+ RUT_ADJ: "カルパト＝ウクライナ"
+ RUT_DEF: "カルパト＝ウクライナ"
+ # === Parties ===
+ RUT_democratic_party: "UNO"
+ RUT_democratic_party_long: "ウクライナ国民連合"
+ RUT_despotism_party: "ロシア国民党"
+ RUT_despotism_party_long: "ロシア国民党"
+ RUT_fascism_party: "ロシア民族自治党"
+ RUT_fascism_party_long: "ロシア民族自治党"

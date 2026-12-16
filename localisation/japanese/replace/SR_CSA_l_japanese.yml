@@ -1,0 +1,17 @@
+﻿l_japanese:
+ # === Countries ===
+ CSA: "アメリカ連合"
+ CSA_ADJ: "アメリカ連合国"
+ CSA_DEF: "アメリカ連合"
+ CSA_communism: "アメリカ労働者連合"
+ CSA_communism_ADJ: "アメリカ連合国"
+ CSA_communism_DEF: "アメリカ労働者連合"
+ CSA_democratic: "アメリカ州連合"
+ CSA_democratic_ADJ: "アメリカ連合国"
+ CSA_democratic_DEF: "アメリカ州連合"
+ CSA_fascism: "アメリカ連合国"
+ CSA_fascism_ADJ: "アメリカ連合国"
+ CSA_fascism_DEF: "アメリカ連合国"
+ CSA_neutrality: "アメリカ連合"
+ CSA_neutrality_ADJ: "アメリカ連合国"
+ CSA_neutrality_DEF: "アメリカ連合"

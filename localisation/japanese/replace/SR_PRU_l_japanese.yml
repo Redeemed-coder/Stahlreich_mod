@@ -1,0 +1,10 @@
+﻿l_japanese:
+ # === Countries ===
+ PRU: "ペルー共和国"
+ PRU_ADJ: "ペルー"
+ PRU_DEF: "ペルー共和国"
+ # === Parties ===
+ PRU_communism_party: "PCP"
+ PRU_communism_party_long: "ペルー共産党"
+ PRU_fascism_party: "憲法制定会議"
+ PRU_fascism_party_long: "憲法制定会議"

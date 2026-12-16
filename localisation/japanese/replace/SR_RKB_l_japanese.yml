@@ -1,0 +1,20 @@
+﻿l_japanese:
+ # === Countries ===
+ RKB: "ベルギエン＝ノルトフランクライヒ国家弁務官区"
+ RKB_ADJ: "ベルギー"
+ RKB_DEF: "ベルギエン＝ノルトフランクライヒ国家弁務官区"
+ RKB_communism: "ベルギエン＝ノルトフランクライヒ人民委員部"
+ RKB_communism_ADJ: "ベルギー"
+ RKB_communism_DEF: "ベルギエン＝ノルトフランクライヒ人民委員部"
+ RKB_democratic: "ベルギエン＝ノルトフランクライヒ連邦国家"
+ RKB_democratic_ADJ: "ベルギー"
+ RKB_democratic_DEF: "ベルギエン＝ノルトフランクライヒ連邦国家"
+ RKB_fascism: "ベルギエン＝ノルトフランクライヒ国家弁務官区"
+ RKB_fascism_ADJ: "ベルギー"
+ RKB_fascism_DEF: "ベルギエン＝ノルトフランクライヒ国家弁務官区"
+ RKB_neutrality: "ベルギーおよび北フランス大公国"
+ RKB_neutrality_ADJ: "ベルギー"
+ RKB_neutrality_DEF: "ベルギーおよび北フランス大公国"
+ # === Parties ===
+ RKB_fascism_party: "NSDAP"
+ RKB_fascism_party_long: "国家社会主義ドイツ労働者党"

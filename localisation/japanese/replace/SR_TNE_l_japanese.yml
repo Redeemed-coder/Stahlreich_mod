@@ -1,0 +1,17 @@
+﻿l_japanese:
+ # === Countries ===
+ TNE: "テルナテ"
+ TNE_ADJ: "テルナテ"
+ TNE_DEF: "テルナテ"
+ TNE_communism: "マルク人民共和国"
+ TNE_communism_ADJ: "マルク"
+ TNE_communism_DEF: "マルク人民共和国"
+ TNE_democratic: "マルク合衆国"
+ TNE_democratic_ADJ: "マルク"
+ TNE_democratic_DEF: "マルク合衆国"
+ TNE_fascism: "ガピ王国"
+ TNE_fascism_ADJ: "ガピ"
+ TNE_fascism_DEF: "ガピ王国"
+ TNE_neutrality: "テルナテ・スルタン国"
+ TNE_neutrality_ADJ: "テルナテ"
+ TNE_neutrality_DEF: "テルナテ・スルタン国"

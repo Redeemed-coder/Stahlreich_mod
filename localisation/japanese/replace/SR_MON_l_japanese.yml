@@ -1,0 +1,14 @@
+﻿l_japanese:
+ # === Countries ===
+ MON: "モンゴル国"
+ MON_ADJ: "モンゴル"
+ MON_DEF: "モンゴル国"
+ # === Parties ===
+ MON_communism_party: "MAH"
+ MON_communism_party_long: "モンゴル人民党"
+ MON_democratic_party: "MDU"
+ MON_democratic_party_long: "モンゴル民主主義連合"
+ MON_despotism_party: "セチェン・ハーン"
+ MON_despotism_party_long: "セチェン・ハーン"
+ MON_fascism_party: "MIP"
+ MON_fascism_party_long: "モンゴル独立党"

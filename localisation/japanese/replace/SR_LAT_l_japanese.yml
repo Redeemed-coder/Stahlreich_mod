@@ -1,0 +1,13 @@
+﻿l_japanese:
+ # === Countries ===
+ LAT: "ラトビア共和国"
+ LAT_ADJ: "ラトビア"
+ LAT_DEF: "ラトビア共和国"
+ LAT_VICTORY_POINTS_3320: "ヴィルナ"
+ # === Parties ===
+ LAT_communism_party: "LKP"
+ LAT_communism_party_long: "ラトビア共産党"
+ LAT_democratic_party: "LSDSP"
+ LAT_democratic_party_long: "ラトビア社会民主労働者党"
+ LAT_despotism_party: "人民評議会"
+ LAT_fascism_party: "雷十字党"

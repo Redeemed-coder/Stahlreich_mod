@@ -1,0 +1,9 @@
+﻿l_japanese:
+ # === Countries ===
+ HON: "ホンジュラス共和国"
+ HON_ADJ: "ホンジュラス"
+ HON_DEF: "ホンジュラス共和国"
+ # === Parties ===
+ HON_communism_party: "PCH"
+ HON_communism_party_long: "ホンジュラス共産党"
+ HON_democratic_party: "ホンジュラス自由党"

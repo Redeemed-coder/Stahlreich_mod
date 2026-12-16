@@ -1,0 +1,11 @@
+﻿l_japanese:
+ # === Countries ===
+ PAR: "パラグアイ共和国"
+ PAR_ADJ: "パラグアイ"
+ PAR_DEF: "パラグアイ共和国"
+ # === Parties ===
+ PAR_communism_party: "PRF"
+ PAR_communism_party_long: "二月革命党"
+ PAR_democratic_party: "アスル党"
+ PAR_despotism_party: "モリニゴ政権"
+ PAR_fascism_party: "赤文字"

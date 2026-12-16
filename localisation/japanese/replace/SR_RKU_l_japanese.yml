@@ -1,0 +1,20 @@
+﻿l_japanese:
+ # === Countries ===
+ RKU: "ウクライーネ国家弁務官区"
+ RKU_ADJ: "ウクライナ"
+ RKU_DEF: "ウクライーネ国家弁務官区"
+ RKU_communism: "ウクライーネ国家人民委員部"
+ RKU_communism_ADJ: "ウクライナ"
+ RKU_communism_DEF: "ウクライーネ国家人民委員部"
+ RKU_democratic: "ウクライーネ連邦"
+ RKU_democratic_ADJ: "ウクライナ"
+ RKU_democratic_DEF: "ウクライーネ連邦"
+ RKU_fascism: "ウクライーネ国家弁務官区"
+ RKU_fascism_ADJ: "ウクライナ"
+ RKU_fascism_DEF: "ウクライーネ国家弁務官区"
+ RKU_neutrality: "ウクライナ大公国"
+ RKU_neutrality_ADJ: "ウクライナ"
+ RKU_neutrality_DEF: "ウクライナ大公国"
+ # === Parties ===
+ RKU_fascism_party: "NSDAP"
+ RKU_fascism_party_long: "国家社会主義ドイツ労働者党"

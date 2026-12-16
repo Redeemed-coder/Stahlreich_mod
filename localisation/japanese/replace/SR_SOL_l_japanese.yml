@@ -1,0 +1,23 @@
+﻿l_japanese:
+ # === Countries ===
+ SOL: "ソロモン諸島"
+ SOL_ADJ: "ソロモン"
+ SOL_DEF: "ソロモン諸島"
+ SOL_communism: "ソロモン・コミューン"
+ SOL_communism_ADJ: "ソロモン"
+ SOL_communism_DEF: "ソロモン・コミューン"
+ SOL_democratic: "ソロモン諸島"
+ SOL_democratic_ADJ: "ソロモン"
+ SOL_democratic_DEF: "ソロモン諸島"
+ SOL_fascism: "ソロモン帝国"
+ SOL_fascism_ADJ: "ソロモン"
+ SOL_fascism_DEF: "ソロモン帝国"
+ # === Parties ===
+ SOL_communism_party: "PAP"
+ SOL_communism_party_long: "人民同盟党"
+ SOL_democratic_party: "SILP"
+ SOL_democratic_party_long: "ソロモン諸島自由党"
+ SOL_despotism_party: "SNP"
+ SOL_despotism_party_long: "ソロモン中道党"
+ SOL_fascism_party: "SCP"
+ SOL_fascism_party_long: "ソロモン・キリスト党"

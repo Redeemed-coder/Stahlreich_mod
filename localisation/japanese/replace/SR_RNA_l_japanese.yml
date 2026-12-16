@@ -1,0 +1,20 @@
+﻿l_japanese:
+ # === Countries ===
+ RNA: "ノルトアフリカ国家弁務管理区"
+ RNA_ADJ: "北アフリカ"
+ RNA_DEF: "ノルトアフリカ国家弁務管理区"
+ RNA_communism: "ノルトアフリカ国家人民委員部"
+ RNA_communism_ADJ: "北アフリカ"
+ RNA_communism_DEF: "ノルトアフリカ国家人民委員部"
+ RNA_democratic: "ノルトアフリカ連邦"
+ RNA_democratic_ADJ: "北アフリカ"
+ RNA_democratic_DEF: "ノルトアフリカ連邦"
+ RNA_fascism: "ノルトアフリカ国家弁務管理区"
+ RNA_fascism_ADJ: "北アフリカ"
+ RNA_fascism_DEF: "ノルトアフリカ国家弁務管理区"
+ RNA_neutrality: "北アフリカ大公国"
+ RNA_neutrality_ADJ: "北アフリカ"
+ RNA_neutrality_DEF: "北アフリカ大公国"
+ # === Parties ===
+ RNA_fascism_party: "NSDAP"
+ RNA_fascism_party_long: "国家社会主義ドイツ労働者党"

@@ -1,0 +1,10 @@
+﻿l_japanese:
+ # === Countries ===
+ AZR: "アゼルバイジャン民主共和国"
+ AZR_ADJ: "アゼルバイジャン"
+ AZR_DEF: "アゼルバイジャン民主共和国"
+ # === Parties ===
+ AZR_communism_party: "アゼルバイジャン共産党"
+ AZR_democratic_party: "ミュサヴァト党"
+ AZR_despotism_party: "イテハド"
+ AZR_fascism_party: "火馬軍閥"

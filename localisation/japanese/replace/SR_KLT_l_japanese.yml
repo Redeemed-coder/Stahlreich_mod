@@ -1,0 +1,17 @@
+﻿l_japanese:
+ # === Countries ===
+ KLT: "カラート"
+ KLT_ADJ: "ブラフィ"
+ KLT_DEF: "カラート"
+ KLT_communism: "カラート自由人民共和国"
+ KLT_communism_ADJ: "ブラフィ"
+ KLT_communism_DEF: "カラート自由人民共和国"
+ KLT_democratic: "カラート共和国"
+ KLT_democratic_ADJ: "ブラフィ"
+ KLT_democratic_DEF: "カラート共和国"
+ KLT_fascism: "大カラート・ハン国"
+ KLT_fascism_ADJ: "ブラフィ"
+ KLT_fascism_DEF: "大カラート・ハン国"
+ KLT_neutrality: "カラート・ハン国"
+ KLT_neutrality_ADJ: "ブラフィ"
+ KLT_neutrality_DEF: "カラート・ハン国"

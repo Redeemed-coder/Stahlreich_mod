@@ -1,0 +1,23 @@
+﻿l_japanese:
+ # === Countries ===
+ INS: "インドネシア共和国"
+ INS_ADJ: "インドネシア"
+ INS_DEF: "インドネシア共和国"
+ # === Parties ===
+ INS_communism_party: "インドネシア共産党" #Partai Komunis Indonesia
+ INS_communism_party_long: "インドネシア共産党"
+ INS_democratic_party: "フォルクスラート"
+ INS_despotism_party: "総督" #Dutch
+ INS_despotism_party_long: "オランダの帝国統治"
+ INS_fascism_party: "NSB"
+ INS_fascism_party_long: "オランダ領東インドにおける国家社会主義運動"
+ INS_peta_party: "PETA"
+ INS_peta_party_long: "郷土防衛義勇軍"
+ INS_republic_knip_party: "KNIP"
+ INS_republic_knip_party_long: "インドネシア中央国民委員会"
+ INS_republic_masyumi_party: "マシュミ"
+ INS_republic_masyumi_party_long: "マシュミ"
+ INS_republic_national_party: "PNI"
+ INS_republic_national_party_long: "インドネシア国民党"
+ INS_republic_socialist_party: "PSI"
+ INS_republic_socialist_party_long: "インドネシア社会党"

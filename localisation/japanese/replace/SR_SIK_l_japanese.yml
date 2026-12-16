@@ -1,0 +1,18 @@
+﻿l_japanese:
+ # === Countries ===
+ SIK: "新疆軍閥"
+ SIK_ADJ: "新疆"
+ SIK_DEF: "新疆軍閥"
+ SIK_SOV_communism_subject: "新疆ソビエト社会主義共和国"
+ SIK_communism_subject_ADJ: "新疆"
+ SIK_communism_subject_DEF: "新疆ソビエト社会主義共和国"
+ # === Parties ===
+ SIK_CPSU_communism_party: "ソビエト連邦共産党"
+ SIK_CPSU_communism_party_long: "ソビエト連邦共産党"
+ SIK_communism_party: "PAIA"
+ SIK_communism_party_long: "新疆民衆反帝連合会"
+ SIK_democratic_party: "CDL"
+ SIK_democratic_party_long: "中国民主同盟"
+ SIK_despotism_party: "新疆軍閥"
+ SIK_fascism_party: "BSS"
+ SIK_fascism_party_long: "藍衣社"

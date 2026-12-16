@@ -1,0 +1,8 @@
+﻿l_japanese:
+ # === Countries ===
+ TAN: "トゥヴァ共和国"
+ TAN_ADJ: "トゥヴァ"
+ TAN_DEF: "トゥヴァ共和国"
+ # === Parties ===
+ TAN_communism_party: "CPSU"
+ TAN_communism_party_long: "ソビエト連邦共産党"

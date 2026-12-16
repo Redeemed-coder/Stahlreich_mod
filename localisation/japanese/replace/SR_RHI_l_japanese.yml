@@ -1,0 +1,17 @@
+﻿l_japanese:
+ # === Countries ===
+ RHI: "ラインラント"
+ RHI_ADJ: "ライン"
+ RHI_DEF: "ラインラント"
+ RHI_communism: "ライン人民独立コミューン"
+ RHI_communism_ADJ: "ライン"
+ RHI_communism_DEF: "ライン人民独立コミューン"
+ RHI_democratic: "ライン共和国"
+ RHI_democratic_ADJ: "ライン"
+ RHI_democratic_DEF: "ライン共和国"
+ RHI_fascism: "ライン帝国"
+ RHI_fascism_ADJ: "ライン"
+ RHI_fascism_DEF: "ライン帝国"
+ RHI_neutrality: "ラインラント＝プファルツ"
+ RHI_neutrality_ADJ: "ライン"
+ RHI_neutrality_DEF: "ラインラント＝プファルツ"

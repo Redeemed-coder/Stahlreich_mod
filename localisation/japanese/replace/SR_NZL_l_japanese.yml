@@ -1,0 +1,15 @@
+﻿l_japanese:
+ # === Countries ===
+ NZL: "ニュージーランド王国"
+ NZL_ADJ: "ニュージーランド"
+ NZL_DEF: "ニュージーランド王国"
+ NZL_strengthen_ties: "強くなった絆"
+ # === Parties ===
+ NZL_communism_party: "CPNZ"
+ NZL_communism_party_long: "ニュージーランド共産党"
+ NZL_democratic_party: "労働党"
+ NZL_democratic_party_long: "ニュージーランド労働党"
+ NZL_despotism_party: "国民党"
+ NZL_despotism_party_long: "ニュージーランド国民党"
+ NZL_fascism_party: "軍団"
+ NZL_fascism_party_long: "ニュージーランド軍団"

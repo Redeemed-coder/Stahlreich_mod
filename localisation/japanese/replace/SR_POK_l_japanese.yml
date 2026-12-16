@@ -1,0 +1,17 @@
+﻿l_japanese:
+ # === Countries ===
+ POK: "ポンティアナック"
+ POK_ADJ: "ダヤク"
+ POK_DEF: "ポンティアナック"
+ POK_communism: "西カリマンタン・ソビエト共和国"
+ POK_communism_ADJ: "西ボルネオ"
+ POK_communism_DEF: "西カリマンタン・ソビエト共和国"
+ POK_democratic: "西ボルネオ・ダヤク共和国"
+ POK_democratic_ADJ: "ダヤク"
+ POK_democratic_DEF: "西ボルネオ・ダヤク共和国"
+ POK_fascism: "大メンパワ王国"
+ POK_fascism_ADJ: "ダヤク"
+ POK_fascism_DEF: "大メンパワ王国"
+ POK_neutrality: "ポンティアナック・カドリヤ・スルタン国"
+ POK_neutrality_ADJ: "ダヤク"
+ POK_neutrality_DEF: "ポンティアナック・カドリヤ・スルタン国"

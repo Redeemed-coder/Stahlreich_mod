@@ -1,0 +1,23 @@
+﻿l_japanese:
+ # === Countries ===
+ TAH: "タヒチ"
+ TAH_ADJ: "タヒチ"
+ TAH_DEF: "タヒチ"
+ TAH_communism: "タヒチ・コミューン"
+ TAH_communism_ADJ: "タヒチ"
+ TAH_communism_DEF: "タヒチ・コミューン"
+ TAH_democratic: "フランス領ポリネシア"
+ TAH_democratic_ADJ: "フランス領ポリネシア"
+ TAH_democratic_DEF: "フランス領ポリネシア"
+ TAH_fascism: "タヒチ国民議会"
+ TAH_fascism_ADJ: "タヒチ"
+ TAH_fascism_DEF: "タヒチ国民議会"
+ # === Parties ===
+ TAH_communism_party: "PSA"
+ TAH_communism_party_long: "ポリネシア社会協会"
+ TAH_democratic_party: "UFD"
+ TAH_democratic_party_long: "民主連合"
+ TAH_despotism_party: "マイラウ"
+ TAH_despotism_party_long: "マイラウ家"
+ TAH_fascism_party: "PaO"
+ TAH_fascism_party_long: "ポウヴァナア・ア・オオパ"

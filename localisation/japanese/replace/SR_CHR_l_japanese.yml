@@ -1,0 +1,17 @@
+﻿l_japanese:
+ # === Countries ===
+ CHR: "チャルーア国"
+ CHR_ADJ: "チャルーア"
+ CHR_DEF: "チャルーア国"
+ CHR_communism: "チャルーア・グアラニー人民共同防衛連合"
+ CHR_communism_ADJ: "チャルーア"
+ CHR_communism_DEF: "チャルーア・グアラニー人民共同防衛連合"
+ CHR_democratic: "チャルーア共和国"
+ CHR_democratic_ADJ: "チャルーア"
+ CHR_democratic_DEF: "チャルーア共和国"
+ CHR_fascism: "ネオ・チャルーア王国"
+ CHR_fascism_ADJ: "チャルーア"
+ CHR_fascism_DEF: "ネオ・チャルーア王国"
+ CHR_neutrality: "チャルーア国"
+ CHR_neutrality_ADJ: "チャルーア"
+ CHR_neutrality_DEF: "チャルーア国"

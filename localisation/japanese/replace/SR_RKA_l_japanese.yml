@@ -1,0 +1,20 @@
+﻿l_japanese:
+ # === Countries ===
+ RKA: "ミッテルアフリカ国家弁務管理区"
+ RKA_ADJ: "中央アフリカ"
+ RKA_DEF: "ミッテルアフリカ国家弁務管理区"
+ RKA_communism: "ミッテルアフリカ国家人民委員部"
+ RKA_communism_ADJ: "中央アフリカ"
+ RKA_communism_DEF: "ミッテルアフリカ国家人民委員部"
+ RKA_democratic: "ミッテルアフリカ連邦"
+ RKA_democratic_ADJ: "中央アフリカ"
+ RKA_democratic_DEF: "ミッテルアフリカ連邦"
+ RKA_fascism: "ミッテルアフリカ国家弁務管理区"
+ RKA_fascism_ADJ: "中央アフリカ"
+ RKA_fascism_DEF: "ミッテルアフリカ国家弁務管理区"
+ RKA_neutrality: "中央アフリカ大公国"
+ RKA_neutrality_ADJ: "中央アフリカ"
+ RKA_neutrality_DEF: "中央アフリカ大公国"
+ # === Parties ===
+ RKA_fascism_party: "NSDAP"
+ RKA_fascism_party_long: "国家社会主義ドイツ労働者党"

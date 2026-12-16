@@ -1,0 +1,14 @@
+﻿l_japanese:
+ # === Countries ===
+ MEN: "蒙古聯合自治政府"
+ MEN_ADJ: "蒙疆"
+ MEN_DEF: "蒙古聯合自治政府"
+ # === Parties ===
+ MEN_communism_party: "IMPRP"
+ MEN_communism_party_long: "内モンゴル人民革命党"
+ MEN_democratic_party: "ウランチャブ同盟"
+ MEN_democratic_party_long: "ウランチャブ同盟"
+ MEN_despotism_party: "蒙古地方自治政務委員会"
+ MEN_despotism_party_long: "蒙古地方自治政務委員会"
+ MEN_fascism_party: "チンギス"
+ MEN_fascism_party_long: "チンギス家"

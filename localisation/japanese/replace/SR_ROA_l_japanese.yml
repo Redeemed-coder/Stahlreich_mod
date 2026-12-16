@@ -1,0 +1,20 @@
+﻿l_japanese:
+ # === Countries ===
+ ROA: "東アジア国家弁務管理区"
+ ROA_ADJ: "東アジア"
+ ROA_DEF: "東アジア国家弁務管理区"
+ ROA_communism: "東アジア国家人民委員部"
+ ROA_communism_ADJ: "東アジア"
+ ROA_communism_DEF: "東アジア国家人民委員部"
+ ROA_democratic: "東アジア連邦"
+ ROA_democratic_ADJ: "東アジア"
+ ROA_democratic_DEF: "東アジア連邦"
+ ROA_fascism: "東アジア国家弁務管理区"
+ ROA_fascism_ADJ: "東アジア"
+ ROA_fascism_DEF: "東アジア国家弁務管理区"
+ ROA_neutrality: "東アジア大公国"
+ ROA_neutrality_ADJ: "東アジア"
+ ROA_neutrality_DEF: "東アジア大公国"
+ # === Parties ===
+ ROA_fascism_party: "NSDAP"
+ ROA_fascism_party_long: "国家社会主義ドイツ労働者党"

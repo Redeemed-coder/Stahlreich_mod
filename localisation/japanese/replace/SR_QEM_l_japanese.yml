@@ -1,0 +1,16 @@
+﻿l_japanese:
+ # === Countries ===
+ QEM_ETH_neutrality_subject: "ケマント自治区"
+ QEM_ETH_neutrality_subject_DEF: "ケマント自治区"
+ QEM_communism: "ベゲムデル人民統一民主共和国"
+ QEM_communism_ADJ: "ケマント"
+ QEM_communism_DEF: "ベゲムデル人民統一民主共和国"
+ QEM_democratic: "クワラ共和国"
+ QEM_democratic_ADJ: "クワラ"
+ QEM_democratic_DEF: "クワラ共和国"
+ QEM_fascism: "ケマントおよびクワラ人民未来主義連合 "
+ QEM_fascism_ADJ: "ケマント"
+ QEM_fascism_DEF: "ケマントおよびクワラ人民未来主義連合 "
+ QEM_neutrality: "ケマント州"
+ QEM_neutrality_ADJ: "ベゲムデル"
+ QEM_neutrality_DEF: "ケマント州"

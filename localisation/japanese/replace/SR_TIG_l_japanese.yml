@@ -1,0 +1,16 @@
+﻿l_japanese:
+ # === Countries ===
+ TIG_ETH_neutrality_subject: "ティグライ自治区"
+ TIG_ETH_neutrality_subject_DEF: "ティグライ自治区"
+ TIG_communism: "ティグライ人民革命民衆国"
+ TIG_communism_ADJ: "ティグライ"
+ TIG_communism_DEF: "ティグライ人民革命民衆国"
+ TIG_democratic: "ティグライ共和国"
+ TIG_democratic_ADJ: "ティグライ"
+ TIG_democratic_DEF: "ティグライ共和国"
+ TIG_fascism: "アクスム王国"
+ TIG_fascism_ADJ: "ティグライ"
+ TIG_fascism_DEF: "アクスム王国"
+ TIG_neutrality: "ティグライ"
+ TIG_neutrality_ADJ: "ティグライ"
+ TIG_neutrality_DEF: "ティグライ"

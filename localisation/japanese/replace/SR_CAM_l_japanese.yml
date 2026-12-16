@@ -1,0 +1,10 @@
+﻿l_japanese:
+ # === Countries ===
+ CAM: "カンボジア王国"
+ CAM_ADJ: "カンボジア"
+ CAM_DEF: "カンボジア王国"
+ # === Parties ===
+ CAM_communism_party: "クメール・イサラク"
+ CAM_democratic_party: "民主党" #formed in 1946
+ CAM_despotism_party: "サンクム・リアハ・ニヨム" #or just Sangkum 1955, democratic but right leaning and anti communist
+ CAM_fascism_party: "クメール党"

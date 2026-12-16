@@ -1,0 +1,10 @@
+﻿l_japanese:
+ # === Countries ===
+ GOT_communism: "労働者の島の対立"
+ GOT_communism_DEF: "$GOT_communism$"
+ GOT_democratic: "スウェーデン人の亡命者"
+ GOT_democratic_ADJ: "$GOT_democratic$"
+ GOT_fascism: "真のスウェーデン"
+ GOT_fascism_DEF: "真のスウェーデン"
+ GOT_neutrality: "スウェーデン王国"
+ GOT_neutrality_DEF: "スウェーデン王国"

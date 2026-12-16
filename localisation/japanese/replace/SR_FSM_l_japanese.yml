@@ -1,0 +1,21 @@
+﻿l_japanese:
+ # === Countries ===
+ FSM: "ミクロネシア"
+ FSM_ADJ: "ミクロネシア"
+ FSM_DEF: "ミクロネシア"
+ FSM_communism: "大ポンペイ連合国"
+ FSM_communism_ADJ: "ポンペイ"
+ FSM_communism_DEF: "大ポンペイ連合国"
+ FSM_democratic: "ミクロネシア連邦"
+ FSM_democratic_ADJ: "ミクロネシア"
+ FSM_democratic_DEF: "ミクロネシア連邦"
+ FSM_fascism: "第二シャウテレウル朝帝国"
+ FSM_fascism_ADJ: "シャウテレウル"
+ FSM_fascism_DEF: "シャウテレウル朝帝国"
+ # === Parties ===
+ FSM_communism_party: "PCU"
+ FSM_communism_party_long: "ポンペイ共産主義者同盟"
+ FSM_democratic_party: "FSMDA"
+ FSM_democratic_party_long: "ミクロネシア連邦民主同盟"
+ FSM_fascism_party: "SRP"
+ FSM_fascism_party_long: "シャウテレウル復古党"

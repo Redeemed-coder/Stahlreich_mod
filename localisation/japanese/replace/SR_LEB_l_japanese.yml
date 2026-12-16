@@ -1,0 +1,10 @@
+﻿l_japanese:
+ # === Countries ===
+ LEB: "レバノン共和国"
+ LEB_ADJ: "レバノン"
+ LEB_DEF: "レバノン共和国"
+ # === Parties ===
+ LEB_communism_party: "共産主義者同盟"
+ LEB_democratic_party: "憲法議員ブロック"
+ LEB_despotism_party: "ヤラディ"
+ LEB_fascism_party: "カターイブ"

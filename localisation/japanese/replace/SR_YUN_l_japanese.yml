@@ -1,0 +1,13 @@
+﻿l_japanese:
+ # === Countries ===
+ YUN: "雲南軍閥"
+ YUN_ADJ: "雲南"
+ YUN_DEF: "雲南軍閥"
+ # === Parties ===
+ YUN_communism_party: "中国共産党"
+ YUN_communism_party_long: "中国共産党"
+ YUN_democratic_party: "CDL"
+ YUN_democratic_party_long: "中国民主同盟"
+ YUN_despotism_party: "中国国民党"
+ YUN_fascism_party: "BSS"
+ YUN_fascism_party_long: "藍衣社"

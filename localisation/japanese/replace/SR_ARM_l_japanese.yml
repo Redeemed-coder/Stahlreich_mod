@@ -1,0 +1,10 @@
+﻿l_japanese:
+ # === Countries ===
+ ARM: "アルメニア共和国"
+ ARM_ADJ: "アルメニア"
+ ARM_DEF: "アルメニア共和国"
+ # === Parties ===
+ ARM_communism_party: "アルメニア共産党"
+ ARM_democratic_party: "アルメニア革命連盟" #or ARF
+ ARM_despotism_party: "中央当局"
+ ARM_fascism_party: "アルメニア軍団"

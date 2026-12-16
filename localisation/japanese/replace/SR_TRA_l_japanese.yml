@@ -1,0 +1,19 @@
+﻿l_japanese:
+ # === Countries ===
+ TRA: "トランシルヴァニア"
+ TRA_ADJ: "トランシルヴァニア"
+ TRA_DEF: "トランシルヴァニア"
+ TRA_ITA_fascism_subject: "ダキア保護国"
+ TRA_ITA_fascism_subject_DEF: "ダキア保護国"
+ TRA_VICTORY_POINTS_9672: "マロシュヴァーシャールヘイ"
+ TRA_communism: "カルパティア社会主義連邦"
+ TRA_communism_ADJ: "カルパティア"
+ TRA_communism_DEF: "カルパティア社会主義連邦"
+ TRA_fascism: "トランシルヴァニア軍団"
+ TRA_fascism_ADJ: "トランシルヴァニア"
+ TRA_fascism_DEF: "トランシルヴァニア軍団"
+ TRA_neutrality: "トランシルヴァニア公国"
+ TRA_neutrality_DEF: "トランシルヴァニア公国"
+ # === Parties ===
+ TRA_fascism_party: "PD"
+ TRA_fascism_party_long: "ドラキュラ党"

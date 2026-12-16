@@ -1,0 +1,17 @@
+﻿l_japanese:
+ # === Countries ===
+ KOL: "コールハープルとデカン諸州"
+ KOL_ADJ: "コールハープル"
+ KOL_DEF: "コールハープルとデカン諸州"
+ KOL_communism: "デカン人民国"
+ KOL_communism_ADJ: "西インド"
+ KOL_communism_DEF: "デカン人民国"
+ KOL_democratic: "ケララ"
+ KOL_democratic_ADJ: "ケララ"
+ KOL_democratic_DEF: "ケララ"
+ KOL_fascism: "西インド帝国"
+ KOL_fascism_ADJ: "西インド"
+ KOL_fascism_DEF: "西インド帝国"
+ KOL_neutrality: "コールハープルとデカン諸州"
+ KOL_neutrality_ADJ: "コールハープル"
+ KOL_neutrality_DEF: "デカン諸州"

@@ -1,0 +1,20 @@
+﻿l_japanese:
+ # === Countries ===
+ RHD: "ヒンドゥスタン国家弁務管理区"
+ RHD_ADJ: "ヒンドゥスタン"
+ RHD_DEF: "ヒンドゥスタン国家弁務管理区"
+ RHD_communism: "ヒンドゥスタン国家人民委員部"
+ RHD_communism_ADJ: "ヒンドゥスタン"
+ RHD_communism_DEF: "ヒンドゥスタン国家人民委員部"
+ RHD_democratic: "ヒンドゥスタン連邦"
+ RHD_democratic_ADJ: "ヒンドゥスタン"
+ RHD_democratic_DEF: "ヒンドゥスタン連邦"
+ RHD_fascism: "ヒンドゥスタン国家弁務管理区"
+ RHD_fascism_ADJ: "ヒンドゥスタン"
+ RHD_fascism_DEF: "ヒンドゥスタン国家弁務管理区"
+ RHD_neutrality: "ヒンドゥスタン大公国"
+ RHD_neutrality_ADJ: "ヒンドゥスタン"
+ RHD_neutrality_DEF: "ヒンドゥスタン大公国"
+ # === Parties ===
+ RHD_fascism_party: "NSDAP"
+ RHD_fascism_party_long: "国家社会主義ドイツ労働者党"

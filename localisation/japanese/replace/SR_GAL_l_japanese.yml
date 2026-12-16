@@ -1,0 +1,13 @@
+﻿l_japanese:
+ # === Countries ===
+ GAL: "ガリツィア・ロドメリア"
+ GAL_ADJ: "ガリツィア"
+ GAL_democratic: "ガリツィア共和国"
+ GAL_democratic_DEF: "ガリツィア共和国"
+ GAL_fascism: "ガリツィア国"
+ GAL_fascism_DEF: "ガリツィア国"
+ GAL_neutrality: "ガリツィア・ロドメリア王国"
+ GAL_neutrality_DEF: "ガリツィア・ロドメリア王国"
+ # === Parties ===
+ GAL_communism_party: "ガリツィア社会民主党"
+ GAL_communism_party_long: "ガリツィア社会民主党" #in history file, the democratic party copies the name of the Polish equivalent

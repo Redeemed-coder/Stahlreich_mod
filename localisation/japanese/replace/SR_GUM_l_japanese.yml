@@ -1,0 +1,21 @@
+﻿l_japanese:
+ # === Countries ===
+ GUM: "マリアナ諸島"
+ GUM_ADJ: "マリアナ"
+ GUM_DEF: "マリアナ諸島"
+ GUM_communism: "マリアナ統一コミューン"
+ GUM_communism_ADJ: "マリアナ"
+ GUM_communism_DEF: "マリアナ統一コミューン"
+ GUM_democratic: "マリアナ連邦"
+ GUM_democratic_ADJ: "マリアナ"
+ GUM_democratic_DEF: "マリアナ連邦"
+ GUM_fascism: "単一島国"
+ GUM_fascism_ADJ: "単一島国"
+ GUM_fascism_DEF: "単一島国"
+ # === Parties ===
+ GUM_communism_party: "MLP"
+ GUM_communism_party_long: "マリアナ・レーニン主義党"
+ GUM_democratic_party: "MRP"
+ GUM_democratic_party_long: "マリアナ共和党"
+ GUM_fascism_party: "MIG"
+ GUM_fascism_party_long: "マリアナ独立派"

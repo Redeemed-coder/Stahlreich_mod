@@ -1,0 +1,16 @@
+﻿l_japanese:
+ # === Countries ===
+ TIB: "チベット国"
+ TIB_ADJ: "チベット"
+ TIB_DEF: "チベット国"
+ TIB_STATE_434: "ロユル"
+ TIB_STATE_601: "カム" #Xikang
+ # === Parties ===
+ TIB_communism_party: "チベット民主青年同盟"
+ TIB_communism_party_long: "チベット民主青年同盟"
+ TIB_democratic_party: "カシャグ"
+ TIB_democratic_party_long: "カシャグ"
+ TIB_despotism_party: "レティン・リンポチェ"
+ TIB_despotism_party_long: "レティン・リンポチェ"
+ TIB_fascism_party: "ガンデン・ポドラン"
+ TIB_fascism_party_long: "ガンデン・ポタン"

@@ -1,0 +1,14 @@
+﻿l_japanese:
+ # === Countries ===
+ KUB: "クバーニ人民共和国"
+ KUB_ADJ: "クバーニ・コサック"
+ KUB_DEF: "クバーニ人民共和国"
+ # === Parties ===
+ KUB_communism_party: "KPB"
+ KUB_communism_party_long: "クバーニ人民ボリシェヴィキ連合"
+ KUB_democratic_party: "ラーダ"
+ KUB_democratic_party_long: "クバン・ラーダ"
+ KUB_despotism_party: "アタマン"
+ KUB_despotism_party_long: "クバン軍の神のアタマン"
+ KUB_fascism_party: "KMRC"
+ KUB_fascism_party_long: "クバン・黒海軍事革命委員会"

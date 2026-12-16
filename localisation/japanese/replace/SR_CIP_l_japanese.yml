@@ -1,0 +1,17 @@
+﻿l_japanese:
+ # === Countries ===
+ CIP: "中央インド藩王国"
+ CIP_ADJ: "中央インド"
+ CIP_DEF: "中央インド藩王国"
+ CIP_communism: "中央インド・コミューン"
+ CIP_communism_ADJ: "中央インド"
+ CIP_communism_DEF: "中央インド・コミューン"
+ CIP_democratic: "マディヤ・プラデーシュ"
+ CIP_democratic_ADJ: "マディヤ・プラデーシュ"
+ CIP_democratic_DEF: "マディヤ・プラデーシュ"
+ CIP_fascism: "中央インド帝国"
+ CIP_fascism_ADJ: "中央インド"
+ CIP_fascism_DEF: "中央インド帝国"
+ CIP_neutrality: "中央インド藩王国"
+ CIP_neutrality_ADJ: "中央インド"
+ CIP_neutrality_DEF: "中央インド藩王国"

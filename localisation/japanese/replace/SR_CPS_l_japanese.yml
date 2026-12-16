@@ -1,0 +1,19 @@
+﻿l_japanese:
+ # === Countries ===
+ CPS: "チャンパサック"
+ CPS_ADJ: "バサック・ラオス"
+ CPS_DEF: "チャンパサック"
+ CPS_communism: "バサック人民民主共和国"
+ CPS_communism_ADJ: "バサック・ラオス"
+ CPS_communism_DEF: "バサック人民民主共和国"
+ CPS_democratic: "チャンパサック共和国"
+ CPS_democratic_ADJ: "バサック・ラオス"
+ CPS_democratic_DEF: "チャンパサック共和国"
+ CPS_fascism: "チャンパサック帝国"
+ CPS_fascism_ADJ: "バサック・ラオス"
+ CPS_fascism_DEF: "チャンパサック帝国"
+ CPS_neutrality: "チャンパサック王国"
+ CPS_neutrality_ADJ: "バサック・ラオス"
+ CPS_neutrality_DEF: "チャンパサック王国"
+ # === Parties ===
+ CPS_despotism_party: "Na Champassak"

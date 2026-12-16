@@ -1,0 +1,14 @@
+﻿l_japanese:
+ # === Countries ===
+ URG: "ウルグアイ東方共和国"
+ URG_ADJ: "ウルグアイ"
+ URG_DEF: "ウルグアイ東方共和国"
+ # === Parties ===
+ URG_communism_party: "PCU"
+ URG_communism_party_long: "ウルグアイ共産党"
+ URG_democratic_party: "コロラド党"
+ URG_democratic_party_long: "コロラド党"
+ URG_despotism_party: "PN"
+ URG_despotism_party_long: "国民党"
+ URG_fascism_party: "PN"
+ URG_fascism_party_long: "国家社会主義党"

@@ -1,0 +1,9 @@
+﻿l_japanese:
+ # === Countries ===
+ PAK: "パキスタン・イスラム共和国"
+ PAK_ADJ: "パキスタン"
+ PAK_DEF: "パキスタン・イスラム共和国"
+ # === Parties ===
+ PAK_communism_party: "パキスタン社会党"
+ PAK_democratic_party: "ガナタントリ・ダル"
+ PAK_despotism_party: "イスラム連盟"

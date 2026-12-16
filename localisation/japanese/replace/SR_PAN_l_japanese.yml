@@ -1,0 +1,10 @@
+﻿l_japanese:
+ # === Countries ===
+ PAN: "パナマ共和国"
+ PAN_ADJ: "パナマ"
+ PAN_DEF: "パナマ共和国"
+ # === Parties ===
+ PAN_communism_party: "PPP"
+ PAN_communism_party_long: "パナマ人民党"
+ PAN_democratic_party: "PLD"
+ PAN_democratic_party_long: "独立自由党"

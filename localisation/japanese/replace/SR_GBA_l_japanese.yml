@@ -1,0 +1,16 @@
+﻿l_japanese:
+ # === Countries ===
+ GBA_ETH_neutrality_subject: "ガンベラ自治区"
+ GBA_ETH_neutrality_subject_DEF: "ガンベラ自治区"
+ GBA_communism: "アヌアク・ヌエル人民国"
+ GBA_communism_ADJ: "ガンベラ"
+ GBA_communism_DEF: "アヌアク・ヌエル人民国"
+ GBA_democratic: "ガンベラ連邦"
+ GBA_democratic_ADJ: "ガンベラ"
+ GBA_democratic_DEF: "ガンベラ連邦"
+ GBA_fascism: "上ナイル国民連合"
+ GBA_fascism_ADJ: "上ナイル"
+ GBA_fascism_DEF: "上ナイル国民連合"
+ GBA_neutrality: "ガンベラ"
+ GBA_neutrality_ADJ: "アヌアク・ヌエル"
+ GBA_neutrality_DEF: "ガンベラ"

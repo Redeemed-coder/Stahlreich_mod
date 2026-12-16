@@ -1,0 +1,20 @@
+﻿l_japanese:
+ # === Countries ===
+ BIA: "ビアフラ"
+ BIA_ADJ: "ビアフラ"
+ BIA_DEF: "ビアフラ"
+ BIA_communism: "ビアフラ人民共和国"
+ BIA_communism_ADJ: "ビアフラ"
+ BIA_communism_DEF: "ビアフラ人民共和国"
+ BIA_democratic: "ビアフラ共和国"
+ BIA_democratic_ADJ: "ビアフラ"
+ BIA_democratic_DEF: "ビアフラ共和国"
+ BIA_fascism: "大イボランド"
+ BIA_fascism_ADJ: "イボ"
+ BIA_fascism_DEF: "大イボランド"
+ BIA_neutrality: "エド王国ベナン"
+ BIA_neutrality_ADJ: "ベナン"
+ BIA_neutrality_DEF: "エド王国ベナン"
+ # === Parties ===
+ BIA_despotism_party: "族長の支持者"
+ BIA_despotism_party_long: "族長の支持者"

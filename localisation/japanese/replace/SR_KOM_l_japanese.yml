@@ -1,0 +1,14 @@
+﻿l_japanese:
+ # === Countries ===
+ KOM: "コミ共和国"
+ KOM_ADJ: "コミ"
+ KOM_DEF: "コミ共和国"
+ # === Parties ===
+ KOM_communism_party: "KFC"
+ KOM_communism_party_long: "コミ連邦コミューン"
+ KOM_democratic_party: "CKR"
+ KOM_democratic_party_long: "コミ共和国国家評議会"
+ KOM_despotism_party: "KPC"
+ KOM_despotism_party_long: "コミ人民評議会"
+ KOM_fascism_party: "PEU"
+ KOM_fascism_party_long: "ペルミ超国粋主義党"

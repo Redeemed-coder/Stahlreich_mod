@@ -1,0 +1,13 @@
+﻿l_japanese:
+ # === Countries ===
+ XSM: "青海馬家"
+ XSM_ADJ: "馬"
+ XSM_DEF: "青海馬家"
+ # === Parties ===
+ XSM_communism_party: "中国共産党"
+ XSM_communism_party_long: "中国共産党"
+ XSM_democratic_party: "CDL"
+ XSM_democratic_party_long: "中国民主同盟"
+ XSM_despotism_party: "馬家軍"
+ XSM_fascism_party: "BSS"
+ XSM_fascism_party_long: "藍衣社"

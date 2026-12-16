@@ -1,0 +1,16 @@
+﻿l_japanese:
+ # === Countries ===
+ RKH: "ベーメン＝メーレン保護領"
+ RKH_ADJ: "ベーメン＝メーレン"
+ RKH_DEF: "ベーメン＝メーレン保護領"
+ RKH_STATE_75: "メーレン"
+ RKH_STATE_9: "ベーメン"
+ RKH_VICTORY_POINTS_11542: "プラーク"
+ RKH_VICTORY_POINTS_3569: "ブリュン"
+ RKH_VICTORY_POINTS_6418: "ピルゼン"
+ RKH_VICTORY_POINTS_6562: "オルミュッツ"
+ RKH_VICTORY_POINTS_9569: "ターボル"
+ RKH_johannes_steinhoff: "ヨハネス・シュタインホフ"
+ # === Parties ===
+ RKH_fascism_party: "NSDAP"
+ RKH_fascism_party_long: "国家社会主義ドイツ労働者党"

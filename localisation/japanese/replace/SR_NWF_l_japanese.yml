@@ -1,0 +1,17 @@
+﻿l_japanese:
+ # === Countries ===
+ NWF: "北西辺境州"
+ NWF_ADJ: "パシュトゥニスタン"
+ NWF_DEF: "北西辺境州"
+ NWF_communism: "パシュトゥニスタン自由共和国"
+ NWF_communism_ADJ: "パシュトゥニスタン"
+ NWF_communism_DEF: "パシュトゥニスタン自由共和国"
+ NWF_democratic: "カイバル・パクトゥンクワ"
+ NWF_democratic_ADJ: "パシュトゥニスタン"
+ NWF_democratic_DEF: "カイバル・パクトゥンクワ"
+ NWF_fascism: "パシュトゥニスタン帝国"
+ NWF_fascism_ADJ: "パシュトゥニスタン"
+ NWF_fascism_DEF: "パシュトゥニスタン帝国"
+ NWF_neutrality: "北西辺境州"
+ NWF_neutrality_ADJ: "パシュトゥニスタン"
+ NWF_neutrality_DEF: "北西辺境州"

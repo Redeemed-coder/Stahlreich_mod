@@ -1,0 +1,20 @@
+﻿l_japanese:
+ # === Countries ===
+ RCO: "コロンブス国家弁務管理区"
+ RCO_ADJ: "コロンブス"
+ RCO_DEF: "コロンブス国家弁務管理区"
+ RCO_communism: "コロンブス国家人民委員部"
+ RCO_communism_ADJ: "コロンブス"
+ RCO_communism_DEF: "コロンブス国家人民委員部"
+ RCO_democratic: "コロンブス連邦"
+ RCO_democratic_ADJ: "コロンブス"
+ RCO_democratic_DEF: "コロンブス連邦"
+ RCO_fascism: "コロンブス国家弁務管理区"
+ RCO_fascism_ADJ: "コロンブス"
+ RCO_fascism_DEF: "コロンブス国家弁務管理区"
+ RCO_neutrality: "グランドカリビアン大公国"
+ RCO_neutrality_ADJ: "コロンブス"
+ RCO_neutrality_DEF: "グランドカリビアン大公国"
+ # === Parties ===
+ RCO_fascism_party: "NSDAP"
+ RCO_fascism_party_long: "国家社会主義ドイツ労働者党"

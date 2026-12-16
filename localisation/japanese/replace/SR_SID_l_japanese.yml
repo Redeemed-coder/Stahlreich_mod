@@ -1,0 +1,16 @@
+﻿l_japanese:
+ # === Countries ===
+ SID_ETH_neutrality_subject: "シダモ自治区"
+ SID_ETH_neutrality_subject_DEF: "シダモ自治区"
+ SID_communism: "南部諸民族州"
+ SID_communism_ADJ: "南部諸民族州"
+ SID_communism_DEF: "南部諸民族州"
+ SID_democratic: "シダモ共和国"
+ SID_democratic_ADJ: "シダマ"
+ SID_democratic_DEF: "シダモ共和国"
+ SID_fascism: "シダマ領"
+ SID_fascism_ADJ: "シダマ"
+ SID_fascism_DEF: "シダマ領"
+ SID_neutrality: "シダモ王国"
+ SID_neutrality_ADJ: "シダマ"
+ SID_neutrality_DEF: "シダモ王国"

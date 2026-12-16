@@ -1,0 +1,20 @@
+﻿l_japanese:
+ # === Countries ===
+ BRI: "ブルターニュ"
+ BRI_ADJ: "ブルターニュ"
+ BRI_DEF: "ブルターニュ"
+ BRI_communism: "ブルターニュ社会主義国"
+ BRI_communism_DEF: "ブルターニュ社会主義国"
+ BRI_democratic: "ブルトン自由共和国"
+ BRI_democratic_DEF: "ブルトン自由共和国"
+ BRI_fascism: "ブルターニュ民族共和国"
+ BRI_fascism_DEF: "ブルターニュ民族共和国"
+ # === Parties ===
+ BRI_communism_party: "PCB"
+ BRI_communism_party_long: "ブルトン共産党"
+ BRI_democratic_party: "FLB"
+ BRI_democratic_party_long: "ブルトン連邦主義連盟"
+ BRI_despotism_party: "URB"
+ BRI_despotism_party_long: "ブルトン地域主義連合"
+ BRI_fascism_party: "NPB"
+ BRI_fascism_party_long: "ブルトン国家党"

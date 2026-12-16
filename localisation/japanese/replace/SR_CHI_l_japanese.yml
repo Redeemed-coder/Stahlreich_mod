@@ -1,0 +1,21 @@
+﻿l_japanese:
+ # === Countries ===
+ CHI: "中華民国"
+ CHI_ADJ: "中国"
+ CHI_DEF: "中華民国"
+ CHI_cooperation_with_the_communists_negative: "共産党との協力"
+ CHI_cooperation_with_the_communists_positive: "共産党との協力"
+ CHI_cooperation_with_the_nationalists_negative: "国民党との協力"
+ CHI_cooperation_with_the_nationalists_positive: "国民党との協力"
+ CHI_refused_support: "拒否された支援"
+ CHI_xian_refused: "統一戦線の結成を拒否"
+ # === Parties ===
+ CHI_communism_party: "中国共産党"
+ CHI_communism_party_long: "中国共産党"
+ CHI_democratic_party: "CDL"
+ CHI_democratic_party_long: "中国民主同盟"
+ CHI_despotism_party: "中国国民党"
+ CHI_fascism_party: "BSS"
+ CHI_fascism_party_long: "藍衣社"
+ CHI_left_kmt_party: "国民党左派"
+ CHI_left_kmt_party_long: "中国国民党革命委員会"

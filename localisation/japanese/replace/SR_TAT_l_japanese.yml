@@ -1,0 +1,14 @@
+﻿l_japanese:
+ # === Countries ===
+ TAT: "タタールスタン共和国"
+ TAT_ADJ: "タタール"
+ TAT_DEF: "タタールスタン共和国"
+ # === Parties ===
+ TAT_communism_party: "TBP"
+ TAT_communism_party_long: "タタール・ボリシェヴィキ党"
+ TAT_democratic_party: "UNT"
+ TAT_democratic_party_long: "統一タタールスタン"
+ TAT_despotism_party: "TSF"
+ TAT_despotism_party_long: "カザン＝タタール救済戦線"
+ TAT_fascism_party: "TUU"
+ TAT_fascism_party_long: "タタール超国家主義連合"

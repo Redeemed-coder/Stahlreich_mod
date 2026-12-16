@@ -1,0 +1,16 @@
+﻿l_japanese:
+ # === Countries ===
+ BHR: "バーレーン首長国"
+ BHR_ADJ: "バーレーン"
+ BHR_DEF: "バーレーン首長国"
+ BHR_fascism: "新ウスフリッド首長国"
+ BHR_fascism_DEF: "新ウスフリッド首長国"
+ # === Parties ===
+ BHR_communism_party: "NLF-B"
+ BHR_communism_party_long: "ジャブハ・アル＝タフリーア・アル＝ワタニ・アル＝バーレーン"
+ BHR_democratic_party: "HAB"
+ BHR_democratic_party_long: "ハラカト・アフラール・アル＝バーレーン"
+ BHR_despotism_party: "アル＝ハリーファ"
+ BHR_despotism_party_long: "ハリーファ家"
+ BHR_fascism_party: "イスラム社会"
+ BHR_fascism_party_long: "イスラム国家トリビューン"

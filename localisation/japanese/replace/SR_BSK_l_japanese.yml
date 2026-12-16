@@ -1,0 +1,14 @@
+﻿l_japanese:
+ # === Countries ===
+ BSK: "バシコルトスタン共和国"
+ BSK_ADJ: "バシキール"
+ BSK_DEF: "バシコルトスタン共和国"
+ # === Parties ===
+ BSK_communism_party: "BBP"
+ BSK_communism_party_long: "バシキール・ボリシェヴィキ党"
+ BSK_democratic_party: "BFL"
+ BSK_democratic_party_long: "バシコルトスタン連邦同盟"
+ BSK_despotism_party: "BUA"
+ BSK_despotism_party_long: "バシキール・ウファ協会"
+ BSK_fascism_party: "BNU"
+ BSK_fascism_party_long: "バシキール民族統一党"

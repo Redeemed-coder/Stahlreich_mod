@@ -1,0 +1,22 @@
+﻿l_japanese:
+ # === Countries ===
+ RKL: "ウラル国家弁務管理区"
+ RKL_ADJ: "ウラル"
+ RKL_DEF: "ウラル国家弁務管理区"
+ RKL_STATE_251: "サマール"
+ RKL_VICTORY_POINTS_11225: "サマール"
+ RKL_communism: "ウラル国家人民委員部"
+ RKL_communism_ADJ: "ウラル"
+ RKL_communism_DEF: "ウラル国家人民委員部"
+ RKL_democratic: "ウラル連邦"
+ RKL_democratic_ADJ: "ウラル"
+ RKL_democratic_DEF: "ウラル連邦"
+ RKL_fascism: "ウラル国家弁務管理区"
+ RKL_fascism_ADJ: "ウラル"
+ RKL_fascism_DEF: "ウラル国家弁務管理区"
+ RKL_neutrality: "ウラル大公国"
+ RKL_neutrality_ADJ: "ウラル"
+ RKL_neutrality_DEF: "ウラル大公国"
+ # === Parties ===
+ RKL_fascism_party: "NSDAP"
+ RKL_fascism_party_long: "国家社会主義ドイツ労働者党"
