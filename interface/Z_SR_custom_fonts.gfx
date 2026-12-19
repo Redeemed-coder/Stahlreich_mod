@@ -70,6 +70,19 @@ bitmapfonts = {
         languages = { "l_japanese" }
         color = 0xffffffff
     }
+    bitmapfont = {
+        name = "smartfont_map_18"
+        fontfiles = { "gfx/fonts/hoi_20bs" }
+        color = 0xffffffff
+		border_color = 0x00000000
+    }
+    bitmapfont_override = {
+        name = "smartfont_map_18"
+        fontfiles = { "gfx/fonts/japanese/smartfont_map_18" }
+        languages = { "l_japanese" }
+        color = 0xffffffff
+		border_color = 0x00000000
+    }
 
     # --- smartfont_16 ---
     bitmapfont = {

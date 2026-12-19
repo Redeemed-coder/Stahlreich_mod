@@ -641,8 +641,8 @@ guiTypes = {
 
 		instantTextboxType = {
 			name = "text"
-			position = { x=26 y=5 }
-			font = "hoi_20bs"
+			position = { x=20 y=5 }
+			font = "smartfont_map_18"
 			text = ""
 			maxWidth = 33550336
 			maxHeight = 33550336
@@ -669,11 +669,11 @@ guiTypes = {
 
 		instantTextboxType = {
 			name = "text"
-			position = { x=26 y=5 }
-			font = "hoi_20bs"
+			position = { x=24 y=7 }
+			font = "smartfont_map_18"
 			text = ""
-			maxWidth = 149
-			maxHeight = 30
+			maxWidth = 33550336
+			maxHeight = 33550336
 			format = left
 			alwaystransparent = yes
 		}
@@ -1761,7 +1761,7 @@ guiTypes = {
 		instantTextboxType = {
 			name = "cost"
 			position = {x= 0 y=0}
-			font = "hoi_20bs"
+			font = "smartfont_white_18"
 			maxWidth = 100
 			maxHeight = 24
 			format = center
@@ -2019,7 +2019,7 @@ guiTypes = {
 		instantTextboxType = {
 			name = "text"
 			position = { x = 0 y = 0 }
-			font = "hoi_20bs"
+			font = "smartfont_white_18"
 			text = "100%"
 			maxWidth = 100
 			maxHeight = 20
@@ -2084,7 +2084,7 @@ guiTypes = {
 		instantTextboxType = {
 			name = "rating_txt"
 			position = { x = -2 y = 14 }
-			font = "hoi_20bs"
+			font = "smartfont_white_18"
 			text = "999"
 			maxWidth = @intel_map_mode_map_icon_width
 			maxHeight = 20
