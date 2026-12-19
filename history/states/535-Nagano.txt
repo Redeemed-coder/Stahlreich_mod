@@ -25,12 +25,12 @@ state = {
 		}
 		
 		victory_points = {
-			10032 15 # Kanazawa
-		}
+		10032 10
+	}
 
 	}
 
-	provinces = {998 7102 7217 10032}
+	provinces = {10032 998}
 
 	local_supplies = 0.0 
 }

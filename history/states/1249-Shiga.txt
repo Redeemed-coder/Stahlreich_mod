@@ -1,0 +1,19 @@
+state = {
+	id = 1249
+	name = "STATE_1249"
+	manpower = 847000
+	state_category = town
+
+	history = {
+		owner = JAP
+
+		add_core_of = JAP
+
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 1
+		}
+	}
+
+	provinces = { 11960 13602 1067 }
+}

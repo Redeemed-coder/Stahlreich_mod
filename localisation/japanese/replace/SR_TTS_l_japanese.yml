@@ -1,8 +1,6 @@
 ﻿l_japanese:
  # === Countries ===
  TTS: "両シチリア王国"
- TTS_STATE_115: "シチリア"
- TTS_VICTORY_POINTS_819: "ナポリ"
  TTS_autonomy_supervised_state: "$OVERLORDADJ$ナポリ・シチリアの占領地域"
  TTS_autonomy_supervised_state_DEF: "$OVERLORDADJ$ナポリ・シチリアの占領地域"
  TTS_communism: "メッツォジョールノ人民共和国"

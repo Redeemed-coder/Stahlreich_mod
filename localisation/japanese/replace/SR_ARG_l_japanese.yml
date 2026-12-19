@@ -3,8 +3,6 @@
  ARG: "アルゼンチン共和国"
  ARG_ADJ: "アルゼンチン"
  ARG_DEF: "アルゼンチン共和国"
- ARG_STATE_299: "マルビナス諸島"
- ARG_VICTORY_POINTS_12960: "プエルト・アルヘンティーノ"
  ARG_british_argentine_agreement_opinion_modifier: "イギリス・アルゼンチン協定"
  ARG_british_influences_idea: "アルゼンチンでの影響力"
  ARG_british_influences_idea_desc: "我々は[ARG.GetNameDef]に影響を与える足場を築いた"

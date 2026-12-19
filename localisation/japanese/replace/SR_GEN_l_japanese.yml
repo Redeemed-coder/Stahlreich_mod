@@ -3,12 +3,6 @@
  GEN: "ポーレン保護領"
  GEN_ADJ: "ポーレン"
  GEN_DEF: "ポーレン保護領"
- GEN_STATE_88: "クラーカウ"
- GEN_STATE_89: "スタニスラウ"
- GEN_STATE_91: "レンベルク"
- GEN_VICTORY_POINTS_11411: "スタニスラウ"
- GEN_VICTORY_POINTS_11479: "レンベルク"
- GEN_VICTORY_POINTS_9427: "クラーカウ"
  GEN_werner_dollinger: "ヴェルナー・ドリンガー"
  # === Parties ===
  GEN_fascism_party: "NSDAP"

@@ -3,9 +3,7 @@
  SIA: "タイ王国"
  SIA_ADJ: "タイ"
  SIA_DEF: "タイ王国"
- SIA_STATE_1067: "ピブーンソンクラーム" #If Phibun is in power
  SIA_STATE_1067_ALT: "内カンボジア" #If Phibun is not in power
- SIA_STATE_1068: "チャンパサック"
  SIA_despotism_party_royalist: "王党派"
  SIA_despotism_party_royalist_long: "王党派"
  # === Parties ===

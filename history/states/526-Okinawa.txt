@@ -24,8 +24,8 @@ state = {
 		}
 
 		victory_points = {
-			11932 15 # Naha
-		}
+		11932 15
+	}
 		strategic_province_location = {
 		 	defensible_coastline = 11932
 		}
@@ -49,7 +49,7 @@ state = {
 
 
 
-	provinces = {1123 7115 10124 11932}
+	provinces = {1123 7115 11932}
 
 	local_supplies = 0.0 
 }

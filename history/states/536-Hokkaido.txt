@@ -21,14 +21,14 @@ state = {
 		}
 
 		victory_points = {
-			10444 20 # Sapporo
-		}
+		10444 30
+	}
 		victory_points = {
-			12421 5 # Asahikawa
-		}
+		12421 5
+	}
 		victory_points = {
-			3962 5 # Hakodate
-		}
+		3962 5
+	}
 
 	}
 

@@ -1,0 +1,26 @@
+state = {
+	id = 1235
+	name = "STATE_1235"
+	manpower = 2020000
+	state_category = town
+	resources = {
+		coal = 3
+	}
+
+
+	history = {
+		owner = JAP
+
+		victory_points = {
+			4118 5
+		}
+		add_core_of = JAP
+
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 2
+		}
+	}
+
+	provinces = { 4122 13608 1024 4118 }
+}

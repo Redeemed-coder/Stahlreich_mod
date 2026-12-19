@@ -3,12 +3,6 @@
  LIT: "リトアニア国"
  LIT_ADJ: "リトアニア"
  LIT_DEF: "リトアニア国"
- LIT_STATE_188: "クライペダ"
- LIT_STATE_763: "カリーニングラード"
- LIT_STATE_784: "ヴィリニュス"
- LIT_VICTORY_POINTS_3288: "クライペダ"
- LIT_VICTORY_POINTS_3320: "ヴィリニュス"
- LIT_VICTORY_POINTS_6332: "カリーニングラード"
  LIT_kazys_skirpa: "カジース・シュキルパ"
  # === Parties ===
  LIT_communism_party: "LKP"

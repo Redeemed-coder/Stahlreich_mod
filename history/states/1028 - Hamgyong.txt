@@ -1,8 +1,8 @@
 state = {
 	id = 1028
 	name = "STATE_1028"
-	manpower = 2258066
-	state_category = rural
+	manpower = 2700000
+	state_category = large_city
 
 	resources = {
 		steel = 10 # was: 30
@@ -16,23 +16,27 @@ state = {
 		add_core_of = KOR
 
 		buildings = {
-			infrastructure = 2
-			898 = {
-				naval_base = 1
+			infrastructure = 4
+			industrial_complex = 3
+			arms_factory = 2
+			dockyard = 2
+			6922 = {
+				naval_base = 3
 			}
 		}
 		
+	
 		victory_points = {
-			6928 5 # Kankō
-		}	
-
+			6928 10
+		}
 		victory_points = {
-			898 5 # Seishin
-		}	
-		
+			6922 5
+		}
 	}
 
-	provinces = {848 852 898 906 959 978 3803 3852 3860 3981 3904 6928 6922 6944 6822 9899 11878 10083 11770 11775}
+	provinces = {
+		848 852 3803 3852 3981 3904 6928 6922 9899 11878 10083
+	}
 
 	local_supplies = 0.0 
 }

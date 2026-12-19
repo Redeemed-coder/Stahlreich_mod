@@ -28,16 +28,12 @@ state = {
 		}
 
 		victory_points = {
-			7072 50 # Osaka
-		}
+		7072 50
+	}
 
-		victory_points = {
-			11960 20 # Kyoto
-		}
+		
 
-		victory_points = {
-			1136 5 # Maizuru
-		}
+		
 
 		1939.1.1 = {
 			buildings = {
@@ -48,7 +44,7 @@ state = {
 
 	}
 
-	provinces = {1051 1067 1133 1136 4054 4142 7072 7113 9985 11960 12031}
+	provinces = {7072}
 
 	local_supplies = 9.0 
 }

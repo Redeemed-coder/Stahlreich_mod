@@ -1,7 +1,6 @@
 ﻿l_japanese:
  # === Countries ===
  SPM: "サルデーニャ・ピエモンテ"
- SPM_STATE_114: "サルデーニャ"
  SPM_autonomy_supervised_state: "$OVERLORDADJ$サルデーニャ・ピエモンテの占領地域"
  SPM_autonomy_supervised_state_DEF: "$OVERLORDADJ$サルデーニャ・ピエモンテの占領地域"
  SPM_communism: "キサルピナ人民連邦"

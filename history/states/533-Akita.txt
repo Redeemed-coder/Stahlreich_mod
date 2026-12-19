@@ -28,20 +28,16 @@ state = {
 		}
 		
 		victory_points = {
-			6994 5 # Aomori
-		}
+		6994 5
+	}
 
-		victory_points = {
-			1063 5 # Akita
-		}
+		
 
-		victory_points = {
-			9807 5 # Morioka
-		}
+		
 
 	}
 
-	provinces = {1063 1165 3848 6870 6873 6994 9807 9859 9865 11847 12056}
+	provinces = {6873 6994 9859}
 
 	local_supplies = 9.0 
 }

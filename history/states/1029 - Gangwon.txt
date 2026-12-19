@@ -2,9 +2,9 @@ state = {
 
 	id = 1029
 	name = "STATE_1029"
-	manpower = 1328410
+	manpower = 1636767
 	
-	state_category = rural
+	state_category = city
 
 	resources = {
 		tungsten = 10 #This number is made up and needs further research into. These resources should also be moved to correspond to the current Sangdong province in S Korea when split up
@@ -16,16 +16,21 @@ state = {
 		add_core_of = KOR
 
 		buildings = {
-			infrastructure = 2
+			infrastructure = 3
+			industrial_complex = 1
+			arms_factory = 1
 		}
+
+
 
 		victory_points = {
-			1148 5 # Shunsen
+			1148 5
 		}
-
 	}
 
-	provinces = {1148 4004 4103 7021 9936 11958 12011 11912}
+	provinces = {
+		1148 4004 7021 9936 9981 10036 11912 11958 12011
+	}
 
 	local_supplies = 0.0 
 }

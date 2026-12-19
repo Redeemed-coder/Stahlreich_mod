@@ -15,9 +15,12 @@ state = {
 		victory_points = {
 			9628 10
 		}
+		victory_points = {
+			11614 10
+		}
 	}
 
-	provinces = {9628 9647}
+	provinces = {9628 11614}
 	manpower = 387990
 	buildings_max_level_factor = 1.000
 	state_category = rural

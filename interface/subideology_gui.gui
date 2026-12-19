@@ -8,7 +8,7 @@ guiTypes = {
 
 		instantTextboxType = {
 			name = "subideology"
-			position = { x = -13 y = 20 }
+			position = { x = -15 y = 18 }
 			font = "smartfont_cyan_18"
 			text = "[?country_leader.GetIdeologyGroup]"
 			maxWidth = 33550336

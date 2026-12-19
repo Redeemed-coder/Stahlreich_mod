@@ -12,12 +12,9 @@ state = {
 
 		}
 		add_core_of = CIN
-		victory_points = {
-			11614 10
-		}
 	}
 
-	provinces = {685 11614}
+	provinces = {685 9647}
 	manpower = 387990
 	buildings_max_level_factor = 1.000
 	state_category = pastoral

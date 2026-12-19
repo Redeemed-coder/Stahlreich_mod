@@ -1,17 +1,6 @@
 ﻿l_japanese:
  # === Countries ===
  PAP: "教皇領"
- PAP_STATE_66: "下シレジア"
- PAP_STATE_67: "上シレジア"
- PAP_STATE_86: "ポズナン"
- PAP_VICTORY_POINTS_279: "ビドゴシュチ"
- PAP_VICTORY_POINTS_3581: "フラゴポリス"
- PAP_VICTORY_POINTS_6332: "シュチェチン"
- PAP_VICTORY_POINTS_6558: "ポズナン"
- PAP_VICTORY_POINTS_6573: "コシツェ"
- PAP_VICTORY_POINTS_9511: "オポーレ"
- PAP_VICTORY_POINTS_9570: "ヴラティスラヴィア"
- PAP_VICTORY_POINTS_9904: "ローマ"
  PAP_autonomy_supervised_state: "$OVERLORDADJ$ローマの占領地域"
  PAP_autonomy_supervised_state_ADJ: "ローマ"
  PAP_autonomy_supervised_state_DEF: "$OVERLORDADJ$ローマの占領地域"

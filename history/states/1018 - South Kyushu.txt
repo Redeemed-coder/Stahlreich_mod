@@ -23,16 +23,14 @@ state = {
 		}
 
 		victory_points = {
-			4102 15 # Kagoshima
-		}
+		4102 10
+	}
 
-		victory_points = {
-			1020 5 # Miyazaki
-		}
+		
 
 	}
 
-	provinces = {1020 1183 4102 4198 7178 11949 12006 12032}
+	provinces = {4102 12032 1183 11949 10124 4198}
 
 	local_supplies = 10.0 
 }

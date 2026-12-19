@@ -21,15 +21,13 @@ state = {
 		}
 		
 		victory_points = {
-			7197 10 # Kochi
-		}
+		7197 10
+	}
 
-		victory_points = {
-			4179 10 # Matsuyama
-		}
+		
 
 	}
-	provinces = {4094 4179 7046 7197 9965 11997 12028}
+	provinces = {11997 13590 7197 12028}
 
 	local_supplies = 0.0 
 }

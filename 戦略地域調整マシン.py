@@ -6,7 +6,7 @@ from collections import Counter
 # "state"  : ステート基準の同期と、FOLLOW_STATE だけを実行（MERGE_REGIONSは無視）
 # "region" : MERGE_REGIONS（リージョン合併）だけを実行（ステート分割やFOLLOW_STATEは無視）
 # "both"   : 両方を順番に実行
-MODE = "region"
+MODE = "state"
 
 # ▼ 1. ご自身のModフォルダのパス（スクリプトと同じ場所なら自動で取得）
 MOD_DIR = os.path.dirname(os.path.abspath(__file__))
@@ -16,7 +16,7 @@ VANILLA_DIR = r"C:\Program Files (x86)\Steam\steamapps\common\Hearts of Iron IV"
 
 # ▼ 3. 【ステート個別指定】「移動させたいステートID: 合わせたい先のステートID」
 FOLLOW_STATE = {
-    878: 876,  
+    1261: 1260,  
 }
 
 # ▼ 4. 【リージョン合併】「吸収されて消えるリージョンID: 統合先のリージョンID」

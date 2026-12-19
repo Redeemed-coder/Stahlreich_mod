@@ -22,16 +22,14 @@ state = {
 		}
 		
 		victory_points = {
-			7169 15 # Sendai
-		}
+		7169 30
+	}
 
-		victory_points = {
-			4118 5 # Fukushima
-		}
+		
 
 	}
 
-	provinces = {1024 4067 4122 4153 4118 7169}
+	provinces = {7169 13610}
 
 	local_supplies = 9.0 
 }

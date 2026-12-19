@@ -3,12 +3,6 @@
  ISR: "イスラエル国"
  ISR_ADJ: "イスラエル"
  ISR_DEF: "イスラエル国"
- ISR_STATE_762: "カトヴィツェ"
- ISR_STATE_86: "ポーゼン"
- ISR_VICTORY_POINTS_1065: "ナスラット"
- ISR_VICTORY_POINTS_6464: "カトヴィツェ"
- ISR_VICTORY_POINTS_6558: "ポーゼン"
- ISR_VICTORY_POINTS_9570: "ヴロツワフ"
  # === Parties ===
  ISR_communism_party: "マキ"
  ISR_democratic_party: "マパイ"

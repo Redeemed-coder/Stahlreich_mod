@@ -38,12 +38,10 @@ state = {
 		}
 
 		victory_points = {
-			1182 50 # Tokyo
-		}
+		1182 50
+	}
 
-		victory_points = {
-			9998 30 # Yokohama
-		}
+		
 
 		1939.1.1 = {
 			buildings = {
@@ -55,7 +53,7 @@ state = {
 
 	}
 
-	provinces = {993 1097 1113 1182 4000 4100 4184 4188 7016 9998 11908}
+	provinces = {1182}
 
 	local_supplies = 0.0 
 }
