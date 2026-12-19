@@ -1,0 +1,22 @@
+state={
+	id=1282
+	name="STATE_1282"
+	manpower = 1000000
+	state_category = rural
+
+	history={
+		victory_points = { 7848 5 }
+		victory_points = { 1693 5 }
+		owner = MAN
+		add_core_of = MAN
+		add_core_of = CHI
+		add_core_of = PRC
+		buildings = {
+			infrastructure = 2
+		}
+	}
+
+	provinces={
+		1693 4809 7832 7848 10541 10675 12537 13639
+	}
+}

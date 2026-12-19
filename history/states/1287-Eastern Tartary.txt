@@ -1,0 +1,30 @@
+state={
+	id=1287
+	name="STATE_1287"
+	manpower = 140000
+	state_category = rural
+
+	history={
+		owner = MAN
+		victory_points = {
+			7868 3
+		}
+		victory_points = {
+			4841 1
+		}
+		add_core_of = MAN
+		buildings = {
+			infrastructure = 1
+			7868 = {
+				naval_base = 2
+			}
+		}
+
+
+		add_claim_by = SOV
+	}
+
+	provinces={
+		4841 7868
+	}
+}

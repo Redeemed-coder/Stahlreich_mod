@@ -1,0 +1,28 @@
+state={
+	id=1281
+	name="STATE_1281"
+	manpower = 2500000
+	state_category = town
+
+	resources={
+		oil = 3.000
+	}
+
+	history={
+		victory_points = { 1499 10 }
+		victory_points = { 4561 1 }
+		victory_points = { 12485 5 }
+		owner = MAN
+		add_core_of = MAN
+		add_core_of = CHI
+		add_core_of = PRC
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 1
+		}
+	}
+
+	provinces={
+		1499 4506 4561 4633 12485 13631
+	}
+}

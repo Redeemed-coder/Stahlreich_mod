@@ -1,6 +1,6 @@
 state={
-	id=1272
-	name="STATE_1272"
+	id=1285
+	name="STATE_1285"
 	manpower = 100000
 	state_category = rural
 

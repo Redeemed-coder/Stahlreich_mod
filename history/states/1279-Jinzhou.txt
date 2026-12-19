@@ -1,0 +1,29 @@
+state={
+	id=1279
+	name="STATE_1279"
+	manpower = 2600000
+	state_category = town
+
+	resources={
+		steel = 4.000
+	}
+
+	history={
+		victory_points = { 3934 5 }
+		victory_points = { 6852 3 }
+		victory_points = { 6893 5 }
+		victory_points = { 934 5 }
+		owner = MAN
+		add_core_of = MAN
+		add_core_of = CHI
+		add_core_of = PRC
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 1
+		}
+	}
+
+	provinces={
+		934 3934 6852 6893 9788 9835 9927 11815 13618 13619 13620
+	}
+}

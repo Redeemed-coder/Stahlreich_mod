@@ -14,10 +14,15 @@ state = {
 		buildings = {
 			infrastructure = 2
 		}
+		victory_points = {
+			10571 5
+		}
 		add_core_of = MAN
 	}
 
-	provinces = {1724 1807 1842 3664 4290 4844 7748 7871 9659 10571 10577 10590 12559 12569 12638}
+	provinces = {
+		1842 3664 4290 4844 7748 9659 10571 10577 12559 12569 12638 13636
+	}
 
 	local_supplies = 0.0 
 }

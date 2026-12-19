@@ -1,0 +1,26 @@
+state={
+	id=1276
+	name="STATE_1276"
+	manpower = 2500000
+	state_category = town
+
+	resources={
+		coal = 5.000
+	}
+
+	history={
+		victory_points = { 783 5 }
+		owner = MAN
+		add_core_of = MAN
+		add_core_of = CHI
+		add_core_of = PRC
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 1
+		}
+	}
+
+	provinces={
+		783 3791 6811 9766 10376 11906 12482 13642
+	}
+}

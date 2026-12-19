@@ -1,0 +1,20 @@
+state={
+	id=1280
+	name="STATE_1280"
+	manpower = 900000
+	state_category = pastoral
+
+	history={
+		owner = MAN
+		add_core_of = MAN
+		add_core_of = CHI
+		add_core_of = PRC
+		buildings = {
+			infrastructure = 2
+		}
+	}
+
+	provinces={
+		1508 3877 3978 4514 10429 10499 12478 13622 13625
+	}
+}
