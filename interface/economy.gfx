@@ -1,0 +1,16 @@
+spriteTypes = {
+	spriteType = {
+		name = "GFX_icon_top_right_panel"
+		texturefile = "gfx/interface/economy/icon_top_right_panel.dds"
+	}
+	spriteType = {
+    name = "GFX_econ_credit_rating_icons"
+    texturefile = "gfx/interface/economy/credit_rating_icons.dds"
+    noOfFrames = 10
+}
+	spriteType = {
+		name = "GFX_econ_credit_rating"
+		texturefile = "gfx/interface/economy/credit_rating.dds" # ← 実際のファイル名に合わせる
+		noOfFrames = 10
+	}
+}

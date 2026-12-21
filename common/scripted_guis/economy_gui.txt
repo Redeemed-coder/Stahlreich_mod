@@ -1,0 +1,17 @@
+scripted_gui = {
+	economy_overlay_gui = {
+		context_type = player_context
+		parent_window_name = "countryinternationalmarketview"
+		window_name = "economy_custom_overlay"
+
+		visible = {
+			always = yes
+		}
+
+		properties = {
+			credit_rating_icon = {
+				frame = credit_rating
+			}
+		}
+	}
+}

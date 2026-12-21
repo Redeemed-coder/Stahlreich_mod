@@ -4,109 +4,703 @@ bitmapfonts = {
         name = "smartfont_cyan_24"
         fontfiles = { "gfx/fonts/hoi_24header" }
         color = 0xffa4fcff
-    }
+		textcolors = {
+		### Default Colors ###
+		F = { 178 201 194 } # New default
+		L = { 195 176 145 } # Tan (default for certain areas like bios)
+		D = { 89 199 194 }  # Default CRT blue color (Baby Blue)
+		M = { 35 206 255 }  # Light Neon Blue (old CRT default)
+
+		### Base Colors ###
+		W = { 255 255 255 } # White
+		B = { 47 138 135 }  # Blue
+		G = { 133 234 142 } # Green
+		R = { 224 130 130 } # Red
+		g = { 176 176 176 } # Gray
+		Y = { 220 218 80 }  # Yellow
+		H = { 220 218 80 }  # Duplicate yellow from basegame
+		O = { 234 161 14 }  # Orange
+		C = { 253 100 144 } # Hot Pink
+		P = { 169 27 79 }   # Pink
+		r = { 132 50 0 }    # Rust Brown
+		w = { 211 201 0 }   # Gold
+		e = { 146 0 0 }     # Dark Red
+		p = { 204 0 204 }   # Magenta
+		j = { 153 102 51 }  # Brown
+		S = { 255 128 114 } # Salmon
+		x = { 225 0 0 }     # ?ber-red
+		y = { 0 225 0 }     # ?ber-green
+		z = { 22 88 255 }   # ?ber-blue
+		l = { 147 112 219 } # Lavender
+		n = { 60 180 60 }   # Dark Green
+		q = { 65 65 65 }    # Darker Grey
+		Q = { 0 84 142 }    # Prussian Blue
+		I = { 116 71 209 }  # Deep Purple
+
+		### Tomsk GUI Colors ###
+		d = { 225 225 225 } # Gainsboro
+		m = { 0 174 239 }   # Deep Sky Blue
+		h = { 161 16 107 }  # Jazzberry Jam
+		s = { 137 137 137 } # Suva Gray
+
+		### Britain Parties ###
+		V = { 213 40 20 }	# Scarlet
+		E = { 152 40 92 }	# Purple
+		f = { 255 193 12 }	# Amber
+		i = { 46 60 169 }	# Cerulean Blue
+		J = { 213 87 57 }	# Light Orange
+		K = { 45 152 40 }	# Emerald Green
+		o = { 129 88 56 }	# Darker Brown
+		U = { 214 138 75 }	# Peru (Ideologues)
+
+		### Guangdong ###
+		A = { 0 108 114 }   # Teal (Government)
+		u = { 210 119 39 }  # Bitter Organe (Rioters)
+
+		### Branch Specific Colors ###
+		Z = { 128 48 56 }   # Reddish-Brown
+		X = { 188 54 68 }   # Lighter Reddish-Brown
+		$ = { 28 74 104 }   # Midnight Blue
+		< = { 85 119 198 }  # Havelock Blue
+		* = { 0 155 178 }   # Cyan
+		. = { 170 98 52 }   # Brown-Orange
+		, = { 135 120 74 }  # Brown-Green
+		& = { 89 132 97 }   # Dark Olive
+		a = { 60 114 240 }  # Royal Blue (PNM)
+		b = { 100 100 100 } # Dark Grey
+	}
+	}
     bitmapfont_override = {
         name = "smartfont_cyan_24"
         fontfiles = { "gfx/fonts/japanese/smartfont_cyan_24" }
         languages = { "l_japanese" }
         color = 0xffa4fcff
-    }
+
+}
     bitmapfont = {
         name = "smartfont_white_24"
         fontfiles = { "gfx/fonts/hoi_24header" }
         color = 0xffffffff
-    }
+		textcolors = {
+		### Default Colors ###
+		F = { 178 201 194 } # New default
+		L = { 195 176 145 } # Tan (default for certain areas like bios)
+		D = { 89 199 194 }  # Default CRT blue color (Baby Blue)
+		M = { 35 206 255 }  # Light Neon Blue (old CRT default)
+
+		### Base Colors ###
+		W = { 255 255 255 } # White
+		B = { 47 138 135 }  # Blue
+		G = { 133 234 142 } # Green
+		R = { 224 130 130 } # Red
+		g = { 176 176 176 } # Gray
+		Y = { 220 218 80 }  # Yellow
+		H = { 220 218 80 }  # Duplicate yellow from basegame
+		O = { 234 161 14 }  # Orange
+		C = { 253 100 144 } # Hot Pink
+		P = { 169 27 79 }   # Pink
+		r = { 132 50 0 }    # Rust Brown
+		w = { 211 201 0 }   # Gold
+		e = { 146 0 0 }     # Dark Red
+		p = { 204 0 204 }   # Magenta
+		j = { 153 102 51 }  # Brown
+		S = { 255 128 114 } # Salmon
+		x = { 225 0 0 }     # ?ber-red
+		y = { 0 225 0 }     # ?ber-green
+		z = { 22 88 255 }   # ?ber-blue
+		l = { 147 112 219 } # Lavender
+		n = { 60 180 60 }   # Dark Green
+		q = { 65 65 65 }    # Darker Grey
+		Q = { 0 84 142 }    # Prussian Blue
+		I = { 116 71 209 }  # Deep Purple
+
+		### Tomsk GUI Colors ###
+		d = { 225 225 225 } # Gainsboro
+		m = { 0 174 239 }   # Deep Sky Blue
+		h = { 161 16 107 }  # Jazzberry Jam
+		s = { 137 137 137 } # Suva Gray
+
+		### Britain Parties ###
+		V = { 213 40 20 }	# Scarlet
+		E = { 152 40 92 }	# Purple
+		f = { 255 193 12 }	# Amber
+		i = { 46 60 169 }	# Cerulean Blue
+		J = { 213 87 57 }	# Light Orange
+		K = { 45 152 40 }	# Emerald Green
+		o = { 129 88 56 }	# Darker Brown
+		U = { 214 138 75 }	# Peru (Ideologues)
+
+		### Guangdong ###
+		A = { 0 108 114 }   # Teal (Government)
+		u = { 210 119 39 }  # Bitter Organe (Rioters)
+
+		### Branch Specific Colors ###
+		Z = { 128 48 56 }   # Reddish-Brown
+		X = { 188 54 68 }   # Lighter Reddish-Brown
+		$ = { 28 74 104 }   # Midnight Blue
+		< = { 85 119 198 }  # Havelock Blue
+		* = { 0 155 178 }   # Cyan
+		. = { 170 98 52 }   # Brown-Orange
+		, = { 135 120 74 }  # Brown-Green
+		& = { 89 132 97 }   # Dark Olive
+		a = { 60 114 240 }  # Royal Blue (PNM)
+		b = { 100 100 100 } # Dark Grey
+	}
+	}
     bitmapfont_override = {
         name = "smartfont_white_24"
         fontfiles = { "gfx/fonts/japanese/smartfont_white_24" }
         languages = { "l_japanese" }
         color = 0xffffffff
-    }
+
+}
 
     # --- smartfont_20 ---
     bitmapfont = {
         name = "smartfont_cyan_20"
         fontfiles = { "gfx/fonts/hoi_24header" }
         color = 0xffa4fcff
-    }
+		textcolors = {
+		### Default Colors ###
+		F = { 178 201 194 } # New default
+		L = { 195 176 145 } # Tan (default for certain areas like bios)
+		D = { 89 199 194 }  # Default CRT blue color (Baby Blue)
+		M = { 35 206 255 }  # Light Neon Blue (old CRT default)
+
+		### Base Colors ###
+		W = { 255 255 255 } # White
+		B = { 47 138 135 }  # Blue
+		G = { 133 234 142 } # Green
+		R = { 224 130 130 } # Red
+		g = { 176 176 176 } # Gray
+		Y = { 220 218 80 }  # Yellow
+		H = { 220 218 80 }  # Duplicate yellow from basegame
+		O = { 234 161 14 }  # Orange
+		C = { 253 100 144 } # Hot Pink
+		P = { 169 27 79 }   # Pink
+		r = { 132 50 0 }    # Rust Brown
+		w = { 211 201 0 }   # Gold
+		e = { 146 0 0 }     # Dark Red
+		p = { 204 0 204 }   # Magenta
+		j = { 153 102 51 }  # Brown
+		S = { 255 128 114 } # Salmon
+		x = { 225 0 0 }     # ?ber-red
+		y = { 0 225 0 }     # ?ber-green
+		z = { 22 88 255 }   # ?ber-blue
+		l = { 147 112 219 } # Lavender
+		n = { 60 180 60 }   # Dark Green
+		q = { 65 65 65 }    # Darker Grey
+		Q = { 0 84 142 }    # Prussian Blue
+		I = { 116 71 209 }  # Deep Purple
+
+		### Tomsk GUI Colors ###
+		d = { 225 225 225 } # Gainsboro
+		m = { 0 174 239 }   # Deep Sky Blue
+		h = { 161 16 107 }  # Jazzberry Jam
+		s = { 137 137 137 } # Suva Gray
+
+		### Britain Parties ###
+		V = { 213 40 20 }	# Scarlet
+		E = { 152 40 92 }	# Purple
+		f = { 255 193 12 }	# Amber
+		i = { 46 60 169 }	# Cerulean Blue
+		J = { 213 87 57 }	# Light Orange
+		K = { 45 152 40 }	# Emerald Green
+		o = { 129 88 56 }	# Darker Brown
+		U = { 214 138 75 }	# Peru (Ideologues)
+
+		### Guangdong ###
+		A = { 0 108 114 }   # Teal (Government)
+		u = { 210 119 39 }  # Bitter Organe (Rioters)
+
+		### Branch Specific Colors ###
+		Z = { 128 48 56 }   # Reddish-Brown
+		X = { 188 54 68 }   # Lighter Reddish-Brown
+		$ = { 28 74 104 }   # Midnight Blue
+		< = { 85 119 198 }  # Havelock Blue
+		* = { 0 155 178 }   # Cyan
+		. = { 170 98 52 }   # Brown-Orange
+		, = { 135 120 74 }  # Brown-Green
+		& = { 89 132 97 }   # Dark Olive
+		a = { 60 114 240 }  # Royal Blue (PNM)
+		b = { 100 100 100 } # Dark Grey
+	}
+	}
     bitmapfont_override = {
         name = "smartfont_cyan_20"
         fontfiles = { "gfx/fonts/japanese/smartfont_cyan_20" }
         languages = { "l_japanese" }
         color = 0xffa4fcff
-    }
+
+}
     bitmapfont = {
         name = "smartfont_white_20"
         fontfiles = { "gfx/fonts/hoi_24header" }
         color = 0xffffffff
-    }
+		textcolors = {
+		### Default Colors ###
+		F = { 178 201 194 } # New default
+		L = { 195 176 145 } # Tan (default for certain areas like bios)
+		D = { 89 199 194 }  # Default CRT blue color (Baby Blue)
+		M = { 35 206 255 }  # Light Neon Blue (old CRT default)
+
+		### Base Colors ###
+		W = { 255 255 255 } # White
+		B = { 47 138 135 }  # Blue
+		G = { 133 234 142 } # Green
+		R = { 224 130 130 } # Red
+		g = { 176 176 176 } # Gray
+		Y = { 220 218 80 }  # Yellow
+		H = { 220 218 80 }  # Duplicate yellow from basegame
+		O = { 234 161 14 }  # Orange
+		C = { 253 100 144 } # Hot Pink
+		P = { 169 27 79 }   # Pink
+		r = { 132 50 0 }    # Rust Brown
+		w = { 211 201 0 }   # Gold
+		e = { 146 0 0 }     # Dark Red
+		p = { 204 0 204 }   # Magenta
+		j = { 153 102 51 }  # Brown
+		S = { 255 128 114 } # Salmon
+		x = { 225 0 0 }     # ?ber-red
+		y = { 0 225 0 }     # ?ber-green
+		z = { 22 88 255 }   # ?ber-blue
+		l = { 147 112 219 } # Lavender
+		n = { 60 180 60 }   # Dark Green
+		q = { 65 65 65 }    # Darker Grey
+		Q = { 0 84 142 }    # Prussian Blue
+		I = { 116 71 209 }  # Deep Purple
+
+		### Tomsk GUI Colors ###
+		d = { 225 225 225 } # Gainsboro
+		m = { 0 174 239 }   # Deep Sky Blue
+		h = { 161 16 107 }  # Jazzberry Jam
+		s = { 137 137 137 } # Suva Gray
+
+		### Britain Parties ###
+		V = { 213 40 20 }	# Scarlet
+		E = { 152 40 92 }	# Purple
+		f = { 255 193 12 }	# Amber
+		i = { 46 60 169 }	# Cerulean Blue
+		J = { 213 87 57 }	# Light Orange
+		K = { 45 152 40 }	# Emerald Green
+		o = { 129 88 56 }	# Darker Brown
+		U = { 214 138 75 }	# Peru (Ideologues)
+
+		### Guangdong ###
+		A = { 0 108 114 }   # Teal (Government)
+		u = { 210 119 39 }  # Bitter Organe (Rioters)
+
+		### Branch Specific Colors ###
+		Z = { 128 48 56 }   # Reddish-Brown
+		X = { 188 54 68 }   # Lighter Reddish-Brown
+		$ = { 28 74 104 }   # Midnight Blue
+		< = { 85 119 198 }  # Havelock Blue
+		* = { 0 155 178 }   # Cyan
+		. = { 170 98 52 }   # Brown-Orange
+		, = { 135 120 74 }  # Brown-Green
+		& = { 89 132 97 }   # Dark Olive
+		a = { 60 114 240 }  # Royal Blue (PNM)
+		b = { 100 100 100 } # Dark Grey
+	}
+	}
     bitmapfont_override = {
         name = "smartfont_white_20"
         fontfiles = { "gfx/fonts/japanese/smartfont_white_20" }
         languages = { "l_japanese" }
         color = 0xffffffff
-    }
+
+}
 
     # --- smartfont_18 ---
     bitmapfont = {
         name = "smartfont_cyan_18"
         fontfiles = { "gfx/fonts/hoi_18mbs" }
         color = 0xffa4fcff
-    }
+		textcolors = {
+		### Default Colors ###
+		F = { 178 201 194 } # New default
+		L = { 195 176 145 } # Tan (default for certain areas like bios)
+		D = { 89 199 194 }  # Default CRT blue color (Baby Blue)
+		M = { 35 206 255 }  # Light Neon Blue (old CRT default)
+
+		### Base Colors ###
+		W = { 255 255 255 } # White
+		B = { 47 138 135 }  # Blue
+		G = { 133 234 142 } # Green
+		R = { 224 130 130 } # Red
+		g = { 176 176 176 } # Gray
+		Y = { 220 218 80 }  # Yellow
+		H = { 220 218 80 }  # Duplicate yellow from basegame
+		O = { 234 161 14 }  # Orange
+		C = { 253 100 144 } # Hot Pink
+		P = { 169 27 79 }   # Pink
+		r = { 132 50 0 }    # Rust Brown
+		w = { 211 201 0 }   # Gold
+		e = { 146 0 0 }     # Dark Red
+		p = { 204 0 204 }   # Magenta
+		j = { 153 102 51 }  # Brown
+		S = { 255 128 114 } # Salmon
+		x = { 225 0 0 }     # ?ber-red
+		y = { 0 225 0 }     # ?ber-green
+		z = { 22 88 255 }   # ?ber-blue
+		l = { 147 112 219 } # Lavender
+		n = { 60 180 60 }   # Dark Green
+		q = { 65 65 65 }    # Darker Grey
+		Q = { 0 84 142 }    # Prussian Blue
+		I = { 116 71 209 }  # Deep Purple
+
+		### Tomsk GUI Colors ###
+		d = { 225 225 225 } # Gainsboro
+		m = { 0 174 239 }   # Deep Sky Blue
+		h = { 161 16 107 }  # Jazzberry Jam
+		s = { 137 137 137 } # Suva Gray
+
+		### Britain Parties ###
+		V = { 213 40 20 }	# Scarlet
+		E = { 152 40 92 }	# Purple
+		f = { 255 193 12 }	# Amber
+		i = { 46 60 169 }	# Cerulean Blue
+		J = { 213 87 57 }	# Light Orange
+		K = { 45 152 40 }	# Emerald Green
+		o = { 129 88 56 }	# Darker Brown
+		U = { 214 138 75 }	# Peru (Ideologues)
+
+		### Guangdong ###
+		A = { 0 108 114 }   # Teal (Government)
+		u = { 210 119 39 }  # Bitter Organe (Rioters)
+
+		### Branch Specific Colors ###
+		Z = { 128 48 56 }   # Reddish-Brown
+		X = { 188 54 68 }   # Lighter Reddish-Brown
+		$ = { 28 74 104 }   # Midnight Blue
+		< = { 85 119 198 }  # Havelock Blue
+		* = { 0 155 178 }   # Cyan
+		. = { 170 98 52 }   # Brown-Orange
+		, = { 135 120 74 }  # Brown-Green
+		& = { 89 132 97 }   # Dark Olive
+		a = { 60 114 240 }  # Royal Blue (PNM)
+		b = { 100 100 100 } # Dark Grey
+	}
+	}
     bitmapfont_override = {
         name = "smartfont_cyan_18"
         fontfiles = { "gfx/fonts/japanese/smartfont_cyan_18" }
         languages = { "l_japanese" }
         color = 0xffa4fcff
-    }
+
+}
     bitmapfont = {
         name = "smartfont_white_18"
         fontfiles = { "gfx/fonts/hoi_18mbs" }
         color = 0xffffffff
-    }
+		textcolors = {
+		### Default Colors ###
+		F = { 178 201 194 } # New default
+		L = { 195 176 145 } # Tan (default for certain areas like bios)
+		D = { 89 199 194 }  # Default CRT blue color (Baby Blue)
+		M = { 35 206 255 }  # Light Neon Blue (old CRT default)
+
+		### Base Colors ###
+		W = { 255 255 255 } # White
+		B = { 47 138 135 }  # Blue
+		G = { 133 234 142 } # Green
+		R = { 224 130 130 } # Red
+		g = { 176 176 176 } # Gray
+		Y = { 220 218 80 }  # Yellow
+		H = { 220 218 80 }  # Duplicate yellow from basegame
+		O = { 234 161 14 }  # Orange
+		C = { 253 100 144 } # Hot Pink
+		P = { 169 27 79 }   # Pink
+		r = { 132 50 0 }    # Rust Brown
+		w = { 211 201 0 }   # Gold
+		e = { 146 0 0 }     # Dark Red
+		p = { 204 0 204 }   # Magenta
+		j = { 153 102 51 }  # Brown
+		S = { 255 128 114 } # Salmon
+		x = { 225 0 0 }     # ?ber-red
+		y = { 0 225 0 }     # ?ber-green
+		z = { 22 88 255 }   # ?ber-blue
+		l = { 147 112 219 } # Lavender
+		n = { 60 180 60 }   # Dark Green
+		q = { 65 65 65 }    # Darker Grey
+		Q = { 0 84 142 }    # Prussian Blue
+		I = { 116 71 209 }  # Deep Purple
+
+		### Tomsk GUI Colors ###
+		d = { 225 225 225 } # Gainsboro
+		m = { 0 174 239 }   # Deep Sky Blue
+		h = { 161 16 107 }  # Jazzberry Jam
+		s = { 137 137 137 } # Suva Gray
+
+		### Britain Parties ###
+		V = { 213 40 20 }	# Scarlet
+		E = { 152 40 92 }	# Purple
+		f = { 255 193 12 }	# Amber
+		i = { 46 60 169 }	# Cerulean Blue
+		J = { 213 87 57 }	# Light Orange
+		K = { 45 152 40 }	# Emerald Green
+		o = { 129 88 56 }	# Darker Brown
+		U = { 214 138 75 }	# Peru (Ideologues)
+
+		### Guangdong ###
+		A = { 0 108 114 }   # Teal (Government)
+		u = { 210 119 39 }  # Bitter Organe (Rioters)
+
+		### Branch Specific Colors ###
+		Z = { 128 48 56 }   # Reddish-Brown
+		X = { 188 54 68 }   # Lighter Reddish-Brown
+		$ = { 28 74 104 }   # Midnight Blue
+		< = { 85 119 198 }  # Havelock Blue
+		* = { 0 155 178 }   # Cyan
+		. = { 170 98 52 }   # Brown-Orange
+		, = { 135 120 74 }  # Brown-Green
+		& = { 89 132 97 }   # Dark Olive
+		a = { 60 114 240 }  # Royal Blue (PNM)
+		b = { 100 100 100 } # Dark Grey
+	}
+	}
     bitmapfont_override = {
         name = "smartfont_white_18"
         fontfiles = { "gfx/fonts/japanese/smartfont_white_18" }
         languages = { "l_japanese" }
         color = 0xffffffff
-    }
+
+}
     bitmapfont = {
         name = "smartfont_map_18"
         fontfiles = { "gfx/fonts/hoi_20bs" }
         color = 0xffffffff
 		border_color = 0x00000000
-    }
+		textcolors = {
+		### Default Colors ###
+		F = { 178 201 194 } # New default
+		L = { 195 176 145 } # Tan (default for certain areas like bios)
+		D = { 89 199 194 }  # Default CRT blue color (Baby Blue)
+		M = { 35 206 255 }  # Light Neon Blue (old CRT default)
+
+		### Base Colors ###
+		W = { 255 255 255 } # White
+		B = { 47 138 135 }  # Blue
+		G = { 133 234 142 } # Green
+		R = { 224 130 130 } # Red
+		g = { 176 176 176 } # Gray
+		Y = { 220 218 80 }  # Yellow
+		H = { 220 218 80 }  # Duplicate yellow from basegame
+		O = { 234 161 14 }  # Orange
+		C = { 253 100 144 } # Hot Pink
+		P = { 169 27 79 }   # Pink
+		r = { 132 50 0 }    # Rust Brown
+		w = { 211 201 0 }   # Gold
+		e = { 146 0 0 }     # Dark Red
+		p = { 204 0 204 }   # Magenta
+		j = { 153 102 51 }  # Brown
+		S = { 255 128 114 } # Salmon
+		x = { 225 0 0 }     # ?ber-red
+		y = { 0 225 0 }     # ?ber-green
+		z = { 22 88 255 }   # ?ber-blue
+		l = { 147 112 219 } # Lavender
+		n = { 60 180 60 }   # Dark Green
+		q = { 65 65 65 }    # Darker Grey
+		Q = { 0 84 142 }    # Prussian Blue
+		I = { 116 71 209 }  # Deep Purple
+
+		### Tomsk GUI Colors ###
+		d = { 225 225 225 } # Gainsboro
+		m = { 0 174 239 }   # Deep Sky Blue
+		h = { 161 16 107 }  # Jazzberry Jam
+		s = { 137 137 137 } # Suva Gray
+
+		### Britain Parties ###
+		V = { 213 40 20 }	# Scarlet
+		E = { 152 40 92 }	# Purple
+		f = { 255 193 12 }	# Amber
+		i = { 46 60 169 }	# Cerulean Blue
+		J = { 213 87 57 }	# Light Orange
+		K = { 45 152 40 }	# Emerald Green
+		o = { 129 88 56 }	# Darker Brown
+		U = { 214 138 75 }	# Peru (Ideologues)
+
+		### Guangdong ###
+		A = { 0 108 114 }   # Teal (Government)
+		u = { 210 119 39 }  # Bitter Organe (Rioters)
+
+		### Branch Specific Colors ###
+		Z = { 128 48 56 }   # Reddish-Brown
+		X = { 188 54 68 }   # Lighter Reddish-Brown
+		$ = { 28 74 104 }   # Midnight Blue
+		< = { 85 119 198 }  # Havelock Blue
+		* = { 0 155 178 }   # Cyan
+		. = { 170 98 52 }   # Brown-Orange
+		, = { 135 120 74 }  # Brown-Green
+		& = { 89 132 97 }   # Dark Olive
+		a = { 60 114 240 }  # Royal Blue (PNM)
+		b = { 100 100 100 } # Dark Grey
+	}
+	}
     bitmapfont_override = {
         name = "smartfont_map_18"
         fontfiles = { "gfx/fonts/japanese/smartfont_map_18" }
         languages = { "l_japanese" }
         color = 0xffffffff
 		border_color = 0x00000000
-    }
+
+}
 
     # --- smartfont_16 ---
     bitmapfont = {
         name = "smartfont_cyan_16"
         fontfiles = { "gfx/fonts/hoi_16mbs" }
         color = 0xffa4fcff
-    }
+		textcolors = {
+		### Default Colors ###
+		F = { 178 201 194 } # New default
+		L = { 195 176 145 } # Tan (default for certain areas like bios)
+		D = { 89 199 194 }  # Default CRT blue color (Baby Blue)
+		M = { 35 206 255 }  # Light Neon Blue (old CRT default)
+
+		### Base Colors ###
+		W = { 255 255 255 } # White
+		B = { 47 138 135 }  # Blue
+		G = { 133 234 142 } # Green
+		R = { 224 130 130 } # Red
+		g = { 176 176 176 } # Gray
+		Y = { 220 218 80 }  # Yellow
+		H = { 220 218 80 }  # Duplicate yellow from basegame
+		O = { 234 161 14 }  # Orange
+		C = { 253 100 144 } # Hot Pink
+		P = { 169 27 79 }   # Pink
+		r = { 132 50 0 }    # Rust Brown
+		w = { 211 201 0 }   # Gold
+		e = { 146 0 0 }     # Dark Red
+		p = { 204 0 204 }   # Magenta
+		j = { 153 102 51 }  # Brown
+		S = { 255 128 114 } # Salmon
+		x = { 225 0 0 }     # ?ber-red
+		y = { 0 225 0 }     # ?ber-green
+		z = { 22 88 255 }   # ?ber-blue
+		l = { 147 112 219 } # Lavender
+		n = { 60 180 60 }   # Dark Green
+		q = { 65 65 65 }    # Darker Grey
+		Q = { 0 84 142 }    # Prussian Blue
+		I = { 116 71 209 }  # Deep Purple
+
+		### Tomsk GUI Colors ###
+		d = { 225 225 225 } # Gainsboro
+		m = { 0 174 239 }   # Deep Sky Blue
+		h = { 161 16 107 }  # Jazzberry Jam
+		s = { 137 137 137 } # Suva Gray
+
+		### Britain Parties ###
+		V = { 213 40 20 }	# Scarlet
+		E = { 152 40 92 }	# Purple
+		f = { 255 193 12 }	# Amber
+		i = { 46 60 169 }	# Cerulean Blue
+		J = { 213 87 57 }	# Light Orange
+		K = { 45 152 40 }	# Emerald Green
+		o = { 129 88 56 }	# Darker Brown
+		U = { 214 138 75 }	# Peru (Ideologues)
+
+		### Guangdong ###
+		A = { 0 108 114 }   # Teal (Government)
+		u = { 210 119 39 }  # Bitter Organe (Rioters)
+
+		### Branch Specific Colors ###
+		Z = { 128 48 56 }   # Reddish-Brown
+		X = { 188 54 68 }   # Lighter Reddish-Brown
+		$ = { 28 74 104 }   # Midnight Blue
+		< = { 85 119 198 }  # Havelock Blue
+		* = { 0 155 178 }   # Cyan
+		. = { 170 98 52 }   # Brown-Orange
+		, = { 135 120 74 }  # Brown-Green
+		& = { 89 132 97 }   # Dark Olive
+		a = { 60 114 240 }  # Royal Blue (PNM)
+		b = { 100 100 100 } # Dark Grey
+	}
+	}
     bitmapfont_override = {
         name = "smartfont_cyan_16"
         fontfiles = { "gfx/fonts/japanese/smartfont_cyan_16" }
         languages = { "l_japanese" }
         color = 0xffa4fcff
-    }
+
+}
     bitmapfont = {
         name = "smartfont_white_16"
         fontfiles = { "gfx/fonts/hoi_16mbs" }
         color = 0xffffffff
-    }
+		textcolors = {
+		### Default Colors ###
+		F = { 178 201 194 } # New default
+		L = { 195 176 145 } # Tan (default for certain areas like bios)
+		D = { 89 199 194 }  # Default CRT blue color (Baby Blue)
+		M = { 35 206 255 }  # Light Neon Blue (old CRT default)
+
+		### Base Colors ###
+		W = { 255 255 255 } # White
+		B = { 47 138 135 }  # Blue
+		G = { 133 234 142 } # Green
+		R = { 224 130 130 } # Red
+		g = { 176 176 176 } # Gray
+		Y = { 220 218 80 }  # Yellow
+		H = { 220 218 80 }  # Duplicate yellow from basegame
+		O = { 234 161 14 }  # Orange
+		C = { 253 100 144 } # Hot Pink
+		P = { 169 27 79 }   # Pink
+		r = { 132 50 0 }    # Rust Brown
+		w = { 211 201 0 }   # Gold
+		e = { 146 0 0 }     # Dark Red
+		p = { 204 0 204 }   # Magenta
+		j = { 153 102 51 }  # Brown
+		S = { 255 128 114 } # Salmon
+		x = { 225 0 0 }     # ?ber-red
+		y = { 0 225 0 }     # ?ber-green
+		z = { 22 88 255 }   # ?ber-blue
+		l = { 147 112 219 } # Lavender
+		n = { 60 180 60 }   # Dark Green
+		q = { 65 65 65 }    # Darker Grey
+		Q = { 0 84 142 }    # Prussian Blue
+		I = { 116 71 209 }  # Deep Purple
+
+		### Tomsk GUI Colors ###
+		d = { 225 225 225 } # Gainsboro
+		m = { 0 174 239 }   # Deep Sky Blue
+		h = { 161 16 107 }  # Jazzberry Jam
+		s = { 137 137 137 } # Suva Gray
+
+		### Britain Parties ###
+		V = { 213 40 20 }	# Scarlet
+		E = { 152 40 92 }	# Purple
+		f = { 255 193 12 }	# Amber
+		i = { 46 60 169 }	# Cerulean Blue
+		J = { 213 87 57 }	# Light Orange
+		K = { 45 152 40 }	# Emerald Green
+		o = { 129 88 56 }	# Darker Brown
+		U = { 214 138 75 }	# Peru (Ideologues)
+
+		### Guangdong ###
+		A = { 0 108 114 }   # Teal (Government)
+		u = { 210 119 39 }  # Bitter Organe (Rioters)
+
+		### Branch Specific Colors ###
+		Z = { 128 48 56 }   # Reddish-Brown
+		X = { 188 54 68 }   # Lighter Reddish-Brown
+		$ = { 28 74 104 }   # Midnight Blue
+		< = { 85 119 198 }  # Havelock Blue
+		* = { 0 155 178 }   # Cyan
+		. = { 170 98 52 }   # Brown-Orange
+		, = { 135 120 74 }  # Brown-Green
+		& = { 89 132 97 }   # Dark Olive
+		a = { 60 114 240 }  # Royal Blue (PNM)
+		b = { 100 100 100 } # Dark Grey
+	}
+	}
     bitmapfont_override = {
         name = "smartfont_white_16"
         fontfiles = { "gfx/fonts/japanese/smartfont_white_16" }
         languages = { "l_japanese" }
         color = 0xffffffff
-    }
+
+}
 
     # --- smartfont_15 ---
     bitmapfont = {
@@ -114,100 +708,623 @@ bitmapfonts = {
         fontfiles = { "gfx/fonts/hoi_16mbs" }
         color = 0xffa4fcff
 		textcolors = {
-			G = { 164 255 177 }
-			R = { 255 164 164 }
-			Y = { 255 245 164 }
-        }
-    }
+		### Default Colors ###
+		F = { 178 201 194 } # New default
+		L = { 195 176 145 } # Tan (default for certain areas like bios)
+		D = { 89 199 194 }  # Default CRT blue color (Baby Blue)
+		M = { 35 206 255 }  # Light Neon Blue (old CRT default)
+
+		### Base Colors ###
+		W = { 255 255 255 } # White
+		B = { 47 138 135 }  # Blue
+		G = { 133 234 142 } # Green
+		R = { 224 130 130 } # Red
+		g = { 176 176 176 } # Gray
+		Y = { 220 218 80 }  # Yellow
+		H = { 220 218 80 }  # Duplicate yellow from basegame
+		O = { 234 161 14 }  # Orange
+		C = { 253 100 144 } # Hot Pink
+		P = { 169 27 79 }   # Pink
+		r = { 132 50 0 }    # Rust Brown
+		w = { 211 201 0 }   # Gold
+		e = { 146 0 0 }     # Dark Red
+		p = { 204 0 204 }   # Magenta
+		j = { 153 102 51 }  # Brown
+		S = { 255 128 114 } # Salmon
+		x = { 225 0 0 }     # ?ber-red
+		y = { 0 225 0 }     # ?ber-green
+		z = { 22 88 255 }   # ?ber-blue
+		l = { 147 112 219 } # Lavender
+		n = { 60 180 60 }   # Dark Green
+		q = { 65 65 65 }    # Darker Grey
+		Q = { 0 84 142 }    # Prussian Blue
+		I = { 116 71 209 }  # Deep Purple
+
+		### Tomsk GUI Colors ###
+		d = { 225 225 225 } # Gainsboro
+		m = { 0 174 239 }   # Deep Sky Blue
+		h = { 161 16 107 }  # Jazzberry Jam
+		s = { 137 137 137 } # Suva Gray
+
+		### Britain Parties ###
+		V = { 213 40 20 }	# Scarlet
+		E = { 152 40 92 }	# Purple
+		f = { 255 193 12 }	# Amber
+		i = { 46 60 169 }	# Cerulean Blue
+		J = { 213 87 57 }	# Light Orange
+		K = { 45 152 40 }	# Emerald Green
+		o = { 129 88 56 }	# Darker Brown
+		U = { 214 138 75 }	# Peru (Ideologues)
+
+		### Guangdong ###
+		A = { 0 108 114 }   # Teal (Government)
+		u = { 210 119 39 }  # Bitter Organe (Rioters)
+
+		### Branch Specific Colors ###
+		Z = { 128 48 56 }   # Reddish-Brown
+		X = { 188 54 68 }   # Lighter Reddish-Brown
+		$ = { 28 74 104 }   # Midnight Blue
+		< = { 85 119 198 }  # Havelock Blue
+		* = { 0 155 178 }   # Cyan
+		. = { 170 98 52 }   # Brown-Orange
+		, = { 135 120 74 }  # Brown-Green
+		& = { 89 132 97 }   # Dark Olive
+		a = { 60 114 240 }  # Royal Blue (PNM)
+		b = { 100 100 100 } # Dark Grey
+	}
+	}
     bitmapfont_override = {
         name = "smartfont_cyan_15"
         fontfiles = { "gfx/fonts/japanese/smartfont_cyan_15" }
         languages = { "l_japanese" }
         color = 0xffa4fcff
-    }
+
+}
     bitmapfont = {
         name = "smartfont_white_15"
         fontfiles = { "gfx/fonts/hoi_16mbs" }
         color = 0xffffffff
-    }
+		textcolors = {
+		### Default Colors ###
+		F = { 178 201 194 } # New default
+		L = { 195 176 145 } # Tan (default for certain areas like bios)
+		D = { 89 199 194 }  # Default CRT blue color (Baby Blue)
+		M = { 35 206 255 }  # Light Neon Blue (old CRT default)
+
+		### Base Colors ###
+		W = { 255 255 255 } # White
+		B = { 47 138 135 }  # Blue
+		G = { 133 234 142 } # Green
+		R = { 224 130 130 } # Red
+		g = { 176 176 176 } # Gray
+		Y = { 220 218 80 }  # Yellow
+		H = { 220 218 80 }  # Duplicate yellow from basegame
+		O = { 234 161 14 }  # Orange
+		C = { 253 100 144 } # Hot Pink
+		P = { 169 27 79 }   # Pink
+		r = { 132 50 0 }    # Rust Brown
+		w = { 211 201 0 }   # Gold
+		e = { 146 0 0 }     # Dark Red
+		p = { 204 0 204 }   # Magenta
+		j = { 153 102 51 }  # Brown
+		S = { 255 128 114 } # Salmon
+		x = { 225 0 0 }     # ?ber-red
+		y = { 0 225 0 }     # ?ber-green
+		z = { 22 88 255 }   # ?ber-blue
+		l = { 147 112 219 } # Lavender
+		n = { 60 180 60 }   # Dark Green
+		q = { 65 65 65 }    # Darker Grey
+		Q = { 0 84 142 }    # Prussian Blue
+		I = { 116 71 209 }  # Deep Purple
+
+		### Tomsk GUI Colors ###
+		d = { 225 225 225 } # Gainsboro
+		m = { 0 174 239 }   # Deep Sky Blue
+		h = { 161 16 107 }  # Jazzberry Jam
+		s = { 137 137 137 } # Suva Gray
+
+		### Britain Parties ###
+		V = { 213 40 20 }	# Scarlet
+		E = { 152 40 92 }	# Purple
+		f = { 255 193 12 }	# Amber
+		i = { 46 60 169 }	# Cerulean Blue
+		J = { 213 87 57 }	# Light Orange
+		K = { 45 152 40 }	# Emerald Green
+		o = { 129 88 56 }	# Darker Brown
+		U = { 214 138 75 }	# Peru (Ideologues)
+
+		### Guangdong ###
+		A = { 0 108 114 }   # Teal (Government)
+		u = { 210 119 39 }  # Bitter Organe (Rioters)
+
+		### Branch Specific Colors ###
+		Z = { 128 48 56 }   # Reddish-Brown
+		X = { 188 54 68 }   # Lighter Reddish-Brown
+		$ = { 28 74 104 }   # Midnight Blue
+		< = { 85 119 198 }  # Havelock Blue
+		* = { 0 155 178 }   # Cyan
+		. = { 170 98 52 }   # Brown-Orange
+		, = { 135 120 74 }  # Brown-Green
+		& = { 89 132 97 }   # Dark Olive
+		a = { 60 114 240 }  # Royal Blue (PNM)
+		b = { 100 100 100 } # Dark Grey
+	}
+	}
     bitmapfont_override = {
         name = "smartfont_white_15"
         fontfiles = { "gfx/fonts/japanese/smartfont_white_15" }
         languages = { "l_japanese" }
         color = 0xffffffff
-    }
+
+}
 
     # --- smartfont_14 ---
     bitmapfont = {
         name = "smartfont_cyan_14"
         fontfiles = { "gfx/fonts/hoi_16mbs" }
         color = 0xffa4fcff
-    }
+		textcolors = {
+		### Default Colors ###
+		F = { 178 201 194 } # New default
+		L = { 195 176 145 } # Tan (default for certain areas like bios)
+		D = { 89 199 194 }  # Default CRT blue color (Baby Blue)
+		M = { 35 206 255 }  # Light Neon Blue (old CRT default)
+
+		### Base Colors ###
+		W = { 255 255 255 } # White
+		B = { 47 138 135 }  # Blue
+		G = { 133 234 142 } # Green
+		R = { 224 130 130 } # Red
+		g = { 176 176 176 } # Gray
+		Y = { 220 218 80 }  # Yellow
+		H = { 220 218 80 }  # Duplicate yellow from basegame
+		O = { 234 161 14 }  # Orange
+		C = { 253 100 144 } # Hot Pink
+		P = { 169 27 79 }   # Pink
+		r = { 132 50 0 }    # Rust Brown
+		w = { 211 201 0 }   # Gold
+		e = { 146 0 0 }     # Dark Red
+		p = { 204 0 204 }   # Magenta
+		j = { 153 102 51 }  # Brown
+		S = { 255 128 114 } # Salmon
+		x = { 225 0 0 }     # ?ber-red
+		y = { 0 225 0 }     # ?ber-green
+		z = { 22 88 255 }   # ?ber-blue
+		l = { 147 112 219 } # Lavender
+		n = { 60 180 60 }   # Dark Green
+		q = { 65 65 65 }    # Darker Grey
+		Q = { 0 84 142 }    # Prussian Blue
+		I = { 116 71 209 }  # Deep Purple
+
+		### Tomsk GUI Colors ###
+		d = { 225 225 225 } # Gainsboro
+		m = { 0 174 239 }   # Deep Sky Blue
+		h = { 161 16 107 }  # Jazzberry Jam
+		s = { 137 137 137 } # Suva Gray
+
+		### Britain Parties ###
+		V = { 213 40 20 }	# Scarlet
+		E = { 152 40 92 }	# Purple
+		f = { 255 193 12 }	# Amber
+		i = { 46 60 169 }	# Cerulean Blue
+		J = { 213 87 57 }	# Light Orange
+		K = { 45 152 40 }	# Emerald Green
+		o = { 129 88 56 }	# Darker Brown
+		U = { 214 138 75 }	# Peru (Ideologues)
+
+		### Guangdong ###
+		A = { 0 108 114 }   # Teal (Government)
+		u = { 210 119 39 }  # Bitter Organe (Rioters)
+
+		### Branch Specific Colors ###
+		Z = { 128 48 56 }   # Reddish-Brown
+		X = { 188 54 68 }   # Lighter Reddish-Brown
+		$ = { 28 74 104 }   # Midnight Blue
+		< = { 85 119 198 }  # Havelock Blue
+		* = { 0 155 178 }   # Cyan
+		. = { 170 98 52 }   # Brown-Orange
+		, = { 135 120 74 }  # Brown-Green
+		& = { 89 132 97 }   # Dark Olive
+		a = { 60 114 240 }  # Royal Blue (PNM)
+		b = { 100 100 100 } # Dark Grey
+	}
+	}
     bitmapfont_override = {
         name = "smartfont_cyan_14"
         fontfiles = { "gfx/fonts/japanese/smartfont_cyan_14" }
         languages = { "l_japanese" }
         color = 0xffa4fcff
-    }
+
+}
     bitmapfont = {
         name = "smartfont_white_14"
         fontfiles = { "gfx/fonts/hoi_16mbs" }
         color = 0xffffffff
-    }
+		textcolors = {
+		### Default Colors ###
+		F = { 178 201 194 } # New default
+		L = { 195 176 145 } # Tan (default for certain areas like bios)
+		D = { 89 199 194 }  # Default CRT blue color (Baby Blue)
+		M = { 35 206 255 }  # Light Neon Blue (old CRT default)
+
+		### Base Colors ###
+		W = { 255 255 255 } # White
+		B = { 47 138 135 }  # Blue
+		G = { 133 234 142 } # Green
+		R = { 224 130 130 } # Red
+		g = { 176 176 176 } # Gray
+		Y = { 220 218 80 }  # Yellow
+		H = { 220 218 80 }  # Duplicate yellow from basegame
+		O = { 234 161 14 }  # Orange
+		C = { 253 100 144 } # Hot Pink
+		P = { 169 27 79 }   # Pink
+		r = { 132 50 0 }    # Rust Brown
+		w = { 211 201 0 }   # Gold
+		e = { 146 0 0 }     # Dark Red
+		p = { 204 0 204 }   # Magenta
+		j = { 153 102 51 }  # Brown
+		S = { 255 128 114 } # Salmon
+		x = { 225 0 0 }     # ?ber-red
+		y = { 0 225 0 }     # ?ber-green
+		z = { 22 88 255 }   # ?ber-blue
+		l = { 147 112 219 } # Lavender
+		n = { 60 180 60 }   # Dark Green
+		q = { 65 65 65 }    # Darker Grey
+		Q = { 0 84 142 }    # Prussian Blue
+		I = { 116 71 209 }  # Deep Purple
+
+		### Tomsk GUI Colors ###
+		d = { 225 225 225 } # Gainsboro
+		m = { 0 174 239 }   # Deep Sky Blue
+		h = { 161 16 107 }  # Jazzberry Jam
+		s = { 137 137 137 } # Suva Gray
+
+		### Britain Parties ###
+		V = { 213 40 20 }	# Scarlet
+		E = { 152 40 92 }	# Purple
+		f = { 255 193 12 }	# Amber
+		i = { 46 60 169 }	# Cerulean Blue
+		J = { 213 87 57 }	# Light Orange
+		K = { 45 152 40 }	# Emerald Green
+		o = { 129 88 56 }	# Darker Brown
+		U = { 214 138 75 }	# Peru (Ideologues)
+
+		### Guangdong ###
+		A = { 0 108 114 }   # Teal (Government)
+		u = { 210 119 39 }  # Bitter Organe (Rioters)
+
+		### Branch Specific Colors ###
+		Z = { 128 48 56 }   # Reddish-Brown
+		X = { 188 54 68 }   # Lighter Reddish-Brown
+		$ = { 28 74 104 }   # Midnight Blue
+		< = { 85 119 198 }  # Havelock Blue
+		* = { 0 155 178 }   # Cyan
+		. = { 170 98 52 }   # Brown-Orange
+		, = { 135 120 74 }  # Brown-Green
+		& = { 89 132 97 }   # Dark Olive
+		a = { 60 114 240 }  # Royal Blue (PNM)
+		b = { 100 100 100 } # Dark Grey
+	}
+	}
     bitmapfont_override = {
         name = "smartfont_white_14"
         fontfiles = { "gfx/fonts/japanese/smartfont_white_14" }
         languages = { "l_japanese" }
         color = 0xffffffff
-    }
+
+}
 
     # --- smartfont_13 ---
     bitmapfont = {
         name = "smartfont_cyan_13"
         fontfiles = { "gfx/fonts/hoi_16mbs" }
         color = 0xffa4fcff
-    }
+		textcolors = {
+		### Default Colors ###
+		F = { 178 201 194 } # New default
+		L = { 195 176 145 } # Tan (default for certain areas like bios)
+		D = { 89 199 194 }  # Default CRT blue color (Baby Blue)
+		M = { 35 206 255 }  # Light Neon Blue (old CRT default)
+
+		### Base Colors ###
+		W = { 255 255 255 } # White
+		B = { 47 138 135 }  # Blue
+		G = { 133 234 142 } # Green
+		R = { 224 130 130 } # Red
+		g = { 176 176 176 } # Gray
+		Y = { 220 218 80 }  # Yellow
+		H = { 220 218 80 }  # Duplicate yellow from basegame
+		O = { 234 161 14 }  # Orange
+		C = { 253 100 144 } # Hot Pink
+		P = { 169 27 79 }   # Pink
+		r = { 132 50 0 }    # Rust Brown
+		w = { 211 201 0 }   # Gold
+		e = { 146 0 0 }     # Dark Red
+		p = { 204 0 204 }   # Magenta
+		j = { 153 102 51 }  # Brown
+		S = { 255 128 114 } # Salmon
+		x = { 225 0 0 }     # ?ber-red
+		y = { 0 225 0 }     # ?ber-green
+		z = { 22 88 255 }   # ?ber-blue
+		l = { 147 112 219 } # Lavender
+		n = { 60 180 60 }   # Dark Green
+		q = { 65 65 65 }    # Darker Grey
+		Q = { 0 84 142 }    # Prussian Blue
+		I = { 116 71 209 }  # Deep Purple
+
+		### Tomsk GUI Colors ###
+		d = { 225 225 225 } # Gainsboro
+		m = { 0 174 239 }   # Deep Sky Blue
+		h = { 161 16 107 }  # Jazzberry Jam
+		s = { 137 137 137 } # Suva Gray
+
+		### Britain Parties ###
+		V = { 213 40 20 }	# Scarlet
+		E = { 152 40 92 }	# Purple
+		f = { 255 193 12 }	# Amber
+		i = { 46 60 169 }	# Cerulean Blue
+		J = { 213 87 57 }	# Light Orange
+		K = { 45 152 40 }	# Emerald Green
+		o = { 129 88 56 }	# Darker Brown
+		U = { 214 138 75 }	# Peru (Ideologues)
+
+		### Guangdong ###
+		A = { 0 108 114 }   # Teal (Government)
+		u = { 210 119 39 }  # Bitter Organe (Rioters)
+
+		### Branch Specific Colors ###
+		Z = { 128 48 56 }   # Reddish-Brown
+		X = { 188 54 68 }   # Lighter Reddish-Brown
+		$ = { 28 74 104 }   # Midnight Blue
+		< = { 85 119 198 }  # Havelock Blue
+		* = { 0 155 178 }   # Cyan
+		. = { 170 98 52 }   # Brown-Orange
+		, = { 135 120 74 }  # Brown-Green
+		& = { 89 132 97 }   # Dark Olive
+		a = { 60 114 240 }  # Royal Blue (PNM)
+		b = { 100 100 100 } # Dark Grey
+	}
+	}
     bitmapfont_override = {
         name = "smartfont_cyan_13"
         fontfiles = { "gfx/fonts/japanese/smartfont_cyan_13" }
         languages = { "l_japanese" }
         color = 0xffa4fcff
-    }
+
+}
     bitmapfont = {
         name = "smartfont_white_13"
         fontfiles = { "gfx/fonts/hoi_16mbs" }
         color = 0xffffffff
-    }
+		textcolors = {
+		### Default Colors ###
+		F = { 178 201 194 } # New default
+		L = { 195 176 145 } # Tan (default for certain areas like bios)
+		D = { 89 199 194 }  # Default CRT blue color (Baby Blue)
+		M = { 35 206 255 }  # Light Neon Blue (old CRT default)
+
+		### Base Colors ###
+		W = { 255 255 255 } # White
+		B = { 47 138 135 }  # Blue
+		G = { 133 234 142 } # Green
+		R = { 224 130 130 } # Red
+		g = { 176 176 176 } # Gray
+		Y = { 220 218 80 }  # Yellow
+		H = { 220 218 80 }  # Duplicate yellow from basegame
+		O = { 234 161 14 }  # Orange
+		C = { 253 100 144 } # Hot Pink
+		P = { 169 27 79 }   # Pink
+		r = { 132 50 0 }    # Rust Brown
+		w = { 211 201 0 }   # Gold
+		e = { 146 0 0 }     # Dark Red
+		p = { 204 0 204 }   # Magenta
+		j = { 153 102 51 }  # Brown
+		S = { 255 128 114 } # Salmon
+		x = { 225 0 0 }     # ?ber-red
+		y = { 0 225 0 }     # ?ber-green
+		z = { 22 88 255 }   # ?ber-blue
+		l = { 147 112 219 } # Lavender
+		n = { 60 180 60 }   # Dark Green
+		q = { 65 65 65 }    # Darker Grey
+		Q = { 0 84 142 }    # Prussian Blue
+		I = { 116 71 209 }  # Deep Purple
+
+		### Tomsk GUI Colors ###
+		d = { 225 225 225 } # Gainsboro
+		m = { 0 174 239 }   # Deep Sky Blue
+		h = { 161 16 107 }  # Jazzberry Jam
+		s = { 137 137 137 } # Suva Gray
+
+		### Britain Parties ###
+		V = { 213 40 20 }	# Scarlet
+		E = { 152 40 92 }	# Purple
+		f = { 255 193 12 }	# Amber
+		i = { 46 60 169 }	# Cerulean Blue
+		J = { 213 87 57 }	# Light Orange
+		K = { 45 152 40 }	# Emerald Green
+		o = { 129 88 56 }	# Darker Brown
+		U = { 214 138 75 }	# Peru (Ideologues)
+
+		### Guangdong ###
+		A = { 0 108 114 }   # Teal (Government)
+		u = { 210 119 39 }  # Bitter Organe (Rioters)
+
+		### Branch Specific Colors ###
+		Z = { 128 48 56 }   # Reddish-Brown
+		X = { 188 54 68 }   # Lighter Reddish-Brown
+		$ = { 28 74 104 }   # Midnight Blue
+		< = { 85 119 198 }  # Havelock Blue
+		* = { 0 155 178 }   # Cyan
+		. = { 170 98 52 }   # Brown-Orange
+		, = { 135 120 74 }  # Brown-Green
+		& = { 89 132 97 }   # Dark Olive
+		a = { 60 114 240 }  # Royal Blue (PNM)
+		b = { 100 100 100 } # Dark Grey
+	}
+	}
     bitmapfont_override = {
         name = "smartfont_white_13"
         fontfiles = { "gfx/fonts/japanese/smartfont_white_13" }
         languages = { "l_japanese" }
         color = 0xffffffff
-    }
+
+}
 
     # --- smartfont_12 ---
     bitmapfont = {
         name = "smartfont_cyan_12"
         fontfiles = { "gfx/fonts/hoi_16mbs" }
         color = 0xffa4fcff
-    }
+		textcolors = {
+		### Default Colors ###
+		F = { 178 201 194 } # New default
+		L = { 195 176 145 } # Tan (default for certain areas like bios)
+		D = { 89 199 194 }  # Default CRT blue color (Baby Blue)
+		M = { 35 206 255 }  # Light Neon Blue (old CRT default)
+
+		### Base Colors ###
+		W = { 255 255 255 } # White
+		B = { 47 138 135 }  # Blue
+		G = { 133 234 142 } # Green
+		R = { 224 130 130 } # Red
+		g = { 176 176 176 } # Gray
+		Y = { 220 218 80 }  # Yellow
+		H = { 220 218 80 }  # Duplicate yellow from basegame
+		O = { 234 161 14 }  # Orange
+		C = { 253 100 144 } # Hot Pink
+		P = { 169 27 79 }   # Pink
+		r = { 132 50 0 }    # Rust Brown
+		w = { 211 201 0 }   # Gold
+		e = { 146 0 0 }     # Dark Red
+		p = { 204 0 204 }   # Magenta
+		j = { 153 102 51 }  # Brown
+		S = { 255 128 114 } # Salmon
+		x = { 225 0 0 }     # ?ber-red
+		y = { 0 225 0 }     # ?ber-green
+		z = { 22 88 255 }   # ?ber-blue
+		l = { 147 112 219 } # Lavender
+		n = { 60 180 60 }   # Dark Green
+		q = { 65 65 65 }    # Darker Grey
+		Q = { 0 84 142 }    # Prussian Blue
+		I = { 116 71 209 }  # Deep Purple
+
+		### Tomsk GUI Colors ###
+		d = { 225 225 225 } # Gainsboro
+		m = { 0 174 239 }   # Deep Sky Blue
+		h = { 161 16 107 }  # Jazzberry Jam
+		s = { 137 137 137 } # Suva Gray
+
+		### Britain Parties ###
+		V = { 213 40 20 }	# Scarlet
+		E = { 152 40 92 }	# Purple
+		f = { 255 193 12 }	# Amber
+		i = { 46 60 169 }	# Cerulean Blue
+		J = { 213 87 57 }	# Light Orange
+		K = { 45 152 40 }	# Emerald Green
+		o = { 129 88 56 }	# Darker Brown
+		U = { 214 138 75 }	# Peru (Ideologues)
+
+		### Guangdong ###
+		A = { 0 108 114 }   # Teal (Government)
+		u = { 210 119 39 }  # Bitter Organe (Rioters)
+
+		### Branch Specific Colors ###
+		Z = { 128 48 56 }   # Reddish-Brown
+		X = { 188 54 68 }   # Lighter Reddish-Brown
+		$ = { 28 74 104 }   # Midnight Blue
+		< = { 85 119 198 }  # Havelock Blue
+		* = { 0 155 178 }   # Cyan
+		. = { 170 98 52 }   # Brown-Orange
+		, = { 135 120 74 }  # Brown-Green
+		& = { 89 132 97 }   # Dark Olive
+		a = { 60 114 240 }  # Royal Blue (PNM)
+		b = { 100 100 100 } # Dark Grey
+	}
+	}
     bitmapfont_override = {
         name = "smartfont_cyan_12"
         fontfiles = { "gfx/fonts/japanese/smartfont_cyan_12" }
         languages = { "l_japanese" }
         color = 0xffa4fcff
-    }
+
+}
     bitmapfont = {
         name = "smartfont_white_12"
         fontfiles = { "gfx/fonts/hoi_16mbs" }
         color = 0xffffffff
-    }
+		textcolors = {
+		### Default Colors ###
+		F = { 178 201 194 } # New default
+		L = { 195 176 145 } # Tan (default for certain areas like bios)
+		D = { 89 199 194 }  # Default CRT blue color (Baby Blue)
+		M = { 35 206 255 }  # Light Neon Blue (old CRT default)
+
+		### Base Colors ###
+		W = { 255 255 255 } # White
+		B = { 47 138 135 }  # Blue
+		G = { 133 234 142 } # Green
+		R = { 224 130 130 } # Red
+		g = { 176 176 176 } # Gray
+		Y = { 220 218 80 }  # Yellow
+		H = { 220 218 80 }  # Duplicate yellow from basegame
+		O = { 234 161 14 }  # Orange
+		C = { 253 100 144 } # Hot Pink
+		P = { 169 27 79 }   # Pink
+		r = { 132 50 0 }    # Rust Brown
+		w = { 211 201 0 }   # Gold
+		e = { 146 0 0 }     # Dark Red
+		p = { 204 0 204 }   # Magenta
+		j = { 153 102 51 }  # Brown
+		S = { 255 128 114 } # Salmon
+		x = { 225 0 0 }     # ?ber-red
+		y = { 0 225 0 }     # ?ber-green
+		z = { 22 88 255 }   # ?ber-blue
+		l = { 147 112 219 } # Lavender
+		n = { 60 180 60 }   # Dark Green
+		q = { 65 65 65 }    # Darker Grey
+		Q = { 0 84 142 }    # Prussian Blue
+		I = { 116 71 209 }  # Deep Purple
+
+		### Tomsk GUI Colors ###
+		d = { 225 225 225 } # Gainsboro
+		m = { 0 174 239 }   # Deep Sky Blue
+		h = { 161 16 107 }  # Jazzberry Jam
+		s = { 137 137 137 } # Suva Gray
+
+		### Britain Parties ###
+		V = { 213 40 20 }	# Scarlet
+		E = { 152 40 92 }	# Purple
+		f = { 255 193 12 }	# Amber
+		i = { 46 60 169 }	# Cerulean Blue
+		J = { 213 87 57 }	# Light Orange
+		K = { 45 152 40 }	# Emerald Green
+		o = { 129 88 56 }	# Darker Brown
+		U = { 214 138 75 }	# Peru (Ideologues)
+
+		### Guangdong ###
+		A = { 0 108 114 }   # Teal (Government)
+		u = { 210 119 39 }  # Bitter Organe (Rioters)
+
+		### Branch Specific Colors ###
+		Z = { 128 48 56 }   # Reddish-Brown
+		X = { 188 54 68 }   # Lighter Reddish-Brown
+		$ = { 28 74 104 }   # Midnight Blue
+		< = { 85 119 198 }  # Havelock Blue
+		* = { 0 155 178 }   # Cyan
+		. = { 170 98 52 }   # Brown-Orange
+		, = { 135 120 74 }  # Brown-Green
+		& = { 89 132 97 }   # Dark Olive
+		a = { 60 114 240 }  # Royal Blue (PNM)
+		b = { 100 100 100 } # Dark Grey
+	}
+	}
     bitmapfont_override = {
         name = "smartfont_white_12"
         fontfiles = { "gfx/fonts/japanese/smartfont_white_12" }
         languages = { "l_japanese" }
         color = 0xffffffff
-    }
+
+}
 	bitmapfont = {
 		name = "BIZUDP_28_border"
 		fontfiles = {
@@ -217,6 +1334,71 @@ bitmapfonts = {
 		}
 		color = 0xffffffff
 		border_color = 0x00000000
+		textcolors = {
+		### Default Colors ###
+		F = { 178 201 194 } # New default
+		L = { 195 176 145 } # Tan (default for certain areas like bios)
+		D = { 89 199 194 }  # Default CRT blue color (Baby Blue)
+		M = { 35 206 255 }  # Light Neon Blue (old CRT default)
+
+		### Base Colors ###
+		W = { 255 255 255 } # White
+		B = { 47 138 135 }  # Blue
+		G = { 133 234 142 } # Green
+		R = { 224 130 130 } # Red
+		g = { 176 176 176 } # Gray
+		Y = { 220 218 80 }  # Yellow
+		H = { 220 218 80 }  # Duplicate yellow from basegame
+		O = { 234 161 14 }  # Orange
+		C = { 253 100 144 } # Hot Pink
+		P = { 169 27 79 }   # Pink
+		r = { 132 50 0 }    # Rust Brown
+		w = { 211 201 0 }   # Gold
+		e = { 146 0 0 }     # Dark Red
+		p = { 204 0 204 }   # Magenta
+		j = { 153 102 51 }  # Brown
+		S = { 255 128 114 } # Salmon
+		x = { 225 0 0 }     # ?ber-red
+		y = { 0 225 0 }     # ?ber-green
+		z = { 22 88 255 }   # ?ber-blue
+		l = { 147 112 219 } # Lavender
+		n = { 60 180 60 }   # Dark Green
+		q = { 65 65 65 }    # Darker Grey
+		Q = { 0 84 142 }    # Prussian Blue
+		I = { 116 71 209 }  # Deep Purple
+
+		### Tomsk GUI Colors ###
+		d = { 225 225 225 } # Gainsboro
+		m = { 0 174 239 }   # Deep Sky Blue
+		h = { 161 16 107 }  # Jazzberry Jam
+		s = { 137 137 137 } # Suva Gray
+
+		### Britain Parties ###
+		V = { 213 40 20 }	# Scarlet
+		E = { 152 40 92 }	# Purple
+		f = { 255 193 12 }	# Amber
+		i = { 46 60 169 }	# Cerulean Blue
+		J = { 213 87 57 }	# Light Orange
+		K = { 45 152 40 }	# Emerald Green
+		o = { 129 88 56 }	# Darker Brown
+		U = { 214 138 75 }	# Peru (Ideologues)
+
+		### Guangdong ###
+		A = { 0 108 114 }   # Teal (Government)
+		u = { 210 119 39 }  # Bitter Organe (Rioters)
+
+		### Branch Specific Colors ###
+		Z = { 128 48 56 }   # Reddish-Brown
+		X = { 188 54 68 }   # Lighter Reddish-Brown
+		$ = { 28 74 104 }   # Midnight Blue
+		< = { 85 119 198 }  # Havelock Blue
+		* = { 0 155 178 }   # Cyan
+		. = { 170 98 52 }   # Brown-Orange
+		, = { 135 120 74 }  # Brown-Green
+		& = { 89 132 97 }   # Dark Olive
+		a = { 60 114 240 }  # Royal Blue (PNM)
+		b = { 100 100 100 } # Dark Grey
+	}
 	}
 	bitmapfont = {
 		name = "BIZUDP_18_border"
@@ -226,6 +1408,71 @@ bitmapfonts = {
 		}
 		color = 0xffffffff
 		border_color = 0x00000000
+		textcolors = {
+		### Default Colors ###
+		F = { 178 201 194 } # New default
+		L = { 195 176 145 } # Tan (default for certain areas like bios)
+		D = { 89 199 194 }  # Default CRT blue color (Baby Blue)
+		M = { 35 206 255 }  # Light Neon Blue (old CRT default)
+
+		### Base Colors ###
+		W = { 255 255 255 } # White
+		B = { 47 138 135 }  # Blue
+		G = { 133 234 142 } # Green
+		R = { 224 130 130 } # Red
+		g = { 176 176 176 } # Gray
+		Y = { 220 218 80 }  # Yellow
+		H = { 220 218 80 }  # Duplicate yellow from basegame
+		O = { 234 161 14 }  # Orange
+		C = { 253 100 144 } # Hot Pink
+		P = { 169 27 79 }   # Pink
+		r = { 132 50 0 }    # Rust Brown
+		w = { 211 201 0 }   # Gold
+		e = { 146 0 0 }     # Dark Red
+		p = { 204 0 204 }   # Magenta
+		j = { 153 102 51 }  # Brown
+		S = { 255 128 114 } # Salmon
+		x = { 225 0 0 }     # ?ber-red
+		y = { 0 225 0 }     # ?ber-green
+		z = { 22 88 255 }   # ?ber-blue
+		l = { 147 112 219 } # Lavender
+		n = { 60 180 60 }   # Dark Green
+		q = { 65 65 65 }    # Darker Grey
+		Q = { 0 84 142 }    # Prussian Blue
+		I = { 116 71 209 }  # Deep Purple
+
+		### Tomsk GUI Colors ###
+		d = { 225 225 225 } # Gainsboro
+		m = { 0 174 239 }   # Deep Sky Blue
+		h = { 161 16 107 }  # Jazzberry Jam
+		s = { 137 137 137 } # Suva Gray
+
+		### Britain Parties ###
+		V = { 213 40 20 }	# Scarlet
+		E = { 152 40 92 }	# Purple
+		f = { 255 193 12 }	# Amber
+		i = { 46 60 169 }	# Cerulean Blue
+		J = { 213 87 57 }	# Light Orange
+		K = { 45 152 40 }	# Emerald Green
+		o = { 129 88 56 }	# Darker Brown
+		U = { 214 138 75 }	# Peru (Ideologues)
+
+		### Guangdong ###
+		A = { 0 108 114 }   # Teal (Government)
+		u = { 210 119 39 }  # Bitter Organe (Rioters)
+
+		### Branch Specific Colors ###
+		Z = { 128 48 56 }   # Reddish-Brown
+		X = { 188 54 68 }   # Lighter Reddish-Brown
+		$ = { 28 74 104 }   # Midnight Blue
+		< = { 85 119 198 }  # Havelock Blue
+		* = { 0 155 178 }   # Cyan
+		. = { 170 98 52 }   # Brown-Orange
+		, = { 135 120 74 }  # Brown-Green
+		& = { 89 132 97 }   # Dark Olive
+		a = { 60 114 240 }  # Royal Blue (PNM)
+		b = { 100 100 100 } # Dark Grey
+	}
 	}
 	bitmapfont = {
 		name = "BIZUDP_16_border"
@@ -235,6 +1482,71 @@ bitmapfonts = {
 		}
 		color = 0xffffffff
 		border_color = 0x00000000
+		textcolors = {
+		### Default Colors ###
+		F = { 178 201 194 } # New default
+		L = { 195 176 145 } # Tan (default for certain areas like bios)
+		D = { 89 199 194 }  # Default CRT blue color (Baby Blue)
+		M = { 35 206 255 }  # Light Neon Blue (old CRT default)
+
+		### Base Colors ###
+		W = { 255 255 255 } # White
+		B = { 47 138 135 }  # Blue
+		G = { 133 234 142 } # Green
+		R = { 224 130 130 } # Red
+		g = { 176 176 176 } # Gray
+		Y = { 220 218 80 }  # Yellow
+		H = { 220 218 80 }  # Duplicate yellow from basegame
+		O = { 234 161 14 }  # Orange
+		C = { 253 100 144 } # Hot Pink
+		P = { 169 27 79 }   # Pink
+		r = { 132 50 0 }    # Rust Brown
+		w = { 211 201 0 }   # Gold
+		e = { 146 0 0 }     # Dark Red
+		p = { 204 0 204 }   # Magenta
+		j = { 153 102 51 }  # Brown
+		S = { 255 128 114 } # Salmon
+		x = { 225 0 0 }     # ?ber-red
+		y = { 0 225 0 }     # ?ber-green
+		z = { 22 88 255 }   # ?ber-blue
+		l = { 147 112 219 } # Lavender
+		n = { 60 180 60 }   # Dark Green
+		q = { 65 65 65 }    # Darker Grey
+		Q = { 0 84 142 }    # Prussian Blue
+		I = { 116 71 209 }  # Deep Purple
+
+		### Tomsk GUI Colors ###
+		d = { 225 225 225 } # Gainsboro
+		m = { 0 174 239 }   # Deep Sky Blue
+		h = { 161 16 107 }  # Jazzberry Jam
+		s = { 137 137 137 } # Suva Gray
+
+		### Britain Parties ###
+		V = { 213 40 20 }	# Scarlet
+		E = { 152 40 92 }	# Purple
+		f = { 255 193 12 }	# Amber
+		i = { 46 60 169 }	# Cerulean Blue
+		J = { 213 87 57 }	# Light Orange
+		K = { 45 152 40 }	# Emerald Green
+		o = { 129 88 56 }	# Darker Brown
+		U = { 214 138 75 }	# Peru (Ideologues)
+
+		### Guangdong ###
+		A = { 0 108 114 }   # Teal (Government)
+		u = { 210 119 39 }  # Bitter Organe (Rioters)
+
+		### Branch Specific Colors ###
+		Z = { 128 48 56 }   # Reddish-Brown
+		X = { 188 54 68 }   # Lighter Reddish-Brown
+		$ = { 28 74 104 }   # Midnight Blue
+		< = { 85 119 198 }  # Havelock Blue
+		* = { 0 155 178 }   # Cyan
+		. = { 170 98 52 }   # Brown-Orange
+		, = { 135 120 74 }  # Brown-Green
+		& = { 89 132 97 }   # Dark Olive
+		a = { 60 114 240 }  # Royal Blue (PNM)
+		b = { 100 100 100 } # Dark Grey
+	}
 	}
 	bitmapfont = {
 		name = "BIZUDP_15_border"
@@ -243,5 +1555,70 @@ bitmapfonts = {
 		}
 		color = 0xffffffff
 		border_color = 0x00000000
+		textcolors = {
+		### Default Colors ###
+		F = { 178 201 194 } # New default
+		L = { 195 176 145 } # Tan (default for certain areas like bios)
+		D = { 89 199 194 }  # Default CRT blue color (Baby Blue)
+		M = { 35 206 255 }  # Light Neon Blue (old CRT default)
+
+		### Base Colors ###
+		W = { 255 255 255 } # White
+		B = { 47 138 135 }  # Blue
+		G = { 133 234 142 } # Green
+		R = { 224 130 130 } # Red
+		g = { 176 176 176 } # Gray
+		Y = { 220 218 80 }  # Yellow
+		H = { 220 218 80 }  # Duplicate yellow from basegame
+		O = { 234 161 14 }  # Orange
+		C = { 253 100 144 } # Hot Pink
+		P = { 169 27 79 }   # Pink
+		r = { 132 50 0 }    # Rust Brown
+		w = { 211 201 0 }   # Gold
+		e = { 146 0 0 }     # Dark Red
+		p = { 204 0 204 }   # Magenta
+		j = { 153 102 51 }  # Brown
+		S = { 255 128 114 } # Salmon
+		x = { 225 0 0 }     # ?ber-red
+		y = { 0 225 0 }     # ?ber-green
+		z = { 22 88 255 }   # ?ber-blue
+		l = { 147 112 219 } # Lavender
+		n = { 60 180 60 }   # Dark Green
+		q = { 65 65 65 }    # Darker Grey
+		Q = { 0 84 142 }    # Prussian Blue
+		I = { 116 71 209 }  # Deep Purple
+
+		### Tomsk GUI Colors ###
+		d = { 225 225 225 } # Gainsboro
+		m = { 0 174 239 }   # Deep Sky Blue
+		h = { 161 16 107 }  # Jazzberry Jam
+		s = { 137 137 137 } # Suva Gray
+
+		### Britain Parties ###
+		V = { 213 40 20 }	# Scarlet
+		E = { 152 40 92 }	# Purple
+		f = { 255 193 12 }	# Amber
+		i = { 46 60 169 }	# Cerulean Blue
+		J = { 213 87 57 }	# Light Orange
+		K = { 45 152 40 }	# Emerald Green
+		o = { 129 88 56 }	# Darker Brown
+		U = { 214 138 75 }	# Peru (Ideologues)
+
+		### Guangdong ###
+		A = { 0 108 114 }   # Teal (Government)
+		u = { 210 119 39 }  # Bitter Organe (Rioters)
+
+		### Branch Specific Colors ###
+		Z = { 128 48 56 }   # Reddish-Brown
+		X = { 188 54 68 }   # Lighter Reddish-Brown
+		$ = { 28 74 104 }   # Midnight Blue
+		< = { 85 119 198 }  # Havelock Blue
+		* = { 0 155 178 }   # Cyan
+		. = { 170 98 52 }   # Brown-Orange
+		, = { 135 120 74 }  # Brown-Green
+		& = { 89 132 97 }   # Dark Olive
+		a = { 60 114 240 }  # Royal Blue (PNM)
+		b = { 100 100 100 } # Dark Grey
+	}
 	}
 }

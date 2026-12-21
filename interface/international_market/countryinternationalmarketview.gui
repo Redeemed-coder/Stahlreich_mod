@@ -2,599 +2,277 @@ guiTypes = {
 
 	containerWindowType = {
 		name = "countryinternationalmarketview"
-		position = { x=-606 y=78}
-		show_position = { x=-6 y =78 }
+		position = { x=-606 y=78 }
+		show_position = { x=-6 y=78 }
 		show_animation_type = decelerated
 		hide_animation_type = accelerated
 		animation_time = 300
 		size = { width=550 height=100%% }
 
-		#hide_sound = menu_close_window
 		show_sound = menu_open_window
 
+		# 1. 9枚スライス背景
 		background = {
 			name = "Background"
-			spriteType ="GFX_tiled_bg"
+			spriteType = "GFX_tiled_bg"
 		}
 
+		# 2. 一番上のヘッダーバー
 		iconType = {
-			name ="production_header_bg"
+			name = "production_header_bg"
 			spriteType = "GFX_header_bg"
-			position = { x= 5 y = 07 }
+			position = { x=5 y=7 }
 			Orientation = "UPPER_LEFT"
 		}
 
+		# 3. タイトル（「経済」と表示される部分）
 		instantTextboxType = {
 			name = "International_market_title"
-			position = { x = 45 y = 8 }
+			position = { x=45 y=8 }
 			font = "hoi_36header"
-			borderSize = {x = 0 y = 0}
-			text = "MARKET_LABEL"
+			borderSize = { x=0 y=0 }
+			text = "経済"
 			maxWidth = 440
 			maxHeight = 20
 			format = left
 		}
 
+		# 4. 閉じるボタン
 		buttonType = {
 			name = "close_button"
-			position = { x = -43 y = 9 }
-			quadTextureSprite ="GFX_closebutton"
+			position = { x=-43 y=9 }
+			quadTextureSprite = "GFX_closebutton"
 			buttonFont = "Main_14_black"
 			shortcut = "ESCAPE"
 			Orientation = "UPPER_RIGHT"
 			clicksound = click_close
 		}
 
-		#------------------------- TOP VALUES and ARTWORK ----------------------------
-
+		# =====================================================================
+		# CTD防止用：バニラ必須パーツ退避エリア（画面外 x=-9999）
+		# =====================================================================
 		containerWindowType = {
-			name = "top_values"
-			position = { x= 9 y = 47}
-			clipping = no
-			Orientation = UPPER_LEFT
+			name = "vanilla_hidden_trash"
+			position = { x=-9999 y=-9999 }
 
-			iconType ={
-				name ="top_bg"
-				quadTextureSprite = "GFX_deployment_binding"
-				Orientation = "UPPER_LEFT"
+			containerWindowType = {
+				name = "top_values"
+				instantTextboxType = { name = "civ_convoy_allocation" font = "hoi_18mbs" text = "" }
+				instantTextboxType = { name = "cic_bank_value" font = "hoi_18mbs" text = "" }
+				containerWindowType = {
+					name = "filters"
+					buttonType = { name = "buying_contract_filter" quadTextureSprite = "GFX_diplo_filter_entry" }
+					buttonType = { name = "selling_contract_filter" quadTextureSprite = "GFX_diplo_filter_entry" }
+				}
 			}
 
+			buttonType = { name = "buyer_tab_button" quadTextureSprite = "GFX_Access_&_buy_equipment" }
+			buttonType = { name = "seller_tab_button" quadTextureSprite = "GFX_Add_equipment_to_markete" }
+
+			containerWindowType = {
+				name = "overview_specific_tab_window"
+				instantTextboxType = { name = "no_ongoing_contracts_text" font = "hoi_16mbs" text = "" }
+				gridboxtype = { name = "contracts_grid" slotsize = { width=10 height=10 } max_slots_horizontal = 1 }
+				containerWindowType = {
+					name = "market_access_overview_button_container"
+					buttonType = { name = "market_access_overview_button" quadTextureSprite = "GFX_government_button" }
+					instantTextboxType = { name = "market_access_overview_text" font = "hoi_16mbs" text = "" }
+				}
+				containerWindowType = {
+					name = "market_options_container"
+					buttonType = { name = "market_options_button" quadTextureSprite = "GFX_government_button" }
+					instantTextboxType = { name = "market_options_text" font = "hoi_16mbs" text = "" }
+				}
+			}
+
+			containerWindowType = {
+				name = "seller_specific_tab_window"
+				containerWindowType = {
+					name = "market_stockpile_window_container"
+					positionType = { name = "position" position = { x=0 y=0 } }
+				}
+			}
+
+			containerWindowType = {
+				name = "buyer_specific_tab_window"
+				containerWindowType = {
+					name = "purchase_equipment_window_container"
+					positionType = { name = "position" position = { x=0 y=0 } }
+				}
+			}
+
+			containerWindowType = {
+				name = "market_ui_bottom"
+				buttonType = { name = "diplo_view_button" quadTextureSprite = "GFX_button_221x34" }
+			}
+		}
+	}
+
+	# =====================================================================
+	# 自作「経済タブ」オーバーレイ（Scripted GUIで自動合体表示される本体）
+	# =====================================================================
+	containerWindowType = {
+		name = "economy_custom_overlay"
+		position = { x=0 y=0 }
+		size = { width=550 height=100%% }
+
+		# テスト用GDP表示
+		instantTextboxType = {
+			name = "test_gdp_text"
+			position = { x=30 y=68 }
+			font = "smartfont_white_24"
+			text = "GDP: [?gdp]B"
+			maxWidth = 240
+			maxHeight = 30
+		}
+
+		# 右上：経済体制・信用格付け・経済圏カード
+		containerWindowType = {
+			name = "top_right_status_box"
+			position = { x=285 y=43 }
+			size = { width=255 height=105 }
+
+			# 自作した専用フレーム画像
+			iconType = {
+				name = "bg"
+				spriteType = "GFX_icon_top_right_panel"
+				position = { x=0 y=-2 }
+			}
+
+			# 1. 経済体制（左）
 			instantTextboxType = {
-				name = "civ_convoy_allocation"
-				position = { x = 20 y = 7 }
-				font = "hoi_18mbs"
-				text = "Allocated: Placeholder 999"
-				maxWidth = 180
-				maxHeight = 18
-				fixedsize = yes
-				format = left
+				name = "econ_system_header"
+				position = { x=8 y=9 }
+				font = "smartfont_cyan_15"
+				text = "経済体制"
+				maxWidth = 80
+				format = center
 			}
-
-			instantTextboxType = {
-				name = "cic_bank_value"
-				position = { x = 210 y = 7 }
-				font = "hoi_18mbs"
-				text = "Bank: Placeholder 999"
-				maxWidth = 320
-				maxHeight = 18
-				fixedsize = yes
-				format = left
+			iconType = {
+				name = "econ_system_icon"
+				spriteType = "GFX_econ_system_icons"
+				position = { x=-3 y=40 }
 			}
-
-			containerWindowType = {
-				name = "filters"
-				position = { x= 35 y = 269}
-
-				buttonType = {
-					name = "buying_contract_filter"
-					position = {x=0 y=0}
-					quadTextureSprite ="GFX_diplo_filter_entry"
-					clicksound = click_scroll
-					buttonFont = "hoi_16mbs"
-					Orientation = "LOWER_LEFT"
-					buttonText = "INTERNATIONAL_MARKET_CONTRACT_FILTER_BUYING_BUTTON"
-					frame = 2
-				}
-
-				buttonType = {
-					name = "selling_contract_filter"
-					position = {x=140 y=0}
-					quadTextureSprite ="GFX_diplo_filter_entry"
-					clicksound = click_scroll
-					buttonFont = "hoi_16mbs"
-					Orientation = "LOWER_LEFT"
-					buttonText = "INTERNATIONAL_MARKET_CONTRACT_FILTER_SELLING_BUTTON"
-					frame = 2
-				}
-			}
-
-		} #end top_values_and_artwork
-
-		#------------------------- TAB BUTTONS ----------------------------
-
-		iconType = {
-			name = "tabs_background"
-			quadTextureSprite ="GFX_tab_diplomacy_bg"
-			position = { x = 15 y = 121 }
-			alwaystransparent = yes
-		}
-
-		buttonType = {
-			name = "buyer_tab_button"
-			quadTextureSprite = "GFX_Access_&_buy_equipment"
-			position = { x=15 y=80 }
-			buttonText = "INTERNATIONAL_MARKET_BUY_EQUIPMENT_TAB"
-			font = "hoi_18mbs"
-		}
-
-		buttonType = {
-			name = "seller_tab_button"
-			quadTextureSprite = "GFX_Add_equipment_to_markete"
-			position = { x=275 y=80 }
-			buttonText = "INTERNATIONAL_MARKET_SELL_EQUIPMENT_TAB"
-			font = "hoi_18mbs"
-		}
-
-		#------------------------- END TAB BUTTONS ----------------------------
-
-		###########################
-		###	Overview Panel		###
-		###########################
-
-		containerWindowType = {
-			name = "overview_specific_tab_window"
-			size = { width=100%% height=100%% }
-			margin = { top = 0 bottom = 50}
-			hide = yes # By default this should be hidden.
-
-			background = {
-				name = "Background"
-				spriteType ="GFX_market_ui"
-				position = { x= 5 y = 175}
-			}
-
-			containerWindowType = {
-				name = "contracts_grid_container"
-				position = { x = 0 y = 350 }
-				size = { width=100%% height=100%% }
-				verticalScrollbar = "right_vertical_slider"
-				scroll_wheel_factor = 40
-				smooth_scrolling = yes
-				margin = { top = 13 bottom = 12}
-
-				instantTextboxType = {
-					name = "no_ongoing_contracts_text"
-					position = { x = 135 y = 100 }
-					text = "INTERNATIONAL_MARKET_NO_ONGOING_CONTRACTS"
-					font = "hoi_16mbs"
-					maxWidth = 280
-					multiline = yes
-					format = center
-				}
-
-				background = {
-					name = "background"
-					spriteType ="GFX_tiled_window2_1b_border"
-				}
-
-				background = {
-					name = "background_overlay"
-					quadTextureSprite ="GFX_tiled_generic_overlay_bg1_small"
-				}
-
-				gridboxtype = {
-					name = "contracts_grid"
-					position = { x = 15 y = 0 }
-					size = { width = 100%% height = 100%% }
-					slotsize = { width = 335 height = 130 }
-					format = "UPPER_LEFT"
-					max_slots_horizontal = 1
-				}
-			}
-
-			containerWindowType = {
-				name = "market_access_overview_button_container"
-				position = { x = 350 y = 200 }
-
-				buttonType = {
-					name = "market_access_overview_button"
-					position = { x = 0 y = 0 }
-					size = { x=200 y=40}
-					quadTextureSprite = "GFX_government_button"
-					buttonFont = "hoi_16mbs"
-					Orientation = "UPPER_RIGHT"
-				}
-
-				iconType = {
-					name = "market_access_overview_icon"
-					spriteType = "GFX_relation_market_access_rights_general"
-					position = { x = 4 y = 3 }
-					alwaystransparent = yes
-					Orientation = "CENTER"
-				}
-
-				instantTextboxType = {
-					name = "market_access_overview_text"
-					position = { x = 40 y = 9 }
-					font = "hoi_16mbs"
-					text = "Market access"
-					maxWidth = 140
-					maxHeight = 19
-					multiline = no
-					format = left
-					alwaystransparent = yes
-				}
-			}
-
-			containerWindowType = {
-				name = "market_options_container"
-				position = { x= 350 y = 240}
-
-				buttonType = {
-					name = "market_options_button"
-					position = {x=0 y=0}
-					quadTextureSprite ="GFX_government_button"
-					buttonFont = "hoi_16mbs"
-					Orientation = "UPPER_RIGHT"
-					pdx_tooltip = "INTERNATIONAL_MARKET_REQUEST_AUTOMATION_AUTO_SEND_MARKET_ACCESS_TOOLTIP"
-				}
-
-				instantTextboxType = {
-					name = "market_options_text"
-					position = { x = 38 y = 9 }
-					font = "hoi_16mbs"
-					text = "INTERNATIONAL_MARKET_OPTIONS"
-					Orientation = "UPPER_LEFT"
-					maxWidth = 140
-					alwaystransparent = yes
-					format = left
-				}
-
-				iconType = {
-					name = "icon_market_options"
-					spriteType = "GFX_ready_icon"
-					position = { x = -1 y = 3 }
-					alwaystransparent = yes
-				}
-			}
-
-		} #end overview_panel
-
-		###########################
-		###	Seller Panel		###
-		###########################
-
-		containerWindowType = {
-			name = "seller_specific_tab_window"
-			size = { width=100%% height=100%% }
-			margin = { top = 0 bottom = 50}
-			hide = yes # By default this should be hidden.
-
-			containerWindowType = {
-				name = "market_stockpile_window_container"
-				position = { x = 0 y = 170 }
-				size = { width=100%% height=100%%}
-				positionType = {
-					name = "position"
-					position = { x=0 y=0 }
-				}
-			}
-		} #end seller_panel
-
-		###########################
-		###	Buyer Panel			###
-		###########################
-
-		containerWindowType = {
-			name = "buyer_specific_tab_window"
-			size = { width=100%% height=100%% }
-			margin = { top = 0 bottom = 50}
-			hide = yes # By default this should be hidden.
-
-			containerWindowType = {
-				name = "purchase_equipment_window_container"
-				position = { x = 0 y = 170 }
-				size = { width=100%% height=100%%}
-				positionType = {
-					name = "position"
-					position = { x=0 y=0 }
-				}
-			}
-		} #end buyer_panel
-
-		containerWindowType = {
-			name = "market_ui_bottom"
-			size = { width=100%% height=100%% }
-
-			iconType ={
-				name ="diplomacy_bottom"
-				spriteType = "GFX_main_screens_bottom"
-				position = { x = 3 y = -55 }
-				Orientation = "LOWER_LEFT"
-			}
-
 			buttonType = {
-				name = "diplo_view_button"
-				quadTextureSprite = "GFX_button_221x34"
-				position = { x=150 y=-50 }
-				buttonText = "INTERNATIONAL_MARKET_OPEN_DIPLO_VIEW"
-				font = "hoi_18mbs"
-				Orientation = "LOWER_LEFT"
+				name = "econ_system_tooltip_btn"
+				position = { x=6 y=30 }
+				size = { x=80 y=68 }
+				quadTextureSprite = "GFX_tiled_window_transparent" # 透明ボタン
+				pdx_tooltip = "ECON_SYSTEM_TOOLTIP"
+				pdx_tooltip_delayed = "ECON_SYSTEM_TOOLTIP_DELAYED"
+			}
+
+			# 2. 信用格付け（中央）
+			instantTextboxType = {
+				name = "credit_rating_header"
+				position = { x=90 y=9 }
+				font = "smartfont_cyan_15"
+				text = "信用格付"
+				maxWidth = 75
+				format = center
+			}
+			iconType = {
+				name = "credit_rating_icon"
+				spriteType = "GFX_econ_credit_rating"
+				position = { x=94 y=45 }
+			}
+			buttonType = {
+				name = "credit_rating_tooltip_btn"
+				position = { x=88 y=30 }
+				size = { x=78 y=68 }
+				quadTextureSprite = "GFX_tiled_window_transparent"
+				pdx_tooltip = "ECON_RATING_TOOLTIP"
+				pdx_tooltip_delayed = "ECON_RATING_TOOLTIP_DELAYED"
+			}
+
+			# 3. 経済圏（右）
+			instantTextboxType = {
+				name = "econ_sphere_header"
+				position = { x=173 y=9 }
+				font = "smartfont_cyan_15"
+				text = "経済圏"
+				maxWidth = 75
+				format = center
+			}
+			iconType = {
+				name = "econ_sphere_icon"
+				spriteType = "GFX_econ_sphere_icons"
+				position = { x=178 y=40 }
+			}
+			buttonType = {
+				name = "econ_sphere_tooltip_btn"
+				position = { x=170 y=30 }
+				size = { x=78 y=68 }
+				quadTextureSprite = "GFX_tiled_window_transparent"
+				pdx_tooltip = "ECON_SPHERE_TOOLTIP"
+				pdx_tooltip_delayed = "ECON_SPHERE_TOOLTIP_DELAYED"
 			}
 		}
+
 	}
 
 	containerWindowType = {
 		name = "active_purchase_contract_entry"
-		position = { x=0 y=0 }
-		size = { width=508 height= 130 }
-		clipping = no
-
-		background = {
-			name = "Background"
-			spriteType ="GFX_tiled_plain_bg"
-		}
-
-		buttonType = {
-			name = "cancel_button"
-			position = { x=-40 y=10 }
-			quadTextureSprite = "GFX_delete_template_button"
-			clicksound = click_default
-			frame = 1
-			orientation = UPPER_RIGHT
-		}
-
-		instantTextboxType = {
-			name = "contract_header"
-			position = { x = 45 y = 6 }
-			font = "hoi_18mbs"
-			text = "Country Name"
-			maxWidth = 250
-			maxHeight = 19
-			multiline = no
-			format = left
-			alwaystransparent = yes
-		}
-
-		iconType = {
-			name = "target_country_flag"
-			quadTextureSprite ="GFX_flag_small"
-			position = {x = 15 y = 5}
-			alwaystransparent = yes
-		}
-
+		position = { x=-9999 y=-9999 }
+		size = { width=10 height=10 }
+		buttonType = { name = "cancel_button" quadTextureSprite = "GFX_delete_template_button" }
+		instantTextboxType = { name = "contract_header" font = "hoi_18mbs" text = "" }
+		iconType = { name = "target_country_flag" quadTextureSprite = "GFX_flag_small" }
 		containerWindowType = {
 			name = "subsidy_info_container"
-			position = { x=390 y=5 }
-			size = { width=100 height= 30 }
-
-			iconType = {
-				name = "subsidy_icon"
-				quadTextureSprite ="GFX_market_subsidy_small"
-				position = {x = 0 y = 5}
-				scale = 0.8
-			}
-
-			instantTextboxType = {
-				name = "subsidy_count"
-				position = { x = 25 y = 8 }
-				font = "hoi_16mbs"
-				text = "0/0"
-				maxWidth = 40
-				maxHeight = 17
-				multiline = no
-				format = left
-			}
+			iconType = { name = "subsidy_icon" quadTextureSprite = "GFX_market_subsidy_small" }
+			instantTextboxType = { name = "subsidy_count" font = "hoi_16mbs" text = "" }
 		}
-
-		instantTextboxType = {
-			name = "contract_efficiency"
-			position = { x = 25 y = 30 }
-			font = "hoi_16mbs"
-			text = "Contract efficiency: TODO"
-			maxWidth = 200
-			maxHeight = 17
-			multiline = no
-			format = left
-			alwaystransparent = yes
-		}
-
-		instantTextboxType = {
-			name = "delivery_count"
-			position = { x = 25 y = 50 }
-			font = "hoi_16mbs"
-			text = "INTERNATIONAL_MARKET_DELIVERY_COUNT_TITLE"
-			maxWidth = 200
-			maxHeight = 17
-			multiline = no
-			format = left
-			alwaystransparent = yes
-		}
-
-		instantTextboxType = {
-			name = "next_delivery_date"
-			position = { x = 25 y = 70 }
-			font = "hoi_16mbs"
-			text = "INTERNATIONAL_MARKET_NEXT_DELIVERY_DATE_TITLE"
-			maxWidth = 200
-			maxHeight = 17
-			multiline = no
-			format = left
-			alwaystransparent = yes
-		}
-
+		instantTextboxType = { name = "contract_efficiency" font = "hoi_16mbs" text = "" }
+		instantTextboxType = { name = "delivery_count" font = "hoi_16mbs" text = "" }
+		instantTextboxType = { name = "next_delivery_date" font = "hoi_16mbs" text = "" }
 		containerWindowType = {
 			name = "equipment_progress_info"
-			position = { x=360 y=45 }
-
 			containerWindowType = {
 				name = "convoy_info_container"
-				position = { x=0 y=0 }
-
-				iconType = {
-					name = "convoy_warning"
-					spriteType = "GFX_purchase_contract_ineffient_warning_icon_l"
-					position = { x = -12 y = -6 }
-				}
-
-				iconType = {
-				name = "convoys_icon"
-				spriteType = "GFX_topbar_convoys"
-					position = { x = 0 y = -5 }
-				}
-
+				iconType = { name = "convoy_warning" spriteType = "GFX_purchase_contract_ineffient_warning_icon_l" }
+				iconType = { name = "convoys_icon" spriteType = "GFX_topbar_convoys" }
 				containerWindowType = {
-				name = "convoy_count_container"
-				clipping = no
-				size = { width=60 height=30 }
-				position = { x=35 y=-10 }
-
-					background = {
-						name = "Background"
-						spriteType ="GFX_mini_bg"
-					}
-
-					instantTextboxType = {
-						name = "convoys_count"
-						position = { x = 2 y = 7 }
-						font = "hoi_16mbs"
-						text = "XX/XX"
-						maxWidth = 55
-						maxHeight = 17
-						multiline = no
-						format = center
-					}
+					name = "convoy_count_container"
+					instantTextboxType = { name = "convoys_count" font = "hoi_16mbs" text = "" }
 				}
 			}
-
 			containerWindowType = {
 				name = "equipment_info"
-				position = { x=0 y=0 }
-
-				iconType = {
-					name = "equipment_icon"
-					spriteType = "GFX_equipment_icon"
-					position = { x=2 y=27 }
-				}
-
-				iconType = {
-					name = "equipment_progress"
-					spriteType = "GFX_purchase_contract_progress"
-					position = { x=30 y= 30 }
-				}
+				iconType = { name = "equipment_icon" spriteType = "GFX_equipment_icon" }
+				iconType = { name = "equipment_progress" spriteType = "GFX_purchase_contract_progress" }
 			}
 		}
-
 		containerWindowType = {
 			name = "cic_progress_info"
-			position = { x=237 y=45 }
-
 			containerWindowType = {
 				name = "civ_info"
-				position = { x=0 y=0 }
-
-				iconType = {
-					name = "civ_warning"
-					spriteType = "GFX_purchase_contract_ineffient_warning_icon_l"
-					position = { x = -12 y = -6 }
-				}
-
-				iconType = {
-					name = "civs_icon"
-					spriteType = "GFX_non_available_factory_icon"
-					position = { x = 0 y = -8 }
-				}
-
+				iconType = { name = "civ_warning" spriteType = "GFX_purchase_contract_ineffient_warning_icon_l" }
+				iconType = { name = "civs_icon" spriteType = "GFX_non_available_factory_icon" }
 				containerWindowType = {
 					name = "cic_progress_container"
-					clipping = no
-					size = { width=60 height=30 }
-					position = { x=35 y=-10 }
-
-					background = {
-						name = "Background"
-						spriteType ="GFX_mini_bg"
-					}
-
-					iconType = {
-						name = "ongoing_payment_anim"
-						spriteType = "GFX_ongoing_contruction_anim"
-						position = { x = 2 y = 6 }
-					}
-
-					iconType = {
-						name = "factory_payment_all_collected_icon"
-						spriteType = "GFX_module_requirements"
-						frame = 2
-						position = { x = 20 y = 6 }
-					}
-
-					instantTextboxType = {
-						name = "civs_count"
-						position = { x = 2 y = 7 }
-						font = "hoi_16mbs"
-						text = "XX/XX"
-						maxWidth = 55
-						maxHeight = 17
-						multiline = no
-						format = center
-					}
+					iconType = { name = "ongoing_payment_anim" spriteType = "GFX_ongoing_contruction_anim" }
+					iconType = { name = "factory_payment_all_collected_icon" spriteType = "GFX_module_requirements" }
+					instantTextboxType = { name = "civs_count" font = "hoi_16mbs" text = "" }
 				}
 			}
-
-				containerWindowType = {
-					name = "cic_info"
-					position = { x=0 y=0 }
-
-				iconType = {
-					name = "cic_icon"
-					spriteType = "GFX_civ_factory_output_icon"
-					position = { x = 0 y = 23 }
-				}
-				iconType = {
-					name = "payment_progress"
-					spriteType = "GFX_purchase_contract_progress"
-					position = { x=30 y= 30 }
-				}
+			containerWindowType = {
+				name = "cic_info"
+				iconType = { name = "cic_icon" spriteType = "GFX_civ_factory_output_icon" }
+				iconType = { name = "payment_progress" spriteType = "GFX_purchase_contract_progress" }
 			}
 		}
-
 		containerWindowType = {
 			name = "contract_equipment_icons"
-			position = { x = 0 y = 85 }
-			size = { width=400 height=43 }
-
-			OverlappingElementsBoxType = {
-				# type contract_equipment_type
-				name = "equipment_icons"
-				position = { x = 20 y = 0 }
-				size = { x = 350 y = 48 }
-				format = left
-				spacing = 0
-			}
+			OverlappingElementsBoxType = { name = "equipment_icons" position = { x=0 y=0 } size = { x=10 y=10 } }
 		}
 	}
+
 	containerWindowType = {
 		name = "contract_equipment_type"
-		size = { width=70 height=48 }
-
-	
-		iconType = {
-			name = "icon"
-			spriteType = "GFX_intel_ledger_eq_icon"
-			position = { x=0 y=0 }
-			alwaystransparent = yes
-		}
-
-		instantTextboxType = {
-			name = "amount"
-			position = { x = 42 y = 18 }
-			font = "hoi_16mbs"
-			text = "00"
-			maxWidth = 30
-			maxHeight = 30
-			format = left
-			alwaystransparent = yes
-		}
+		position = { x=-9999 y=-9999 }
+		size = { width=10 height=10 }
+		iconType = { name = "icon" spriteType = "GFX_intel_ledger_eq_icon" }
+		instantTextboxType = { name = "amount" font = "hoi_16mbs" text = "" }
 	}
 }

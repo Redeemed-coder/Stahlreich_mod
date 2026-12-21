@@ -1,0 +1,91 @@
+# ==========================================================
+# 1. 信用格付け（アイコン下の日本語ラベル）
+# ==========================================================
+defined_text = {
+	name = GetCreditRatingLabel
+	text = {
+		trigger = { check_variable = { econ_system = 21 } }
+		localization_key = ECON_NA # 「経済無し」の時は格付けも N/A
+	}
+	text = {
+		trigger = { check_variable = { credit_rating = 1 } }
+		localization_key = ECON_RATING_LABEL_1
+	}
+	text = {
+		trigger = {
+			check_variable = { credit_rating > 1 }
+			check_variable = { credit_rating < 4 }
+		}
+		localization_key = ECON_RATING_LABEL_2
+	}
+	text = {
+		trigger = {
+			check_variable = { credit_rating > 3 }
+			check_variable = { credit_rating < 7 }
+		}
+		localization_key = ECON_RATING_LABEL_3
+	}
+	text = {
+		trigger = {
+			check_variable = { credit_rating > 6 }
+			check_variable = { credit_rating < 10 }
+		}
+		localization_key = ECON_RATING_LABEL_4
+	}
+	text = {
+		trigger = { check_variable = { credit_rating = 10 } }
+		localization_key = ECON_RATING_LABEL_5
+	}
+	text = {
+		localization_key = ECON_RATING_LABEL_1
+	}
+}
+
+# ==========================================================
+# 2. 全21種の経済体制表示（GetEconSystemName）
+# ==========================================================
+defined_text = {
+	name = GetEconSystemName
+	# 統制型経済 (1-4)
+	text = { trigger = { check_variable = { econ_system = 1 } } localization_key = ECON_SYS_1 }
+	text = { trigger = { check_variable = { econ_system = 2 } } localization_key = ECON_SYS_2 }
+	text = { trigger = { check_variable = { econ_system = 3 } } localization_key = ECON_SYS_3 }
+	text = { trigger = { check_variable = { econ_system = 4 } } localization_key = ECON_SYS_4 }
+	# 市場経済 (5-12)
+	text = { trigger = { check_variable = { econ_system = 5 } } localization_key = ECON_SYS_5 }
+	text = { trigger = { check_variable = { econ_system = 6 } } localization_key = ECON_SYS_6 }
+	text = { trigger = { check_variable = { econ_system = 7 } } localization_key = ECON_SYS_7 }
+	text = { trigger = { check_variable = { econ_system = 8 } } localization_key = ECON_SYS_8 }
+	text = { trigger = { check_variable = { econ_system = 9 } } localization_key = ECON_SYS_9 }
+	text = { trigger = { check_variable = { econ_system = 10 } } localization_key = ECON_SYS_10 }
+	text = { trigger = { check_variable = { econ_system = 11 } } localization_key = ECON_SYS_11 }
+	text = { trigger = { check_variable = { econ_system = 12 } } localization_key = ECON_SYS_12 }
+	# 計画経済 (13-17)
+	text = { trigger = { check_variable = { econ_system = 13 } } localization_key = ECON_SYS_13 }
+	text = { trigger = { check_variable = { econ_system = 14 } } localization_key = ECON_SYS_14 }
+	text = { trigger = { check_variable = { econ_system = 15 } } localization_key = ECON_SYS_15 }
+	text = { trigger = { check_variable = { econ_system = 16 } } localization_key = ECON_SYS_16 }
+	text = { trigger = { check_variable = { econ_system = 17 } } localization_key = ECON_SYS_17 }
+	# その他 (18-21)
+	text = { trigger = { check_variable = { econ_system = 18 } } localization_key = ECON_SYS_18 }
+	text = { trigger = { check_variable = { econ_system = 19 } } localization_key = ECON_SYS_19 }
+	text = { trigger = { check_variable = { econ_system = 20 } } localization_key = ECON_SYS_20 }
+	text = { trigger = { check_variable = { econ_system = 21 } } localization_key = ECON_SYS_21 }
+	# 未設定時のデフォルト（混合経済）
+	text = { localization_key = ECON_SYS_7 }
+}
+
+# ==========================================================
+# 3. 経済圏表示（GetEconSphereName）
+# ==========================================================
+defined_text = {
+	name = GetEconSphereName
+	text = { trigger = { check_variable = { econ_system = 21 } } localization_key = ECON_NA }
+	text = { trigger = { check_variable = { econ_sphere = 1 } } localization_key = ECON_SPHERE_1 }
+	text = { trigger = { check_variable = { econ_sphere = 2 } } localization_key = ECON_SPHERE_2 }
+	text = { trigger = { check_variable = { econ_sphere = 3 } } localization_key = ECON_SPHERE_3 }
+	text = { trigger = { check_variable = { econ_sphere = 4 } } localization_key = ECON_SPHERE_4 }
+	text = { trigger = { check_variable = { econ_sphere = 5 } } localization_key = ECON_SPHERE_5 }
+	text = { trigger = { check_variable = { econ_sphere = 6 } } localization_key = ECON_SPHERE_6 }
+	text = { localization_key = ECON_SPHERE_0 }
+}

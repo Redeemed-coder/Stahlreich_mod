@@ -1,0 +1,64 @@
+# ==========================================================
+# ゲーム開始時の経済初期設定（common/scripted_effects/my_economy_effects.txt）
+# ==========================================================
+init_economy = {
+	# 1. まず全国家に「デフォルト値（標準設定）」を入れる
+	set_variable = { econ_system = 7 }    # デフォルトは 7（混合経済）
+	set_variable = { econ_sphere = 0 }    # デフォルトは 0（独立経済・未加盟）
+	set_variable = { credit_rating = 4 }  # デフォルトは 4（BBB）
+
+	# 初期GDP ＝ 民需工場数 × 10
+	set_variable = { gdp = num_of_civilian_factories }
+	multiply_variable = { gdp = 10 }
+	set_variable = { foreign_reserves = 50 }
+
+	# 2. 国タグ（TAG）ごとに個別の経済体制・経済圏・格付けを上書き設定
+	if = {
+		limit = { tag = USA } # アメリカ合衆国
+		set_variable = { econ_system = 5 }    # 5：自由市場資本主義
+		set_variable = { econ_sphere = 1 }    # 1：自由国家経済共同体（ドル圏）
+		set_variable = { credit_rating = 1 }  # 1：AAA（最上級信用）
+	}
+	else_if = {
+		limit = { tag = GER } # ドイツ国
+		set_variable = { econ_system = 4 }    # 4：ゲレンケ・ヴィルトシャフト（誘導経済）
+		set_variable = { econ_sphere = 2 }    # 2：欧州関税同盟（マルク圏）
+		set_variable = { credit_rating = 2 }  # 2：AA
+	}
+	else_if = {
+		limit = { tag = ENG } # イギリス
+		set_variable = { econ_system = 6 }    # 6：社会的市場経済
+		set_variable = { econ_sphere = 1 }    # 1：自由国家経済共同体
+		set_variable = { credit_rating = 3 }  # 3：A
+	}
+	else_if = {
+		limit = { tag = FRA } # フランス
+		set_variable = { econ_system = 1 }    # 1：ディリジスム
+		set_variable = { econ_sphere = 1 }    # 1：自由国家経済共同体
+		set_variable = { credit_rating = 3 }  # 3：A
+	}
+	else_if = {
+		limit = { tag = ITA } # イタリア
+		set_variable = { econ_system = 3 }    # 3：コーポラティズム
+		set_variable = { econ_sphere = 3 }    # 3：地中海盟約
+		set_variable = { credit_rating = 4 }  # 4：BBB
+	}
+	else_if = {
+		limit = { tag = SOV } # ソビエト連邦（またはロシア残党）
+		set_variable = { econ_system = 10 }   # 10：ホズラショート・システム（または 13：計画経済）
+		set_variable = { econ_sphere = 4 }    # 4：ユーラシア同盟
+		set_variable = { credit_rating = 5 }  # 5：BB
+	}
+	else_if = {
+		limit = { tag = JAP } # 大日本帝国（日本）
+		set_variable = { econ_system = 2 }    # 2：国家資本主義（または 5：自由市場）
+		set_variable = { econ_sphere = 5 }    # 5：大東亜共栄圏
+		set_variable = { credit_rating = 2 }  # 2：AA
+	}
+	else_if = {
+		limit = { tag = CHI } # 中華民国
+		set_variable = { econ_system = 1 }    # 1：ディリジスム
+		set_variable = { econ_sphere = 6 }    # 6：広州条約機構
+		set_variable = { credit_rating = 4 }  # 4：BBB
+	}
+}

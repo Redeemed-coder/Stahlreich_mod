@@ -1,0 +1,58 @@
+﻿l_japanese:
+ ECON_NA: "§gN/A§!"
+
+ # 信用格付けラベル
+ ECON_RATING_LABEL_1: "§G最上級信用§!"
+ ECON_RATING_LABEL_2: "§G優良債権§!"
+ ECON_RATING_LABEL_3: "§Y投資適格§!"
+ ECON_RATING_LABEL_4: "§O投機的格付§!"
+ ECON_RATING_LABEL_5: "§R債務不履行§!"
+
+ # 全21種の経済体制（カテゴリー別カラー分け）
+ # 【統制型経済：シアン/ブルー系】
+ ECON_SYS_1: "§Dディリジスム§!"
+ ECON_SYS_2: "§D国家資本主義§!"
+ ECON_SYS_3: "§Dコーポラティズム§!"
+ ECON_SYS_4: "§D誘導経済§!"
+
+ # 【市場経済：グリーン/ゴールド系】
+ ECON_SYS_5: "§G自由市場資本主義§!"
+ ECON_SYS_6: "§G社会的市場経済§!"
+ ECON_SYS_7: "§G混合経済§!"
+ ECON_SYS_8: "§G農本主義経済§!"
+ ECON_SYS_9: "§Y社会主義市場経済§!"
+ ECON_SYS_10: "§Yホズラショート・システム§!"
+ ECON_SYS_11: "§G民主経済§!"
+ ECON_SYS_12: "§w企業寡占§!"
+
+ # 【計画経済：レッド/オレンジ系】
+ ECON_SYS_13: "§R社会主義計画経済§!"
+ ECON_SYS_14: "§O労働者自主管理経済§!"
+ ECON_SYS_15: "§Cアナルコ・コミュニズム§!"
+ ECON_SYS_16: "§e戦時共産主義§!"
+ ECON_SYS_17: "§O軍事統制経済§!"
+
+ # 【その他：グレー/特殊系】
+ ECON_SYS_18: "§L自給自足経済§!"
+ ECON_SYS_19: "§r略奪経済§!"
+ ECON_SYS_20: "§L物々交換§!"
+ ECON_SYS_21: "§g経済無し§!"
+
+ # 経済圏
+ ECON_SPHERE_0: "未加盟"
+ ECON_SPHERE_1: "§M自由国家経済共同体§!"
+ ECON_SPHERE_2: "§Dオイローパ関税同盟§!"
+ ECON_SPHERE_3: "§O地中海盟約§!"
+ ECON_SPHERE_4: "§Rユーラシア経済同盟§!"
+ ECON_SPHERE_5: "§Y大東亜経済会議§!"
+ ECON_SPHERE_6: "§G広州条約機構§!"
+
+ # ツールチップ定義（マウスオーバー時の表示）
+ ECON_SYSTEM_TOOLTIP: "経済体制：[GetEconSystemName]"
+ ECON_SYSTEM_TOOLTIP_DELAYED: "現在の国家が採用している経済システムです。体制によって実質成長率、税収効率、インフレ傾向、および外貨決済コストが変化します。"
+
+ ECON_RATING_TOOLTIP: "信用格付け：[GetCreditRatingLabel]"
+ ECON_RATING_TOOLTIP_DELAYED: "国債対GDP比、財政収支、インフレ率、および政治的安定度から毎月評価されます。格付けが高いほど低金利で国債を発行できます。"
+
+ ECON_SPHERE_TOOLTIP: "所属経済圏：[GetEconSphereName]"
+ ECON_SPHERE_TOOLTIP_DELAYED: "現在加盟している国際通商・通貨ブロックです。同一経済圏内の国家とは外貨負担を抑えて貿易を行うことができます。"
