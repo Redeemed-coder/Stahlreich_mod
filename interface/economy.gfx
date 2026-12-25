@@ -4,13 +4,62 @@ spriteTypes = {
 		texturefile = "gfx/interface/economy/icon_top_right_panel.dds"
 	}
 	spriteType = {
-    name = "GFX_econ_credit_rating_icons"
-    texturefile = "gfx/interface/economy/credit_rating_icons.dds"
-    noOfFrames = 10
-}
-	spriteType = {
-		name = "GFX_econ_credit_rating"
-		texturefile = "gfx/interface/economy/credit_rating.dds" # ← 実際のファイル名に合わせる
+		name = "GFX_econ_credit_rating_icons"
+		texturefile = "gfx/interface/economy/credit_rating_icons.dds"
 		noOfFrames = 10
 	}
+	spriteType = {
+		name = "GFX_econ_credit_rating"
+		texturefile = "gfx/interface/economy/credit_rating.dds"
+		noOfFrames = 10
+	}
+	spriteType = {
+		name = "GFX_economy_header_bg"
+		texturefile = "gfx/interface/economy_header_bg.dds"
+	}
+	corneredTileSpriteType = {
+		name = "GFX_cyan_border_150"
+		size = { x = 150 y = 150 }
+		textureFile = "gfx/interface/economy/cyan_border_150x150.dds"
+		borderSize = { x = 3 y = 3 } # ← 元の「8」を「3」に変更
+		tilingCenter = yes
+	}
+	spriteType = {
+		name = "GFX_cyan_divider_vertical"
+		texturefile = "gfx/interface/economy/cyan_divider_vertical.dds"
+	}
+	spriteType = {
+		name = "GFX_mid_triple_frame"
+		texturefile = "gfx/interface/economy/mid_triple_frame.dds"
+	}
+	spriteType = {
+		name = "GFX_graph_grid_bg"
+		texturefile = "gfx/interface/economy/graph_grid_bg.dds"
+	}
+	# 歳入・歳出の円グラフ本体（例：64x64px × 20フレーム横並び）
+	spriteType = {
+		name = "GFX_budget_pie_chart"
+		texturefile = "gfx/interface/economy/budget_pie_chart.dds"
+		noOfFrames = 20
+	}
+
+	# TNO神テク：円グラフの上に被せるホログラム・ドーナツリング枠（64x64px 1枚絵）
+	spriteType = {
+		name = "GFX_pie_ring_overlay"
+		texturefile = "gfx/interface/economy/pie_ring_overlay.dds"
+	}
+
+	# 予算調整バー（横長プログレスバー：シアン発光）
+progressbartype = {
+    name = "GFX_budget_slider_bar"
+    textureFile1 = "gfx/interface/economy/bar_full.dds"
+    textureFile2 = "gfx/interface/economy/bar_empty.dds"
+    size = { x = 120 y = 18 }
+    effectFile = "gfx/FX/progress.lua"
+    horizontal = yes
+}
+
+
+
+
 }

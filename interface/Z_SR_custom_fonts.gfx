@@ -1621,4 +1621,50 @@ bitmapfonts = {
 		b = { 100 100 100 } # Dark Grey
 	}
 	}
+
+    # --- smartfont_48 (Aldrich 特大数字用) ---
+    bitmapfont = {
+        name = "Aldrich_48"
+        fontfiles = { "gfx/fonts/japanese/Aldrich_48" }
+        color = 0xffa4fcff
+		textcolors = {
+		### Default Colors ###
+		F = { 178 201 194 } # New default
+		L = { 195 176 145 } # Tan (default for certain areas like bios)
+		D = { 89 199 194 }  # Default CRT blue color (Baby Blue)
+		M = { 35 206 255 }  # Light Neon Blue (old CRT default)
+
+		### Base Colors ###
+		W = { 255 255 255 } # White
+		B = { 47 138 135 }  # Blue
+		G = { 133 234 142 } # Green
+		R = { 224 130 130 } # Red
+		g = { 176 176 176 } # Gray
+		Y = { 220 218 80 }  # Yellow
+		H = { 220 218 80 }  # Duplicate yellow from basegame
+		O = { 234 161 14 }  # Orange
+		C = { 253 100 144 } # Hot Pink
+		P = { 169 27 79 }   # Pink
+		r = { 132 50 0 }    # Rust Brown
+		w = { 211 201 0 }   # Gold
+		e = { 146 0 0 }     # Dark Red
+		p = { 204 0 204 }   # Magenta
+		j = { 153 102 51 }  # Brown
+		S = { 255 128 114 } # Salmon
+		x = { 225 0 0 }     # Uber-red
+		y = { 0 225 0 }     # Uber-green
+		z = { 22 88 255 }   # Uber-blue
+		l = { 147 112 219 } # Lavender
+		n = { 60 180 60 }   # Dark Green
+		q = { 65 65 65 }    # Darker Grey
+		Q = { 0 84 142 }    # Prussian Blue
+		I = { 116 71 209 }  # Deep Purple
+		}
+	}
+    bitmapfont_override = {
+        name = "Aldrich_48"
+        fontfiles = { "gfx/fonts/japanese/Aldrich_48" }
+        languages = { "l_japanese" }
+        color = 0xffa4fcff
+    }
 }

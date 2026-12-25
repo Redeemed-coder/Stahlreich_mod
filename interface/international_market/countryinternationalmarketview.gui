@@ -7,7 +7,7 @@ guiTypes = {
 		show_animation_type = decelerated
 		hide_animation_type = accelerated
 		animation_time = 300
-		size = { width=550 height=100%% }
+		size = { width=800 height=100%% }
 
 		show_sound = menu_open_window
 
@@ -20,8 +20,8 @@ guiTypes = {
 		# 2. 一番上のヘッダーバー
 		iconType = {
 			name = "production_header_bg"
-			spriteType = "GFX_header_bg"
-			position = { x=5 y=7 }
+			spriteType = "GFX_economy_header_bg"
+			position = { x=6 y=4 }
 			Orientation = "UPPER_LEFT"
 		}
 
@@ -40,7 +40,7 @@ guiTypes = {
 		# 4. 閉じるボタン
 		buttonType = {
 			name = "close_button"
-			position = { x=-43 y=9 }
+			position = { x=-46 y=11 }
 			quadTextureSprite = "GFX_closebutton"
 			buttonFont = "Main_14_black"
 			shortcut = "ESCAPE"
@@ -111,38 +111,1169 @@ guiTypes = {
 	# =====================================================================
 	# 自作「経済タブ」オーバーレイ（Scripted GUIで自動合体表示される本体）
 	# =====================================================================
+
+	
 	containerWindowType = {
 		name = "economy_custom_overlay"
 		position = { x=0 y=0 }
-		size = { width=550 height=100%% }
+		size = { width=800 height=100%% }
 
-		# テスト用GDP表示
-		instantTextboxType = {
-			name = "test_gdp_text"
-			position = { x=30 y=68 }
-			font = "smartfont_white_24"
-			text = "GDP: [?gdp]B"
-			maxWidth = 240
-			maxHeight = 30
+
+		# =====================================================================
+		# 中段：3連一体型モニター（限界大型化：241x124 ＋ 時系列目盛り入り）
+		# =====================================================================
+		containerWindowType = {
+			name = "mid_triple_monitor_box"
+			position = { x=20 y=166 }
+			size = { width=759 height=215 } # ※下へ10pxだけ拡張して時系列目盛りスペースを確保
+
+			iconType = {
+				name = "triple_frame_bg"
+				spriteType = "GFX_mid_triple_frame"
+				position = { x=0 y=0 }
+			}
+
+			# -----------------------------------------------------------------
+			# 左区画：インフレ率（3連アクションボタン）
+			# -----------------------------------------------------------------
+			instantTextboxType = {
+				name = "inflation_header"
+				position = { x=6 y=5 }
+				font = "smartfont_cyan_24"
+				text = "ECON_GRAPH_INFLATION_HEADER"
+				maxWidth = 241
+				format = center
+				pdx_tooltip = "INFLATION_GRAPH_TOOLTIP"
+			}
+
+			containerWindowType = {
+				name = "inflation_plot_area"
+				position = { x=6 y=29 }
+				size = { width=241 height=130 }
+
+				iconType = {
+					name = "plot_bg"
+					spriteType = "GFX_graph_grid_bg" # ※まだ画像がなければ GFX_cyan_border_150
+					position = { x=0 y=5 }
+				}
+			}
+
+			# 信用創造（そのまま維持）
+			instantTextboxType = {
+				name = "credit_creation_label"
+				position = { x=10 y=215 }
+				font = "smartfont_cyan_15"
+				text = "信用創造:"
+				maxWidth = 120
+				format = left
+			}
+			instantTextboxType = {
+				name = "credit_creation_val"
+				position = { x=133 y=215 }
+				font = "smartfont_cyan_15"
+				text = "[?credit_creation|.2]%"
+				maxWidth = 108
+				format = right
+			}
+
+			# 3連アクションボタン（横並び：幅74px × 3個）
+			buttonType = {
+				name = "currency_reform_btn"
+				position = { x=9 y=235 }
+				size = { x=74 y=24 }
+				quadTextureSprite = "GFX_cyan_border_150"
+				buttonFont = "smartfont_cyan_15"
+				buttonText = "紙幣刷新"
+				pdx_tooltip = "CURRENCY_REFORM_TOOLTIP"
+			}
+			buttonType = {
+				name = "print_money_btn"
+				position = { x=89 y=235 }
+				size = { x=74 y=24 }
+				quadTextureSprite = "GFX_cyan_border_150"
+				buttonFont = "smartfont_cyan_15"
+				buttonText = "緊急増刷"
+				pdx_tooltip = "PRINT_MONEY_TOOLTIP"
+			}
+			buttonType = {
+				name = "emergency_hike_btn"
+				position = { x=169 y=235 }
+				size = { x=74 y=24 }
+				quadTextureSprite = "GFX_cyan_border_150"
+				buttonFont = "smartfont_cyan_15"
+				buttonText = "緊急利上"
+				pdx_tooltip = "EMERGENCY_HIKE_TOOLTIP"
+			}
+
+
+			# -----------------------------------------------------------------
+			# 中央区画：経済成長率
+			# -----------------------------------------------------------------
+			instantTextboxType = {
+				name = "gdp_graph_header"
+				position = { x=259 y=5 }
+				font = "smartfont_cyan_24"
+				text = "ECON_GRAPH_GDP_HEADER"
+				maxWidth = 241
+				format = center
+				pdx_tooltip = "GDP_GRAPH_TOOLTIP"
+			}
+
+			containerWindowType = {
+				name = "gdp_plot_area"
+				position = { x=259 y=29 }
+				size = { width=241 height=124 }
+
+				iconType = {
+					name = "plot_bg"
+					spriteType = "GFX_graph_grid_bg"
+					position = { x=0 y=5 }
+				}
+			}
+
+			instantTextboxType = {
+				name = "nominal_growth_label"
+				position = { x=263 y=215 }
+				font = "smartfont_cyan_15"
+				text = "名目成長:"
+				maxWidth = 120
+				format = left
+			}
+			instantTextboxType = {
+				name = "nominal_growth_val"
+				position = { x=386 y=215 }
+				font = "smartfont_cyan_15"
+				text = "+[?nominal_gdp_growth|.2]%"
+				maxWidth = 108
+				format = right
+			}
+
+			instantTextboxType = {
+				name = "real_growth_sub_label"
+				position = { x=263 y=230 }
+				font = "smartfont_cyan_15"
+				text = "実質成長:"
+				maxWidth = 120
+				format = left
+			}
+			instantTextboxType = {
+				name = "real_growth_sub_val"
+				position = { x=386 y=230 }
+				font = "smartfont_cyan_15"
+				text = "+[?real_gdp_growth|.2]%"
+				maxWidth = 108
+				format = right
+			}
+
+			# -----------------------------------------------------------------
+			# 右区画：国債対GDP比
+			# -----------------------------------------------------------------
+			instantTextboxType = {
+				name = "debt_graph_header"
+				position = { x=512 y=5 }
+				font = "smartfont_cyan_24"
+				text = "ECON_GRAPH_DEBT_HEADER"
+				maxWidth = 241
+				format = center
+				pdx_tooltip = "DEBT_GRAPH_TOOLTIP"
+			}
+
+			containerWindowType = {
+				name = "debt_plot_area"
+				position = { x=512 y=29 }
+				size = { width=241 height=124 }
+
+				iconType = {
+					name = "plot_bg"
+					spriteType = "GFX_graph_grid_bg"
+					position = { x=0 y=5 }
+				}
+			}
+
+			instantTextboxType = {
+				name = "debt_limit_label"
+				position = { x=516 y=215 }
+				font = "smartfont_cyan_15"
+				text = "債務限度:"
+				maxWidth = 110
+				format = left
+			}
+			instantTextboxType = {
+				name = "debt_limit_val"
+				position = { x=636 y=215 }
+				font = "smartfont_cyan_15"
+				text = "150%"
+				maxWidth = 111
+				format = right
+			}
+
+			instantTextboxType = {
+				name = "debt_total_label"
+				position = { x=516 y=230 }
+				font = "smartfont_cyan_15"
+				text = "国債残高:"
+				maxWidth = 110
+				format = left
+			}
+			instantTextboxType = {
+				name = "debt_total_val"
+				position = { x=636 y=230 }
+				font = "smartfont_cyan_15"
+				text = "[?national_debt|0] B"
+				maxWidth = 111
+				format = right
+			}
+
+			instantTextboxType = {
+				name = "debt_interest_label"
+				position = { x=516 y=245 }
+				font = "smartfont_cyan_15"
+				text = "国債金利:"
+				maxWidth = 110
+				format = left
+			}
+			instantTextboxType = {
+				name = "debt_interest_val"
+				position = { x=636 y=245 }
+				font = "smartfont_cyan_15"
+				text = "[?debt_interest_rate|.2]%"
+				maxWidth = 111
+				format = right
+			}
 		}
 
-		# 右上：経済体制・信用格付け・経済圏カード
+		# =====================================================================
+		# 下段左：国家財政ボックス（TNO式ホログラム円グラフ ＋ 予算スライダー完全版）
+		# =====================================================================
 		containerWindowType = {
-			name = "top_right_status_box"
-			position = { x=285 y=43 }
-			size = { width=255 height=105 }
+			name = "national_budget_box"
+			position = { x=20 y=445 }
+			size = { width=425 height=540 }
 
-			# 自作した専用フレーム画像
+			background = {
+				name = "bg"
+				quadTextureSprite = "GFX_cyan_border_150"
+			}
+
+			# ヘッダー
+			instantTextboxType = {
+				name = "budget_box_title"
+				position = { x=14 y=12 }
+				font = "smartfont_cyan_24"
+				text = "国家財政"
+				maxWidth = 160
+				format = left
+			}
+			instantTextboxType = {
+				name = "net_budget_balance_val"
+				position = { x=180 y=15 }
+				font = "smartfont_cyan_15"
+				text = "ECON_NET_BUDGET_VAL"
+				maxWidth = 231
+				format = right
+				pdx_tooltip = "NET_BUDGET_TOOLTIP"
+			}
+
+			# -----------------------------------------------------------------
+			# 上部エリア（y=48 〜 230）：歳入・歳出の円グラフ ＋ 内訳リスト
+			# -----------------------------------------------------------------
+			# 【左列：歳入】
+			instantTextboxType = {
+				name = "revenue_header"
+				position = { x=14 y=48 }
+				font = "smartfont_cyan_15"
+				text = "ECON_REVENUE_HEADER"
+				maxWidth = 195
+				format = center
+			}
+
+			# 歳入円グラフ本体（64x64px 中央配置）
+			iconType = {
+				name = "revenue_pie_icon"
+				spriteType = "GFX_budget_pie_chart"
+				position = { x=78 y=74 }
+			}
+			# TNO神テク：ドーナツリング枠オーバーレイ
+			iconType = {
+				name = "revenue_pie_overlay"
+				spriteType = "GFX_pie_ring_overlay"
+				position = { x=78 y=74 }
+				pdx_tooltip = "REVENUE_PIE_TOOLTIP"
+			}
+
+			# 歳入内訳3行
+			instantTextboxType = {
+				name = "rev_tax_label"
+				position = { x=16 y=158 }
+				font = "smartfont_cyan_15"
+				text = "税収:"
+				maxWidth = 100
+				format = left
+			}
+			instantTextboxType = {
+				name = "rev_tax_val"
+				position = { x=116 y=158 }
+				font = "smartfont_cyan_15"
+				text = "[?rev_tax|.2] B"
+				maxWidth = 86
+				format = right
+			}
+
+			instantTextboxType = {
+				name = "rev_soe_label"
+				position = { x=16 y=180 }
+				font = "smartfont_cyan_15"
+				text = "国有・資源収益:"
+				maxWidth = 115
+				format = left
+			}
+			instantTextboxType = {
+				name = "rev_soe_val"
+				position = { x=126 y=180 }
+				font = "smartfont_cyan_15"
+				text = "[?rev_soe|.2] B"
+				maxWidth = 76
+				format = right
+			}
+
+			instantTextboxType = {
+				name = "rev_aid_label"
+				position = { x=16 y=202 }
+				font = "smartfont_cyan_15"
+				text = "対外援助受取:"
+				maxWidth = 115
+				format = left
+			}
+			instantTextboxType = {
+				name = "rev_aid_val"
+				position = { x=126 y=202 }
+				font = "smartfont_cyan_15"
+				text = "[?rev_aid|.2] B"
+				maxWidth = 76
+				format = right
+			}
+
+			# 中央の縦仕切り線
+			iconType = {
+				name = "budget_col_divider"
+				spriteType = "GFX_cyan_divider_vertical"
+				position = { x=212 y=50 }
+				scale = 1.8
+			}
+
+			# 【右列：歳出】
+			instantTextboxType = {
+				name = "expenditure_header"
+				position = { x=220 y=48 }
+				font = "smartfont_cyan_15"
+				text = "ECON_EXPENDITURE_HEADER"
+				maxWidth = 195
+				format = center
+			}
+
+			# 歳出円グラフ本体（64x64px 中央配置）
+			iconType = {
+				name = "expenditure_pie_icon"
+				spriteType = "GFX_budget_pie_chart"
+				position = { x=284 y=74 }
+			}
+			# TNO神テク：ドーナツリング枠オーバーレイ
+			iconType = {
+				name = "expenditure_pie_overlay"
+				spriteType = "GFX_pie_ring_overlay"
+				position = { x=284 y=74 }
+				pdx_tooltip = "EXPENDITURE_PIE_TOOLTIP"
+			}
+
+			# 歳出内訳3行
+			instantTextboxType = {
+				name = "exp_mil_label"
+				position = { x=224 y=158 }
+				font = "smartfont_cyan_15"
+				text = "軍事費:"
+				maxWidth = 100
+				format = left
+			}
+			instantTextboxType = {
+				name = "exp_mil_val"
+				position = { x=324 y=158 }
+				font = "smartfont_cyan_15"
+				text = "[?exp_military|.2] B"
+				maxWidth = 86
+				format = right
+			}
+
+			instantTextboxType = {
+				name = "exp_civ_label"
+				position = { x=224 y=180 }
+				font = "smartfont_cyan_15"
+				text = "民生・社会保障:"
+				maxWidth = 115
+				format = left
+			}
+			instantTextboxType = {
+				name = "exp_civ_val"
+				position = { x=334 y=180 }
+				font = "smartfont_cyan_15"
+				text = "[?exp_civilian|.2] B"
+				maxWidth = 76
+				format = right
+			}
+
+			instantTextboxType = {
+				name = "exp_debt_label"
+				position = { x=224 y=202 }
+				font = "smartfont_cyan_15"
+				text = "国債利払い:"
+				maxWidth = 115
+				format = left
+			}
+			instantTextboxType = {
+				name = "exp_debt_val"
+				position = { x=334 y=202 }
+				font = "smartfont_cyan_15"
+				text = "[?exp_interest|.2] B"
+				maxWidth = 76
+				format = right
+			}
+
+			# -----------------------------------------------------------------
+			# 中部エリア（y=245 〜 410）：視覚プログレスバー付き予算調整（4本）
+			# -----------------------------------------------------------------
+			instantTextboxType = {
+				name = "budget_slider_section_title"
+				position = { x=14 y=245 }
+				font = "smartfont_cyan_15"
+				text = "【税制・歳出配分コントロール】"
+				maxWidth = 300
+				format = left
+			}
+
+			# 1. 実効税率設定
+			instantTextboxType = {
+				name = "tax_slider_label"
+				position = { x=16 y=276 }
+				font = "smartfont_cyan_15"
+				text = "実効税率設定:"
+				maxWidth = 140
+				format = left
+			}
+			buttonType = {
+				name = "tax_rate_down_btn"
+				position = { x=175 y=272 }
+				size = { x=24 y=24 }
+				quadTextureSprite = "GFX_cyan_border_150"
+				buttonFont = "smartfont_cyan_15"
+				buttonText = "<"
+				pdx_tooltip = "TAX_RATE_DOWN_TOOLTIP"
+			}
+			buttonType = {
+				name = "tax_rate_bar_frame"
+				position = { x=203 y=273 }
+				size = { x=179 y=22 } # ★122→179に拡張
+				quadTextureSprite = "GFX_cyan_border_150"
+				pdx_tooltip = "TAX_RATE_BAR_TOOLTIP"
+			}
+			iconType = {
+				name = "tax_rate_bar"
+				spriteType = "GFX_budget_slider_bar"
+				position = { x=204 y=275 }
+			}
+			buttonType = {
+				name = "tax_rate_up_btn"
+				position = { x=386 y=272 }
+				size = { x=24 y=24 }
+				quadTextureSprite = "GFX_cyan_border_150"
+				buttonFont = "smartfont_cyan_15"
+				buttonText = ">"
+				pdx_tooltip = "TAX_RATE_UP_TOOLTIP"
+			}
+
+			# 2. 軍事予算水準
+			instantTextboxType = {
+				name = "mil_slider_label"
+				position = { x=16 y=312 }
+				font = "smartfont_cyan_15"
+				text = "軍事予算水準:"
+				maxWidth = 140
+				format = left
+			}
+			buttonType = {
+				name = "mil_budget_down_btn"
+				position = { x=175 y=308 }
+				size = { x=24 y=24 }
+				quadTextureSprite = "GFX_cyan_border_150"
+				buttonFont = "smartfont_cyan_15"
+				buttonText = "<"
+				pdx_tooltip = "MIL_BUDGET_DOWN_TOOLTIP"
+			}
+			buttonType = {
+				name = "mil_budget_bar_frame"
+				position = { x=203 y=309 }
+				size = { x=179 y=22 } # ★122→179に拡張
+				quadTextureSprite = "GFX_cyan_border_150"
+				pdx_tooltip = "MIL_BUDGET_BAR_TOOLTIP"
+			}
+			iconType = {
+				name = "mil_budget_bar"
+				spriteType = "GFX_budget_slider_bar"
+				position = { x=204 y=311 }
+			}
+			buttonType = {
+				name = "mil_budget_up_btn"
+				position = { x=386 y=308 }
+				size = { x=24 y=24 }
+				quadTextureSprite = "GFX_cyan_border_150"
+				buttonFont = "smartfont_cyan_15"
+				buttonText = ">"
+				pdx_tooltip = "MIL_BUDGET_UP_TOOLTIP"
+			}
+
+			# 3. 民生・福祉支出
+			instantTextboxType = {
+				name = "civ_slider_label"
+				position = { x=16 y=348 }
+				font = "smartfont_cyan_15"
+				text = "民生・福祉支出:"
+				maxWidth = 140
+				format = left
+			}
+			buttonType = {
+				name = "civ_budget_down_btn"
+				position = { x=175 y=344 }
+				size = { x=24 y=24 }
+				quadTextureSprite = "GFX_cyan_border_150"
+				buttonFont = "smartfont_cyan_15"
+				buttonText = "<"
+				pdx_tooltip = "CIV_BUDGET_DOWN_TOOLTIP"
+			}
+			buttonType = {
+				name = "civ_budget_bar_frame"
+				position = { x=203 y=345 }
+				size = { x=179 y=22 } # ★122→179に拡張
+				quadTextureSprite = "GFX_cyan_border_150"
+				pdx_tooltip = "CIV_BUDGET_BAR_TOOLTIP"
+			}
+			iconType = {
+				name = "civ_budget_bar"
+				spriteType = "GFX_budget_slider_bar"
+				position = { x=204 y=347 }
+			}
+			buttonType = {
+				name = "civ_budget_up_btn"
+				position = { x=386 y=344 }
+				size = { x=24 y=24 }
+				quadTextureSprite = "GFX_cyan_border_150"
+				buttonFont = "smartfont_cyan_15"
+				buttonText = ">"
+				pdx_tooltip = "CIV_BUDGET_UP_TOOLTIP"
+			}
+
+			# 4. 公共事業投資
+			instantTextboxType = {
+				name = "infra_slider_label"
+				position = { x=16 y=384 }
+				font = "smartfont_cyan_15"
+				text = "公共事業投資:"
+				maxWidth = 140
+				format = left
+			}
+			buttonType = {
+				name = "infra_budget_down_btn"
+				position = { x=175 y=380 }
+				size = { x=24 y=24 }
+				quadTextureSprite = "GFX_cyan_border_150"
+				buttonFont = "smartfont_cyan_15"
+				buttonText = "<"
+				pdx_tooltip = "INFRA_BUDGET_DOWN_TOOLTIP"
+			}
+			buttonType = {
+				name = "infra_budget_bar_frame"
+				position = { x=203 y=381 }
+				size = { x=179 y=22 } # ★122→179に拡張
+				quadTextureSprite = "GFX_cyan_border_150"
+				pdx_tooltip = "INFRA_BUDGET_BAR_TOOLTIP"
+			}
+			iconType = {
+				name = "infra_budget_bar"
+				spriteType = "GFX_budget_slider_bar"
+				position = { x=204 y=383 }
+			}
+			buttonType = {
+				name = "infra_budget_up_btn"
+				position = { x=386 y=380 }
+				size = { x=24 y=24 }
+				quadTextureSprite = "GFX_cyan_border_150"
+				buttonFont = "smartfont_cyan_15"
+				buttonText = ">"
+				pdx_tooltip = "INFRA_BUDGET_UP_TOOLTIP"
+			}
+			buttonType = {
+				name = "infra_budget_up_btn"
+				position = { x=386 y=380 }
+				size = { x=24 y=24 }
+				quadTextureSprite = "GFX_cyan_border_150"
+				buttonFont = "smartfont_cyan_15"
+				buttonText = ">"
+				pdx_tooltip = "INFRA_BUDGET_UP_TOOLTIP"
+			}
+
+
+			# -----------------------------------------------------------------
+			# 下部エリア（y=430 〜 525）：財政ポリシーボタン（TNO風2列アクション）
+			# -----------------------------------------------------------------
+			instantTextboxType = {
+				name = "fiscal_policy_title"
+				position = { x=14 y=430 }
+				font = "smartfont_cyan_15"
+				text = "【特別財政措置】"
+				maxWidth = 300
+				format = left
+			}
+
+			buttonType = {
+				name = "debt_repayment_btn"
+				position = { x=16 y=456 }
+				size = { x=190 y=30 }
+				quadTextureSprite = "GFX_cyan_border_150"
+				buttonFont = "smartfont_cyan_15"
+				buttonText = "国債繰り上げ返済"
+				pdx_tooltip = "DEBT_REPAYMENT_TOOLTIP"
+			}
+			buttonType = {
+				name = "emergency_tax_btn"
+				position = { x=218 y=456 }
+				size = { x=190 y=30 }
+				quadTextureSprite = "GFX_cyan_border_150"
+				buttonFont = "smartfont_cyan_15"
+				buttonText = "戦時特別増税"
+				pdx_tooltip = "EMERGENCY_TAX_TOOLTIP"
+			}
+			buttonType = {
+				name = "stimulus_package_btn"
+				position = { x=16 y=494 }
+				size = { x=190 y=30 }
+				quadTextureSprite = "GFX_cyan_border_150"
+				buttonFont = "smartfont_cyan_15"
+				buttonText = "大型景気刺激策"
+				pdx_tooltip = "STIMULUS_PACKAGE_TOOLTIP"
+			}
+			buttonType = {
+				name = "austerity_cut_btn"
+				position = { x=218 y=494 }
+				size = { x=190 y=30 }
+				quadTextureSprite = "GFX_cyan_border_150"
+				buttonFont = "smartfont_cyan_15"
+				buttonText = "行政支出の緊急削減"
+				pdx_tooltip = "AUSTERITY_CUT_TOOLTIP"
+				}
+			}
+
+
+		# =====================================================================
+		# 下段右上：外貨準備・資本運用パネル（3画像統合・ジェネリックTNO仕様）
+		# =====================================================================
+		containerWindowType = {
+			name = "fx_reserve_investment_box"
+			position = { x=454 y=445 }
+			size = { width=325 height=245 }
+
+			background = {
+				name = "bg"
+				quadTextureSprite = "GFX_cyan_border_150"
+			}
+
+			# ヘッダー（左：タイトル / 右：外貨準備残高）
+			instantTextboxType = {
+				name = "fx_box_title"
+				position = { x=14 y=10 }
+				font = "smartfont_cyan_24"
+				text = "外貨準備・運用"
+				maxWidth = 175
+				format = left
+			}
+			instantTextboxType = {
+				name = "fx_box_balance_val"
+				position = { x=185 y=14 }
+				font = "smartfont_cyan_15"
+				text = "ECON_FX_BOX_BALANCE"
+				maxWidth = 126
+				format = right
+				pdx_tooltip = "FOREIGN_RESERVES_TOOLTIP"
+			}
+
+			# 外貨準備ゲージ枠（横長シアンバー）
+			buttonType = {
+				name = "fx_reserve_bar_frame"
+				position = { x=14 y=44 }
+				size = { x=297 y=18 }
+				quadTextureSprite = "GFX_cyan_border_150"
+				pdx_tooltip = "FOREIGN_RESERVES_TOOLTIP"
+			}
+
+			# 中段：[ - ]  投入金額表示  [ + ]（TNO・2084共通の操作レバー）
+			buttonType = {
+				name = "invest_amount_down_btn"
+				position = { x=28 y=74 }
+				size = { x=34 y=34 }
+				quadTextureSprite = "GFX_cyan_border_150"
+				buttonFont = "smartfont_cyan_24"
+				buttonText = "-"
+				pdx_tooltip = "INVEST_AMOUNT_DOWN_TOOLTIP"
+			}
+
+			buttonType = {
+				name = "invest_amount_display_frame"
+				position = { x=70 y=74 }
+				size = { x=185 y=34 }
+				quadTextureSprite = "GFX_cyan_border_150"
+			}
+			instantTextboxType = {
+				name = "invest_amount_val"
+				position = { x=70 y=79 }
+				font = "smartfont_cyan_24"
+				text = "ECON_INVEST_AMOUNT_VAL"
+				maxWidth = 185
+				format = center
+				pdx_tooltip = "INVEST_AMOUNT_TOOLTIP"
+			}
+
+			buttonType = {
+				name = "invest_amount_up_btn"
+				position = { x=263 y=74 }
+				size = { x=34 y=34 }
+				quadTextureSprite = "GFX_cyan_border_150"
+				buttonFont = "smartfont_cyan_24"
+				buttonText = "+"
+				pdx_tooltip = "INVEST_AMOUNT_UP_TOOLTIP"
+			}
+
+			# 下段上列：債務返済ボタン / 国内投資ボタン
+			buttonType = {
+				name = "fx_debt_repay_btn"
+				position = { x=14 y=122 }
+				size = { x=144 y=48 }
+				quadTextureSprite = "GFX_cyan_border_150"
+				buttonFont = "smartfont_cyan_15"
+				buttonText = "国債の繰り上げ返済"
+				pdx_tooltip = "FX_DEBT_REPAY_TOOLTIP"
+			}
+			buttonType = {
+				name = "fx_domestic_invest_btn"
+				position = { x=167 y=122 }
+				size = { x=144 y=48 }
+				quadTextureSprite = "GFX_cyan_border_150"
+				buttonFont = "smartfont_cyan_15"
+				buttonText = "国内産業・公共投資"
+				pdx_tooltip = "FX_DOMESTIC_INVEST_TOOLTIP"
+			}
+
+			# 下段下列：特別戦時税（または外貨防衛） / 自動投資トグル
+			buttonType = {
+				name = "fx_wartime_tax_btn"
+				position = { x=14 y=180 }
+				size = { x=144 y=48 }
+				quadTextureSprite = "GFX_cyan_border_150"
+				buttonFont = "smartfont_cyan_15"
+				buttonText = "特別戦時税の徴収"
+				pdx_tooltip = "FX_WARTIME_TAX_TOOLTIP"
+			}
+
+			# 自動返済・投資チェックボックス風ボタン
+			buttonType = {
+				name = "fx_auto_invest_toggle_btn"
+				position = { x=167 y=180 }
+				size = { x=144 y=48 }
+				quadTextureSprite = "GFX_cyan_border_150"
+				buttonFont = "smartfont_cyan_15"
+				buttonText = "ECON_AUTO_INVEST_BTN"
+				pdx_tooltip = "FX_AUTO_INVEST_TOOLTIP"
+			}
+		}
+		# =====================================================================
+		# 下段右下：経済の警告サイン（5大経済危機アラートパネル・非ボタン枠仕様）
+		# =====================================================================
+		containerWindowType = {
+			name = "economic_warnings_box"
+			position = { x=454 y=700 }
+			size = { width=325 height=285 }
+
+			background = {
+				name = "bg"
+				quadTextureSprite = "GFX_cyan_border_150"
+			}
+
+			# ヘッダー
+			instantTextboxType = {
+				name = "warnings_box_title"
+				position = { x=14 y=10 }
+				font = "smartfont_cyan_24"
+				text = "経済危機アラート"
+				maxWidth = 220
+				format = left
+			}
+
+			# 総合健全度ステータス
+			instantTextboxType = {
+				name = "overall_health_val"
+				position = { x=200 y=14 }
+				font = "smartfont_cyan_15"
+				text = "ECON_OVERALL_STATUS_TEXT"
+				maxWidth = 110
+				format = right
+			}
+
+			# -----------------------------------------------------------------
+			# 1. 負の実質成長
+			# -----------------------------------------------------------------
+			containerWindowType = {
+				name = "warn_neg_growth_box"
+				position = { x=14 y=48 }
+				size = { width=297 height=40 }
+
+				background = {
+					name = "bg"
+					quadTextureSprite = "GFX_cyan_border_150"
+				}
+				instantTextboxType = {
+					name = "warn_neg_growth_label"
+					position = { x=10 y=10 }
+					font = "smartfont_cyan_15"
+					text = "負の実質成長"
+					maxWidth = 160
+					format = left
+				}
+				instantTextboxType = {
+					name = "warn_neg_growth_status"
+					position = { x=171 y=10 }
+					font = "smartfont_cyan_15"
+					text = "ECON_WARN_1_STATUS"
+					maxWidth = 115
+					format = right
+				}
+				buttonType = {
+					name = "warn_neg_growth_tooltip_area"
+					position = { x=0 y=0 }
+					size = { x=297 y=40 }
+					quadTextureSprite = "GFX_tiled_window_transparent"
+					pdx_tooltip = "WARN_NEG_GROWTH_TOOLTIP"
+					pdx_tooltip_delayed = "WARN_NEG_GROWTH_TOOLTIP_DELAYED"
+				}
+			}
+
+			# -----------------------------------------------------------------
+			# 2. 危険なインフレ
+			# -----------------------------------------------------------------
+			containerWindowType = {
+				name = "warn_inflation_box"
+				position = { x=14 y=94 }
+				size = { width=297 height=40 }
+
+				background = {
+					name = "bg"
+					quadTextureSprite = "GFX_cyan_border_150"
+				}
+				instantTextboxType = {
+					name = "warn_inflation_label"
+					position = { x=10 y=10 }
+					font = "smartfont_cyan_15"
+					text = "危険なインフレ"
+					maxWidth = 160
+					format = left
+				}
+				instantTextboxType = {
+					name = "warn_inflation_status"
+					position = { x=171 y=10 }
+					font = "smartfont_cyan_15"
+					text = "ECON_WARN_2_STATUS"
+					maxWidth = 115
+					format = right
+				}
+				buttonType = {
+					name = "warn_inflation_tooltip_area"
+					position = { x=0 y=0 }
+					size = { x=297 y=40 }
+					quadTextureSprite = "GFX_tiled_window_transparent"
+					pdx_tooltip = "WARN_INFLATION_TOOLTIP"
+					pdx_tooltip_delayed = "WARN_INFLATION_TOOLTIP_DELAYED"
+				}
+			}
+
+			# -----------------------------------------------------------------
+			# 3. 極度の財政赤字
+			# -----------------------------------------------------------------
+			containerWindowType = {
+				name = "warn_deficit_box"
+				position = { x=14 y=140 }
+				size = { width=297 height=40 }
+
+				background = {
+					name = "bg"
+					quadTextureSprite = "GFX_cyan_border_150"
+				}
+				instantTextboxType = {
+					name = "warn_deficit_label"
+					position = { x=10 y=10 }
+					font = "smartfont_cyan_15"
+					text = "極度の財政赤字"
+					maxWidth = 160
+					format = left
+				}
+				instantTextboxType = {
+					name = "warn_deficit_status"
+					position = { x=171 y=10 }
+					font = "smartfont_cyan_15"
+					text = "ECON_WARN_3_STATUS"
+					maxWidth = 115
+					format = right
+				}
+				buttonType = {
+					name = "warn_deficit_tooltip_area"
+					position = { x=0 y=0 }
+					size = { x=297 y=40 }
+					quadTextureSprite = "GFX_tiled_window_transparent"
+					pdx_tooltip = "WARN_DEFICIT_TOOLTIP"
+					pdx_tooltip_delayed = "WARN_DEFICIT_TOOLTIP_DELAYED"
+				}
+			}
+
+			# -----------------------------------------------------------------
+			# 4. 危険な債務水準
+			# -----------------------------------------------------------------
+			containerWindowType = {
+				name = "warn_debt_box"
+				position = { x=14 y=186 }
+				size = { width=297 height=40 }
+
+				background = {
+					name = "bg"
+					quadTextureSprite = "GFX_cyan_border_150"
+				}
+				instantTextboxType = {
+					name = "warn_debt_label"
+					position = { x=10 y=10 }
+					font = "smartfont_cyan_15"
+					text = "危険な債務水準"
+					maxWidth = 160
+					format = left
+				}
+				instantTextboxType = {
+					name = "warn_debt_status"
+					position = { x=171 y=10 }
+					font = "smartfont_cyan_15"
+					text = "ECON_WARN_4_STATUS"
+					maxWidth = 115
+					format = right
+				}
+				buttonType = {
+					name = "warn_debt_tooltip_area"
+					position = { x=0 y=0 }
+					size = { x=297 y=40 }
+					quadTextureSprite = "GFX_tiled_window_transparent"
+					pdx_tooltip = "WARN_DEBT_TOOLTIP"
+					pdx_tooltip_delayed = "WARN_DEBT_TOOLTIP_DELAYED"
+				}
+			}
+
+			# -----------------------------------------------------------------
+			# 5. 過剰外貨・デフレ
+			# -----------------------------------------------------------------
+			containerWindowType = {
+				name = "warn_reserves_box"
+				position = { x=14 y=232 }
+				size = { width=297 height=40 }
+
+				background = {
+					name = "bg"
+					quadTextureSprite = "GFX_cyan_border_150"
+				}
+				instantTextboxType = {
+					name = "warn_reserves_label"
+					position = { x=10 y=10 }
+					font = "smartfont_cyan_15"
+					text = "過剰外貨・デフレ"
+					maxWidth = 160
+					format = left
+				}
+				instantTextboxType = {
+					name = "warn_reserves_status"
+					position = { x=171 y=10 }
+					font = "smartfont_cyan_15"
+					text = "ECON_WARN_5_STATUS"
+					maxWidth = 115
+					format = right
+				}
+				buttonType = {
+					name = "warn_reserves_tooltip_area"
+					position = { x=0 y=0 }
+					size = { x=297 y=40 }
+					quadTextureSprite = "GFX_tiled_window_transparent"
+					pdx_tooltip = "WARN_RESERVES_TOOLTIP"
+					pdx_tooltip_delayed = "WARN_RESERVES_TOOLTIP_DELAYED"
+				}
+			}
+		}
+
+		# =====================================================================
+		# 左上ブロック：国名・デカ文字GDP・一人当たりGDP・世界順位 ＋ 右半分4行指標
+		# =====================================================================
+		containerWindowType = {
+			name = "gdp_summary_box"
+			position = { x=20 y=50 }
+			size = { width=490 height=109 }
+
+			background = {
+				name = "bg"
+				quadTextureSprite = "GFX_cyan_border_150"
+			}
+
+			instantTextboxType = {
+				name = "country_name_text"
+				position = { x=12 y=6 }
+				font = "smartfont_cyan_24"
+				text = "[THIS.GetNameDef]"
+				maxWidth = 220
+				format = left
+			}
+
+			instantTextboxType = {
+				name = "gdp_value_main"
+				position = { x=10 y=27 }
+				font = "Aldrich_48"
+				text = "[?gdp|0] B"
+				maxWidth = 225
+				maxHeight = 60
+				format = left
+			}
+
+			instantTextboxType = {
+				name = "gdp_per_capita_text"
+				position = { x=12 y=72 }
+				font = "smartfont_cyan_15"
+				text = "一人当たりGDP:[?gdp_per_capita|0]K"
+				maxWidth = 220
+				format = left
+			}
+
+			instantTextboxType = {
+				name = "gdp_rank_text"
+				position = { x=12 y=87 }
+				font = "smartfont_cyan_15"
+				text = "世界順位:[?gdp_rank|0]位"
+				maxWidth = 220
+				format = left
+			}
+
+			# =====================================================================
+			# サブコンテナ：GDPボックス右側の核心指標4行リスト
+			# =====================================================================
+			containerWindowType = {
+				name = "gdp_sub_metrics_box"
+				position = { x=238 y=8 }
+				size = { width=244 height=93 }
+
+				# 中央の縦区切り線
+				iconType = {
+					name = "gdp_box_divider"
+					spriteType = "GFX_cyan_divider_vertical"
+					position = { x=0 y=0 }
+				}
+
+				# 1行目：実質GDP成長率
+				instantTextboxType = {
+					name = "real_gdp_growth_label"
+					position = { x=12 y=3 }
+					font = "smartfont_cyan_15"
+					text = "ECON_LABEL_REAL_GROWTH"
+					maxWidth = 145
+					format = left
+				}
+				instantTextboxType = {
+					name = "real_gdp_growth_val"
+					position = { x=155 y=3 }
+					font = "smartfont_cyan_15"
+					text = "[?real_gdp_growth|.2]%"
+					maxWidth = 85
+					format = right
+					pdx_tooltip = "REAL_GDP_GROWTH_TOOLTIP"
+				}
+
+				# 2行目：外貨準備高
+				instantTextboxType = {
+					name = "foreign_reserves_label"
+					position = { x=12 y=25 }
+					font = "smartfont_cyan_15"
+					text = "ECON_LABEL_FX_RESERVES"
+					maxWidth = 145
+					format = left
+				}
+				instantTextboxType = {
+					name = "foreign_reserves_val"
+					position = { x=155 y=25 }
+					font = "smartfont_cyan_15"
+					text = "$[?foreign_reserves|.1]B"
+					maxWidth = 85
+					format = right
+					pdx_tooltip = "FOREIGN_RESERVES_TOOLTIP"
+				}
+
+				# 3行目：月間外貨収支
+				instantTextboxType = {
+					name = "monthly_fx_balance_label"
+					position = { x=12 y=47 }
+					font = "smartfont_cyan_15"
+					text = "ECON_LABEL_FX_BALANCE"
+					maxWidth = 145
+					format = left
+				}
+				instantTextboxType = {
+					name = "monthly_fx_balance_val"
+					position = { x=155 y=47 }
+					font = "smartfont_cyan_15"
+					text = "$[?monthly_fx_balance|.2]B"
+					maxWidth = 85
+					format = right
+					pdx_tooltip = "MONTHLY_FX_BALANCE_TOOLTIP"
+				}
+
+				# 4行目：政策金利
+				instantTextboxType = {
+					name = "policy_rate_label"
+					position = { x=12 y=69 }
+					font = "smartfont_cyan_15"
+					text = "ECON_LABEL_POLICY_RATE"
+					maxWidth = 145
+					format = left
+				}
+				instantTextboxType = {
+					name = "policy_rate_val"
+					position = { x=155 y=69 }
+					font = "smartfont_cyan_15"
+					text = "[?policy_interest_rate|.2]%"
+					maxWidth = 85
+					format = right
+					pdx_tooltip = "POLICY_RATE_TOOLTIP"
+				}
+			}
+		}
+
+
+		# =====================================================================
+		# 右上カード1：経済体制（独立コンテナ）
+		# =====================================================================
+		containerWindowType = {
+			name = "econ_system_card"
+			position = { x=515 y=50 }
+			size = { width=84 height=105 }
+
 			iconType = {
 				name = "bg"
 				spriteType = "GFX_icon_top_right_panel"
-				position = { x=0 y=-2 }
+				position = { x=0 y=0 }
 			}
-
-			# 1. 経済体制（左）
 			instantTextboxType = {
 				name = "econ_system_header"
-				position = { x=8 y=9 }
+				position = { x=2 y=9 }
 				font = "smartfont_cyan_15"
 				text = "経済体制"
 				maxWidth = 80
@@ -151,65 +1282,95 @@ guiTypes = {
 			iconType = {
 				name = "econ_system_icon"
 				spriteType = "GFX_econ_system_icons"
-				position = { x=-3 y=40 }
+				position = { x=15 y=36 }
+				scale = 0.65 # ← これで枠の中に綺麗に収まる！
 			}
+
 			buttonType = {
 				name = "econ_system_tooltip_btn"
-				position = { x=6 y=30 }
-				size = { x=80 y=68 }
-				quadTextureSprite = "GFX_tiled_window_transparent" # 透明ボタン
+				position = { x=2 y=28 }
+				size = { x=80 y=72 }
+				quadTextureSprite = "GFX_tiled_window_transparent"
 				pdx_tooltip = "ECON_SYSTEM_TOOLTIP"
 				pdx_tooltip_delayed = "ECON_SYSTEM_TOOLTIP_DELAYED"
 			}
+		}
 
-			# 2. 信用格付け（中央）
+		# =====================================================================
+		# 右上カード2：信用格付け（独立コンテナ）
+		# =====================================================================
+		containerWindowType = {
+			name = "credit_rating_card"
+			position = { x=605 y=50 }
+			size = { width=84 height=105 }
+
+			iconType = {
+				name = "bg"
+				spriteType = "GFX_icon_top_right_panel"
+				position = { x=0 y=0 }
+			}
 			instantTextboxType = {
 				name = "credit_rating_header"
-				position = { x=90 y=9 }
+				position = { x=2 y=9 }
 				font = "smartfont_cyan_15"
 				text = "信用格付"
-				maxWidth = 75
+				maxWidth = 80
 				format = center
 			}
 			iconType = {
 				name = "credit_rating_icon"
 				spriteType = "GFX_econ_credit_rating"
-				position = { x=94 y=45 }
+				position = { x=11 y=43 }
 			}
 			buttonType = {
 				name = "credit_rating_tooltip_btn"
-				position = { x=88 y=30 }
-				size = { x=78 y=68 }
+				position = { x=2 y=28 }
+				size = { x=80 y=72 }
 				quadTextureSprite = "GFX_tiled_window_transparent"
 				pdx_tooltip = "ECON_RATING_TOOLTIP"
 				pdx_tooltip_delayed = "ECON_RATING_TOOLTIP_DELAYED"
 			}
+		}
 
-			# 3. 経済圏（右）
+		# =====================================================================
+		# 右上カード3：経済圏（独立コンテナ）
+		# =====================================================================
+		containerWindowType = {
+			name = "econ_sphere_card"
+			position = { x=695 y=50 }
+			size = { width=84 height=105 }
+
+			iconType = {
+				name = "bg"
+				spriteType = "GFX_icon_top_right_panel"
+				position = { x=0 y=0 }
+			}
 			instantTextboxType = {
 				name = "econ_sphere_header"
-				position = { x=173 y=9 }
+				position = { x=2 y=9 }
 				font = "smartfont_cyan_15"
 				text = "経済圏"
-				maxWidth = 75
+				maxWidth = 80
 				format = center
 			}
 			iconType = {
 				name = "econ_sphere_icon"
 				spriteType = "GFX_econ_sphere_icons"
-				position = { x=178 y=40 }
+				position = { x=10 y=38 }
+				scale = 0.65 # ← これで枠の中に綺麗に収まる！
+
 			}
 			buttonType = {
 				name = "econ_sphere_tooltip_btn"
-				position = { x=170 y=30 }
-				size = { x=78 y=68 }
+				position = { x=2 y=28 }
+				size = { x=80 y=72 }
 				quadTextureSprite = "GFX_tiled_window_transparent"
 				pdx_tooltip = "ECON_SPHERE_TOOLTIP"
 				pdx_tooltip_delayed = "ECON_SPHERE_TOOLTIP_DELAYED"
 			}
 		}
-
 	}
+
 
 	containerWindowType = {
 		name = "active_purchase_contract_entry"
