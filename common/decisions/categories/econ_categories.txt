@@ -1,0 +1,12 @@
+econ_sphere_category = {
+	allowed = { always = yes }
+	visible = { has_country_flag = econ_initialized }
+}
+econ_system_category = {
+	allowed = { always = yes }
+	visible = { has_country_flag = econ_initialized }
+}
+econ_aid_category = {
+	allowed = { always = yes }
+	visible = { has_country_flag = econ_initialized }
+}

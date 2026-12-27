@@ -1,0 +1,6 @@
+opinion_modifiers = {
+	econ_received_aid = {
+		value = 15
+		decay = 1
+	}
+}

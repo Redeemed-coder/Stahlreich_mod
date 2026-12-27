@@ -4,16 +4,6 @@ spriteTypes = {
 		texturefile = "gfx/interface/economy/icon_top_right_panel.dds"
 	}
 	spriteType = {
-		name = "GFX_econ_credit_rating_icons"
-		texturefile = "gfx/interface/economy/credit_rating_icons.dds"
-		noOfFrames = 10
-	}
-	spriteType = {
-		name = "GFX_econ_credit_rating"
-		texturefile = "gfx/interface/economy/credit_rating.dds"
-		noOfFrames = 10
-	}
-	spriteType = {
 		name = "GFX_economy_header_bg"
 		texturefile = "gfx/interface/economy_header_bg.dds"
 	}
@@ -39,14 +29,14 @@ spriteTypes = {
 	# 歳入・歳出の円グラフ本体（例：64x64px × 20フレーム横並び）
 	spriteType = {
 		name = "GFX_budget_pie_chart"
-		texturefile = "gfx/interface/economy/budget_pie_chart.dds"
+		texturefile = "gfx/interface/economy/budget_pie_chart.png"
 		noOfFrames = 20
 	}
 
 	# TNO神テク：円グラフの上に被せるホログラム・ドーナツリング枠（64x64px 1枚絵）
 	spriteType = {
 		name = "GFX_pie_ring_overlay"
-		texturefile = "gfx/interface/economy/pie_ring_overlay.dds"
+		texturefile = "gfx/interface/economy/pie_ring_overlay.png"
 	}
 
 	# 予算調整バー（横長プログレスバー：シアン発光）
@@ -59,4 +49,171 @@ spriteType = {
 
 
 
+	spriteType = {
+		name = "GFX_econ_rating_1"
+		texturefile = "gfx/interface/economy/rating/rating_1.png"
+	}
+	spriteType = {
+		name = "GFX_econ_rating_2"
+		texturefile = "gfx/interface/economy/rating/rating_2.png"
+	}
+	spriteType = {
+		name = "GFX_econ_rating_3"
+		texturefile = "gfx/interface/economy/rating/rating_3.png"
+	}
+	spriteType = {
+		name = "GFX_econ_rating_4"
+		texturefile = "gfx/interface/economy/rating/rating_4.png"
+	}
+	spriteType = {
+		name = "GFX_econ_rating_5"
+		texturefile = "gfx/interface/economy/rating/rating_5.png"
+	}
+	spriteType = {
+		name = "GFX_econ_rating_6"
+		texturefile = "gfx/interface/economy/rating/rating_6.png"
+	}
+	spriteType = {
+		name = "GFX_econ_rating_7"
+		texturefile = "gfx/interface/economy/rating/rating_7.png"
+	}
+	spriteType = {
+		name = "GFX_econ_rating_8"
+		texturefile = "gfx/interface/economy/rating/rating_8.png"
+	}
+	spriteType = {
+		name = "GFX_econ_rating_9"
+		texturefile = "gfx/interface/economy/rating/rating_9.png"
+	}
+	spriteType = {
+		name = "GFX_econ_rating_10"
+		texturefile = "gfx/interface/economy/rating/rating_10.png"
+	}
+	spriteType = {
+		name = "GFX_econ_system_1"
+		texturefile = "gfx/interface/economy/system/system_1.png"
+	}
+	spriteType = {
+		name = "GFX_econ_system_2"
+		texturefile = "gfx/interface/economy/system/system_2.png"
+	}
+	spriteType = {
+		name = "GFX_econ_system_3"
+		texturefile = "gfx/interface/economy/system/system_3.png"
+	}
+	spriteType = {
+		name = "GFX_econ_system_4"
+		texturefile = "gfx/interface/economy/system/system_4.png"
+	}
+	spriteType = {
+		name = "GFX_econ_system_5"
+		texturefile = "gfx/interface/economy/system/system_5.png"
+	}
+	spriteType = {
+		name = "GFX_econ_system_6"
+		texturefile = "gfx/interface/economy/system/system_6.png"
+	}
+	spriteType = {
+		name = "GFX_econ_system_7"
+		texturefile = "gfx/interface/economy/system/system_7.png"
+	}
+	spriteType = {
+		name = "GFX_econ_system_8"
+		texturefile = "gfx/interface/economy/system/system_8.png"
+	}
+	spriteType = {
+		name = "GFX_econ_system_9"
+		texturefile = "gfx/interface/economy/system/system_9.png"
+	}
+	spriteType = {
+		name = "GFX_econ_system_10"
+		texturefile = "gfx/interface/economy/system/system_10.png"
+	}
+	spriteType = {
+		name = "GFX_econ_system_11"
+		texturefile = "gfx/interface/economy/system/system_11.png"
+	}
+	spriteType = {
+		name = "GFX_econ_system_12"
+		texturefile = "gfx/interface/economy/system/system_12.png"
+	}
+	spriteType = {
+		name = "GFX_econ_system_13"
+		texturefile = "gfx/interface/economy/system/system_13.png"
+	}
+	spriteType = {
+		name = "GFX_econ_system_14"
+		texturefile = "gfx/interface/economy/system/system_14.png"
+	}
+	spriteType = {
+		name = "GFX_econ_system_15"
+		texturefile = "gfx/interface/economy/system/system_15.png"
+	}
+	spriteType = {
+		name = "GFX_econ_system_16"
+		texturefile = "gfx/interface/economy/system/system_16.png"
+	}
+	spriteType = {
+		name = "GFX_econ_system_17"
+		texturefile = "gfx/interface/economy/system/system_17.png"
+	}
+	spriteType = {
+		name = "GFX_econ_system_18"
+		texturefile = "gfx/interface/economy/system/system_18.png"
+	}
+	spriteType = {
+		name = "GFX_econ_system_19"
+		texturefile = "gfx/interface/economy/system/system_19.png"
+	}
+	spriteType = {
+		name = "GFX_econ_system_20"
+		texturefile = "gfx/interface/economy/system/system_20.png"
+	}
+	spriteType = {
+		name = "GFX_econ_system_21"
+		texturefile = "gfx/interface/economy/system/system_21.png"
+	}
+	spriteType = {
+		name = "GFX_econ_sphere_0"
+		texturefile = "gfx/interface/economy/sphere/sphere_0.png"
+	}
+	spriteType = {
+		name = "GFX_econ_sphere_1"
+		texturefile = "gfx/interface/economy/sphere/sphere_1.png"
+	}
+	spriteType = {
+		name = "GFX_econ_sphere_2"
+		texturefile = "gfx/interface/economy/sphere/sphere_2.png"
+	}
+	spriteType = {
+		name = "GFX_econ_sphere_3"
+		texturefile = "gfx/interface/economy/sphere/sphere_3.png"
+	}
+	spriteType = {
+		name = "GFX_econ_sphere_4"
+		texturefile = "gfx/interface/economy/sphere/sphere_4.png"
+	}
+	spriteType = {
+		name = "GFX_econ_sphere_5"
+		texturefile = "gfx/interface/economy/sphere/sphere_5.png"
+	}
+	spriteType = {
+		name = "GFX_econ_sphere_6"
+		texturefile = "gfx/interface/economy/sphere/sphere_6.png"
+	}
+	spriteType = {
+		name = "GFX_econ_line_infl"
+		texturefile = "gfx/interface/economy/line_infl.png"
+		noOfFrames = 400
+	}
+	spriteType = {
+		name = "GFX_econ_line_grow"
+		texturefile = "gfx/interface/economy/line_grow.png"
+		noOfFrames = 400
+	}
+	spriteType = {
+		name = "GFX_econ_line_debt"
+		texturefile = "gfx/interface/economy/line_debt.png"
+		noOfFrames = 400
+	}
 }

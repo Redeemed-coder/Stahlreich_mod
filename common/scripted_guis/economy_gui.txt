@@ -7,9 +7,45 @@ scripted_gui = {
 		visible = { always = yes }
 
 		properties = {
-			credit_rating_icon = { frame = credit_rating }
-			econ_system_icon = { frame = econ_system }
-			econ_sphere_icon = { frame = sphere_frame }
+			seg_infl_0 = { frame = g_infl_0 }
+			seg_infl_1 = { frame = g_infl_1 }
+			seg_infl_2 = { frame = g_infl_2 }
+			seg_infl_3 = { frame = g_infl_3 }
+			seg_infl_4 = { frame = g_infl_4 }
+			seg_infl_5 = { frame = g_infl_5 }
+			seg_infl_6 = { frame = g_infl_6 }
+			seg_infl_7 = { frame = g_infl_7 }
+			seg_infl_8 = { frame = g_infl_8 }
+			seg_infl_9 = { frame = g_infl_9 }
+			seg_infl_10 = { frame = g_infl_10 }
+			seg_infl_11 = { frame = g_infl_11 }
+			seg_grow_0 = { frame = g_grow_0 }
+			seg_grow_1 = { frame = g_grow_1 }
+			seg_grow_2 = { frame = g_grow_2 }
+			seg_grow_3 = { frame = g_grow_3 }
+			seg_grow_4 = { frame = g_grow_4 }
+			seg_grow_5 = { frame = g_grow_5 }
+			seg_grow_6 = { frame = g_grow_6 }
+			seg_grow_7 = { frame = g_grow_7 }
+			seg_grow_8 = { frame = g_grow_8 }
+			seg_grow_9 = { frame = g_grow_9 }
+			seg_grow_10 = { frame = g_grow_10 }
+			seg_grow_11 = { frame = g_grow_11 }
+			seg_debt_0 = { frame = g_debt_0 }
+			seg_debt_1 = { frame = g_debt_1 }
+			seg_debt_2 = { frame = g_debt_2 }
+			seg_debt_3 = { frame = g_debt_3 }
+			seg_debt_4 = { frame = g_debt_4 }
+			seg_debt_5 = { frame = g_debt_5 }
+			seg_debt_6 = { frame = g_debt_6 }
+			seg_debt_7 = { frame = g_debt_7 }
+			seg_debt_8 = { frame = g_debt_8 }
+			seg_debt_9 = { frame = g_debt_9 }
+			seg_debt_10 = { frame = g_debt_10 }
+			seg_debt_11 = { frame = g_debt_11 }
+			credit_rating_icon = { image = "[GetEconRatingIcon]" }
+			econ_system_icon = { image = "[GetEconSystemIcon]" }
+			econ_sphere_icon = { image = "[GetEconSphereIcon]" }
 			tax_rate_bar = { frame = tax_frame }
 			mil_budget_bar = { frame = mil_frame }
 			civ_budget_bar = { frame = civ_frame }
@@ -32,8 +68,8 @@ scripted_gui = {
 			emergency_hike_btn_click_enabled = { NOT = { has_country_flag = econ_cd_hike } has_political_power > 24 check_variable = { policy_interest_rate < 15 } }
 			debt_repayment_btn_click_enabled = { check_variable = { treasury > 0 } check_variable = { national_debt > 0 } }
 			emergency_tax_btn_click_enabled = { NOT = { has_country_flag = econ_cd_wartax } has_political_power > 49 has_war = yes }
-			fx_wartime_tax_btn_click_enabled = { NOT = { has_country_flag = econ_cd_wartax } has_political_power > 49 has_war = yes }
-			stimulus_package_btn_click_enabled = { NOT = { has_country_flag = econ_cd_stimulus } has_political_power > 49 }
+			fx_defense_btn_click_enabled = { set_temp_variable = { need = fx_invest_amount } NOT = { check_variable = { foreign_reserves < need } } NOT = { has_country_flag = econ_cd_defense } check_variable = { inflation_rate > 2 } }
+			stimulus_package_btn_click_enabled = { check_variable = { debt_to_gdp < 150 } NOT = { has_country_flag = econ_cd_stimulus } has_political_power > 49 }
 			austerity_cut_btn_click_enabled = { NOT = { has_country_flag = econ_cd_austerity } has_political_power > 24 }
 			invest_amount_up_btn_click_enabled = { check_variable = { fx_invest_amount < 100 } }
 			invest_amount_down_btn_click_enabled = { check_variable = { fx_invest_amount > 5 } }
@@ -144,16 +180,15 @@ scripted_gui = {
 				econ_update_status = yes
 				econ_update_modifier = yes
 			}
-			fx_wartime_tax_btn_click = {
-				add_political_power = -50
-				add_stability = -0.03
-				set_temp_variable = { t = gdp }
-				multiply_temp_variable = { t = 0.03 }
-				add_to_variable = { treasury = t }
-				set_country_flag = { flag = econ_cd_wartax days = 180 value = 1 }
-				econ_calculate = yes
-				econ_update_status = yes
-				econ_update_modifier = yes
+			fx_defense_btn_click = {
+				subtract_from_variable = { foreign_reserves = fx_invest_amount }
+				set_temp_variable = { t = fx_invest_amount }
+				multiply_temp_variable = { t = 50 }
+				divide_temp_variable = { t = gdp }
+				clamp_temp_variable = { var = t max = 3 }
+				subtract_from_variable = { inflation_rate = t }
+				set_country_flag = { flag = econ_cd_defense days = 60 value = 1 }
+				econ_refresh = yes
 			}
 			stimulus_package_btn_click = {
 				add_political_power = -50

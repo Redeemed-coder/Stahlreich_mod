@@ -1,0 +1,469 @@
+econ_sphere_category = {
+	econ_join_sphere_1 = {
+		icon = generic_political_discourse
+		cost = 50
+		visible = { country_exists = USA NOT = { tag = USA } NOT = { tag = GER } NOT = { tag = ITA } NOT = { tag = SOV } NOT = { tag = JAP } NOT = { tag = CHI } NOT = { check_variable = { econ_sphere = 1 } } }
+		available = { NOT = { has_war_with = USA } check_variable = { econ_sphere = 0 } NOT = { has_country_flag = econ_cd_sphere } USA = { check_variable = { econ_sphere = 1 } } }
+		complete_effect = {
+			set_variable = { econ_sphere = 1 }
+			set_country_flag = { flag = econ_cd_sphere days = 180 value = 1 }
+			econ_refresh = yes
+		}
+		ai_will_do = {
+			factor = 0
+			modifier = { add = 5 is_in_faction_with = USA }
+			modifier = { add = 1 OR = { has_government = liberalism has_government = liberal_conservatism has_government = conservatism has_government = progressivism } }
+		}
+	}
+	econ_join_sphere_2 = {
+		icon = generic_political_discourse
+		cost = 50
+		visible = { country_exists = GER NOT = { tag = USA } NOT = { tag = GER } NOT = { tag = ITA } NOT = { tag = SOV } NOT = { tag = JAP } NOT = { tag = CHI } NOT = { check_variable = { econ_sphere = 2 } } }
+		available = { NOT = { has_war_with = GER } check_variable = { econ_sphere = 0 } NOT = { has_country_flag = econ_cd_sphere } GER = { check_variable = { econ_sphere = 2 } } }
+		complete_effect = {
+			set_variable = { econ_sphere = 2 }
+			set_country_flag = { flag = econ_cd_sphere days = 180 value = 1 }
+			econ_refresh = yes
+		}
+		ai_will_do = {
+			factor = 0
+			modifier = { add = 5 is_in_faction_with = GER }
+			modifier = { add = 1 OR = { has_government = national_socialism has_government = fascism } }
+		}
+	}
+	econ_join_sphere_3 = {
+		icon = generic_political_discourse
+		cost = 50
+		visible = { country_exists = ITA NOT = { tag = USA } NOT = { tag = GER } NOT = { tag = ITA } NOT = { tag = SOV } NOT = { tag = JAP } NOT = { tag = CHI } NOT = { check_variable = { econ_sphere = 3 } } }
+		available = { NOT = { has_war_with = ITA } check_variable = { econ_sphere = 0 } NOT = { has_country_flag = econ_cd_sphere } ITA = { check_variable = { econ_sphere = 3 } } }
+		complete_effect = {
+			set_variable = { econ_sphere = 3 }
+			set_country_flag = { flag = econ_cd_sphere days = 180 value = 1 }
+			econ_refresh = yes
+		}
+		ai_will_do = {
+			factor = 0
+			modifier = { add = 5 is_in_faction_with = ITA }
+			modifier = { add = 1 OR = { has_government = fascism has_government = authoritarian_democracy } }
+		}
+	}
+	econ_join_sphere_4 = {
+		icon = generic_political_discourse
+		cost = 50
+		visible = { country_exists = SOV NOT = { tag = USA } NOT = { tag = GER } NOT = { tag = ITA } NOT = { tag = SOV } NOT = { tag = JAP } NOT = { tag = CHI } NOT = { check_variable = { econ_sphere = 4 } } }
+		available = { NOT = { has_war_with = SOV } check_variable = { econ_sphere = 0 } NOT = { has_country_flag = econ_cd_sphere } SOV = { check_variable = { econ_sphere = 4 } } }
+		complete_effect = {
+			set_variable = { econ_sphere = 4 }
+			set_country_flag = { flag = econ_cd_sphere days = 180 value = 1 }
+			econ_refresh = yes
+		}
+		ai_will_do = {
+			factor = 0
+			modifier = { add = 5 is_in_faction_with = SOV }
+			modifier = { add = 1 OR = { has_government = communism has_government = radical_socialism } }
+		}
+	}
+	econ_join_sphere_5 = {
+		icon = generic_political_discourse
+		cost = 50
+		visible = { country_exists = JAP NOT = { tag = USA } NOT = { tag = GER } NOT = { tag = ITA } NOT = { tag = SOV } NOT = { tag = JAP } NOT = { tag = CHI } NOT = { check_variable = { econ_sphere = 5 } } }
+		available = { NOT = { has_war_with = JAP } check_variable = { econ_sphere = 0 } NOT = { has_country_flag = econ_cd_sphere } JAP = { check_variable = { econ_sphere = 5 } } }
+		complete_effect = {
+			set_variable = { econ_sphere = 5 }
+			set_country_flag = { flag = econ_cd_sphere days = 180 value = 1 }
+			econ_refresh = yes
+		}
+		ai_will_do = {
+			factor = 0
+			modifier = { add = 5 is_in_faction_with = JAP }
+			modifier = { add = 1 OR = { has_government = despotism has_government = ultranationalism has_government = fascism } }
+		}
+	}
+	econ_join_sphere_6 = {
+		icon = generic_political_discourse
+		cost = 50
+		visible = { country_exists = CHI NOT = { tag = USA } NOT = { tag = GER } NOT = { tag = ITA } NOT = { tag = SOV } NOT = { tag = JAP } NOT = { tag = CHI } NOT = { check_variable = { econ_sphere = 6 } } }
+		available = { NOT = { has_war_with = CHI } check_variable = { econ_sphere = 0 } NOT = { has_country_flag = econ_cd_sphere } CHI = { check_variable = { econ_sphere = 6 } } }
+		complete_effect = {
+			set_variable = { econ_sphere = 6 }
+			set_country_flag = { flag = econ_cd_sphere days = 180 value = 1 }
+			econ_refresh = yes
+		}
+		ai_will_do = {
+			factor = 0
+			modifier = { add = 5 is_in_faction_with = CHI }
+			modifier = { add = 1 OR = { has_government = authoritarian_democracy has_government = conservatism has_government = progressivism } }
+		}
+	}
+	econ_leave_sphere = {
+		icon = generic_political_discourse
+		cost = 50
+		visible = { check_variable = { econ_sphere > 0 } NOT = { tag = USA } NOT = { tag = GER } NOT = { tag = ITA } NOT = { tag = SOV } NOT = { tag = JAP } NOT = { tag = CHI } }
+		available = { NOT = { has_country_flag = econ_cd_sphere } }
+		complete_effect = {
+			set_variable = { econ_sphere = 0 }
+			add_stability = -0.05
+			set_country_flag = { flag = econ_cd_sphere days = 180 value = 1 }
+			econ_refresh = yes
+		}
+		ai_will_do = { factor = 0 }
+	}
+}
+econ_system_category = {
+	econ_change_system_1 = {
+		icon = generic_political_discourse
+		cost = 150
+		visible = { OR = { has_government = progressivism has_government = liberal_conservatism has_government = conservatism has_government = authoritarian_democracy has_government = despotism } NOT = { check_variable = { econ_system = 1 } } NOT = { check_variable = { econ_system = 21 } } }
+		available = { NOT = { has_country_flag = econ_cd_system }  }
+		complete_effect = {
+			set_variable = { econ_system = 1 }
+			add_stability = -0.1
+			add_to_variable = { stimulus_bonus = -2 }
+			set_country_flag = { flag = econ_cd_system days = 730 value = 1 }
+			econ_refresh = yes
+		}
+		ai_will_do = {
+			factor = 0
+			modifier = { add = 1 check_variable = { econ_system = 20 } }
+		}
+	}
+	econ_change_system_2 = {
+		icon = generic_political_discourse
+		cost = 150
+		visible = { OR = { has_government = authoritarian_democracy has_government = despotism has_government = fascism } NOT = { check_variable = { econ_system = 2 } } NOT = { check_variable = { econ_system = 21 } } }
+		available = { NOT = { has_country_flag = econ_cd_system }  }
+		complete_effect = {
+			set_variable = { econ_system = 2 }
+			add_stability = -0.1
+			add_to_variable = { stimulus_bonus = -2 }
+			set_country_flag = { flag = econ_cd_system days = 730 value = 1 }
+			econ_refresh = yes
+		}
+		ai_will_do = {
+			factor = 0
+			modifier = { add = 1 check_variable = { econ_system = 20 } }
+		}
+	}
+	econ_change_system_3 = {
+		icon = generic_political_discourse
+		cost = 150
+		visible = { OR = { has_government = fascism has_government = authoritarian_democracy has_government = ultranationalism } NOT = { check_variable = { econ_system = 3 } } NOT = { check_variable = { econ_system = 21 } } }
+		available = { NOT = { has_country_flag = econ_cd_system }  }
+		complete_effect = {
+			set_variable = { econ_system = 3 }
+			add_stability = -0.1
+			add_to_variable = { stimulus_bonus = -2 }
+			set_country_flag = { flag = econ_cd_system days = 730 value = 1 }
+			econ_refresh = yes
+		}
+		ai_will_do = {
+			factor = 0
+			modifier = { add = 1 check_variable = { econ_system = 20 } }
+		}
+	}
+	econ_change_system_4 = {
+		icon = generic_political_discourse
+		cost = 150
+		visible = { OR = { has_government = national_socialism has_government = fascism has_government = ultranationalism } NOT = { check_variable = { econ_system = 4 } } NOT = { check_variable = { econ_system = 21 } } }
+		available = { NOT = { has_country_flag = econ_cd_system }  }
+		complete_effect = {
+			set_variable = { econ_system = 4 }
+			add_stability = -0.1
+			add_to_variable = { stimulus_bonus = -2 }
+			set_country_flag = { flag = econ_cd_system days = 730 value = 1 }
+			econ_refresh = yes
+		}
+		ai_will_do = {
+			factor = 0
+			modifier = { add = 1 check_variable = { econ_system = 20 } }
+		}
+	}
+	econ_change_system_5 = {
+		icon = generic_political_discourse
+		cost = 150
+		visible = { OR = { has_government = liberalism has_government = liberal_conservatism has_government = conservatism } NOT = { check_variable = { econ_system = 5 } } NOT = { check_variable = { econ_system = 21 } } }
+		available = { NOT = { has_country_flag = econ_cd_system }  }
+		complete_effect = {
+			set_variable = { econ_system = 5 }
+			add_stability = -0.1
+			add_to_variable = { stimulus_bonus = -2 }
+			set_country_flag = { flag = econ_cd_system days = 730 value = 1 }
+			econ_refresh = yes
+		}
+		ai_will_do = {
+			factor = 0
+			modifier = { add = 1 check_variable = { econ_system = 20 } }
+		}
+	}
+	econ_change_system_6 = {
+		icon = generic_political_discourse
+		cost = 150
+		visible = { OR = { has_government = progressivism has_government = liberalism has_government = liberal_conservatism has_government = conservatism } NOT = { check_variable = { econ_system = 6 } } NOT = { check_variable = { econ_system = 21 } } }
+		available = { NOT = { has_country_flag = econ_cd_system }  }
+		complete_effect = {
+			set_variable = { econ_system = 6 }
+			add_stability = -0.1
+			add_to_variable = { stimulus_bonus = -2 }
+			set_country_flag = { flag = econ_cd_system days = 730 value = 1 }
+			econ_refresh = yes
+		}
+		ai_will_do = {
+			factor = 0
+			modifier = { add = 1 check_variable = { econ_system = 20 } }
+		}
+	}
+	econ_change_system_7 = {
+		icon = generic_political_discourse
+		cost = 150
+		visible = { OR = { has_government = progressivism has_government = liberalism has_government = liberal_conservatism has_government = conservatism has_government = authoritarian_democracy has_government = despotism has_government = fascism has_government = ultranationalism } NOT = { check_variable = { econ_system = 7 } } NOT = { check_variable = { econ_system = 21 } } }
+		available = { NOT = { has_country_flag = econ_cd_system }  }
+		complete_effect = {
+			set_variable = { econ_system = 7 }
+			add_stability = -0.1
+			add_to_variable = { stimulus_bonus = -2 }
+			set_country_flag = { flag = econ_cd_system days = 730 value = 1 }
+			econ_refresh = yes
+		}
+		ai_will_do = {
+			factor = 0
+			modifier = { add = 1 check_variable = { econ_system = 20 } }
+		}
+	}
+	econ_change_system_8 = {
+		icon = generic_political_discourse
+		cost = 150
+		visible = { OR = { has_government = conservatism has_government = authoritarian_democracy has_government = despotism has_government = progressivism } NOT = { check_variable = { econ_system = 8 } } NOT = { check_variable = { econ_system = 21 } } }
+		available = { NOT = { has_country_flag = econ_cd_system }  }
+		complete_effect = {
+			set_variable = { econ_system = 8 }
+			add_stability = -0.1
+			add_to_variable = { stimulus_bonus = -2 }
+			set_country_flag = { flag = econ_cd_system days = 730 value = 1 }
+			econ_refresh = yes
+		}
+		ai_will_do = {
+			factor = 0
+			modifier = { add = 1 check_variable = { econ_system = 20 } }
+		}
+	}
+	econ_change_system_9 = {
+		icon = generic_political_discourse
+		cost = 150
+		visible = { OR = { has_government = communism has_government = radical_socialism has_government = progressivism } NOT = { check_variable = { econ_system = 9 } } NOT = { check_variable = { econ_system = 21 } } }
+		available = { NOT = { has_country_flag = econ_cd_system }  }
+		complete_effect = {
+			set_variable = { econ_system = 9 }
+			add_stability = -0.1
+			add_to_variable = { stimulus_bonus = -2 }
+			set_country_flag = { flag = econ_cd_system days = 730 value = 1 }
+			econ_refresh = yes
+		}
+		ai_will_do = {
+			factor = 0
+			modifier = { add = 1 check_variable = { econ_system = 20 } }
+		}
+	}
+	econ_change_system_10 = {
+		icon = generic_political_discourse
+		cost = 150
+		visible = { OR = { has_government = communism has_government = radical_socialism } NOT = { check_variable = { econ_system = 10 } } NOT = { check_variable = { econ_system = 21 } } }
+		available = { NOT = { has_country_flag = econ_cd_system }  }
+		complete_effect = {
+			set_variable = { econ_system = 10 }
+			add_stability = -0.1
+			add_to_variable = { stimulus_bonus = -2 }
+			set_country_flag = { flag = econ_cd_system days = 730 value = 1 }
+			econ_refresh = yes
+		}
+		ai_will_do = {
+			factor = 0
+			modifier = { add = 1 check_variable = { econ_system = 20 } }
+		}
+	}
+	econ_change_system_11 = {
+		icon = generic_political_discourse
+		cost = 150
+		visible = { OR = { has_government = libertarian_socialism has_government = progressivism } NOT = { check_variable = { econ_system = 11 } } NOT = { check_variable = { econ_system = 21 } } }
+		available = { NOT = { has_country_flag = econ_cd_system }  }
+		complete_effect = {
+			set_variable = { econ_system = 11 }
+			add_stability = -0.1
+			add_to_variable = { stimulus_bonus = -2 }
+			set_country_flag = { flag = econ_cd_system days = 730 value = 1 }
+			econ_refresh = yes
+		}
+		ai_will_do = {
+			factor = 0
+			modifier = { add = 1 check_variable = { econ_system = 20 } }
+		}
+	}
+	econ_change_system_12 = {
+		icon = generic_political_discourse
+		cost = 150
+		visible = { OR = { has_government = despotism has_government = liberal_conservatism has_government = authoritarian_democracy } NOT = { check_variable = { econ_system = 12 } } NOT = { check_variable = { econ_system = 21 } } }
+		available = { NOT = { has_country_flag = econ_cd_system }  }
+		complete_effect = {
+			set_variable = { econ_system = 12 }
+			add_stability = -0.1
+			add_to_variable = { stimulus_bonus = -2 }
+			set_country_flag = { flag = econ_cd_system days = 730 value = 1 }
+			econ_refresh = yes
+		}
+		ai_will_do = {
+			factor = 0
+			modifier = { add = 1 check_variable = { econ_system = 20 } }
+		}
+	}
+	econ_change_system_13 = {
+		icon = generic_political_discourse
+		cost = 150
+		visible = { OR = { has_government = communism has_government = radical_socialism } NOT = { check_variable = { econ_system = 13 } } NOT = { check_variable = { econ_system = 21 } } }
+		available = { NOT = { has_country_flag = econ_cd_system }  }
+		complete_effect = {
+			set_variable = { econ_system = 13 }
+			add_stability = -0.1
+			add_to_variable = { stimulus_bonus = -2 }
+			set_country_flag = { flag = econ_cd_system days = 730 value = 1 }
+			econ_refresh = yes
+		}
+		ai_will_do = {
+			factor = 0
+			modifier = { add = 1 check_variable = { econ_system = 20 } }
+		}
+	}
+	econ_change_system_14 = {
+		icon = generic_political_discourse
+		cost = 150
+		visible = { OR = { has_government = libertarian_socialism has_government = radical_socialism } NOT = { check_variable = { econ_system = 14 } } NOT = { check_variable = { econ_system = 21 } } }
+		available = { NOT = { has_country_flag = econ_cd_system }  }
+		complete_effect = {
+			set_variable = { econ_system = 14 }
+			add_stability = -0.1
+			add_to_variable = { stimulus_bonus = -2 }
+			set_country_flag = { flag = econ_cd_system days = 730 value = 1 }
+			econ_refresh = yes
+		}
+		ai_will_do = {
+			factor = 0
+			modifier = { add = 1 check_variable = { econ_system = 20 } }
+		}
+	}
+	econ_change_system_15 = {
+		icon = generic_political_discourse
+		cost = 150
+		visible = { OR = { has_government = libertarian_socialism } NOT = { check_variable = { econ_system = 15 } } NOT = { check_variable = { econ_system = 21 } } }
+		available = { NOT = { has_country_flag = econ_cd_system }  }
+		complete_effect = {
+			set_variable = { econ_system = 15 }
+			add_stability = -0.1
+			add_to_variable = { stimulus_bonus = -2 }
+			set_country_flag = { flag = econ_cd_system days = 730 value = 1 }
+			econ_refresh = yes
+		}
+		ai_will_do = {
+			factor = 0
+			modifier = { add = 1 check_variable = { econ_system = 20 } }
+		}
+	}
+	econ_change_system_16 = {
+		icon = generic_political_discourse
+		cost = 150
+		visible = { OR = { has_government = communism has_government = radical_socialism } NOT = { check_variable = { econ_system = 16 } } NOT = { check_variable = { econ_system = 21 } } }
+		available = { NOT = { has_country_flag = econ_cd_system } has_war = yes }
+		complete_effect = {
+			set_variable = { econ_system = 16 }
+			add_stability = -0.1
+			add_to_variable = { stimulus_bonus = -2 }
+			set_country_flag = { flag = econ_cd_system days = 730 value = 1 }
+			econ_refresh = yes
+		}
+		ai_will_do = {
+			factor = 0
+			modifier = { add = 1 check_variable = { econ_system = 20 } }
+		}
+	}
+	econ_change_system_17 = {
+		icon = generic_political_discourse
+		cost = 150
+		visible = { OR = { has_government = ultranationalism has_government = despotism has_government = fascism has_government = national_socialism } NOT = { check_variable = { econ_system = 17 } } NOT = { check_variable = { econ_system = 21 } } }
+		available = { NOT = { has_country_flag = econ_cd_system } has_war = yes }
+		complete_effect = {
+			set_variable = { econ_system = 17 }
+			add_stability = -0.1
+			add_to_variable = { stimulus_bonus = -2 }
+			set_country_flag = { flag = econ_cd_system days = 730 value = 1 }
+			econ_refresh = yes
+		}
+		ai_will_do = {
+			factor = 0
+			modifier = { add = 1 check_variable = { econ_system = 20 } }
+		}
+	}
+	econ_change_system_18 = {
+		icon = generic_political_discourse
+		cost = 150
+		visible = { OR = { has_government = fascism has_government = national_socialism has_government = ultranationalism has_government = despotism } NOT = { check_variable = { econ_system = 18 } } NOT = { check_variable = { econ_system = 21 } } }
+		available = { NOT = { has_country_flag = econ_cd_system }  }
+		complete_effect = {
+			set_variable = { econ_system = 18 }
+			add_stability = -0.1
+			add_to_variable = { stimulus_bonus = -2 }
+			set_country_flag = { flag = econ_cd_system days = 730 value = 1 }
+			econ_refresh = yes
+		}
+		ai_will_do = {
+			factor = 0
+			modifier = { add = 1 check_variable = { econ_system = 20 } }
+		}
+	}
+	econ_change_system_19 = {
+		icon = generic_political_discourse
+		cost = 150
+		visible = { OR = { has_government = national_socialism has_government = ultranationalism has_government = fascism } NOT = { check_variable = { econ_system = 19 } } NOT = { check_variable = { econ_system = 21 } } }
+		available = { NOT = { has_country_flag = econ_cd_system } has_war = yes }
+		complete_effect = {
+			set_variable = { econ_system = 19 }
+			add_stability = -0.1
+			add_to_variable = { stimulus_bonus = -2 }
+			set_country_flag = { flag = econ_cd_system days = 730 value = 1 }
+			econ_refresh = yes
+		}
+		ai_will_do = {
+			factor = 0
+			modifier = { add = 1 check_variable = { econ_system = 20 } }
+		}
+	}
+}
+econ_aid_category = {
+	econ_send_aid = {
+		icon = generic_political_discourse
+		cost = 25
+		days_re_enable = 180
+		target_root_trigger = { check_variable = { foreign_reserves > 20 } }
+		target_trigger = {
+			FROM = {
+				exists = yes
+				NOT = { tag = ROOT }
+				NOT = { has_war_with = ROOT }
+				OR = {
+					is_in_faction_with = ROOT
+					AND = { check_variable = { econ_sphere > 0 } check_variable = { econ_sphere = ROOT.econ_sphere } }
+				}
+			}
+		}
+		available = { check_variable = { foreign_reserves > 10 } }
+		complete_effect = {
+			subtract_from_variable = { foreign_reserves = 10 }
+			FROM = {
+				add_to_variable = { aid_pool = 10 }
+				add_opinion_modifier = { target = ROOT modifier = econ_received_aid }
+				econ_refresh = yes
+			}
+			econ_refresh = yes
+		}
+		ai_will_do = {
+			factor = 0
+			modifier = { add = 0.2 check_variable = { foreign_reserves > 100 } FROM = { check_variable = { credit_rating > 5 } } }
+		}
+	}
+}

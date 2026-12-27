@@ -6,4 +6,6 @@ econ_dynamic_modifier = {
 	consumer_goods_factor = mod_consumer
 	stability_factor = mod_stability
 	army_org_factor = mod_org
+	training_time_army_factor = mod_train
+	war_support_factor = mod_war_support
 }

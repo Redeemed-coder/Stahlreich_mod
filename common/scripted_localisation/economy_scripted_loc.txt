@@ -238,14 +238,14 @@ defined_text = {
 }
 
 defined_text = {
-	name = GetLbl_fx_wartime_tax_btn
-	text = { trigger = { NOT = { has_country_flag = econ_cd_wartax } has_political_power > 49 has_war = yes } localization_key = ECONLBL_FX_WARTIME_TAX_BTN_ON }
-	text = { localization_key = ECONLBL_FX_WARTIME_TAX_BTN_OFF }
+	name = GetLbl_fx_defense_btn
+	text = { trigger = { set_temp_variable = { need = fx_invest_amount } NOT = { check_variable = { foreign_reserves < need } } NOT = { has_country_flag = econ_cd_defense } check_variable = { inflation_rate > 2 } } localization_key = ECONLBL_FX_DEFENSE_BTN_ON }
+	text = { localization_key = ECONLBL_FX_DEFENSE_BTN_OFF }
 }
 
 defined_text = {
 	name = GetLbl_stimulus_package_btn
-	text = { trigger = { NOT = { has_country_flag = econ_cd_stimulus } has_political_power > 49 } localization_key = ECONLBL_STIMULUS_PACKAGE_BTN_ON }
+	text = { trigger = { check_variable = { debt_to_gdp < 150 } NOT = { has_country_flag = econ_cd_stimulus } has_political_power > 49 } localization_key = ECONLBL_STIMULUS_PACKAGE_BTN_ON }
 	text = { localization_key = ECONLBL_STIMULUS_PACKAGE_BTN_OFF }
 }
 
@@ -279,3 +279,56 @@ defined_text = {
 	text = { localization_key = ECONLBL_FX_DOMESTIC_INVEST_BTN_OFF }
 }
 
+
+defined_text = {
+	name = GetEconRatingIcon
+	text = { trigger = { check_variable = { credit_rating = 1 } } localization_key = GFX_econ_rating_1 }
+	text = { trigger = { check_variable = { credit_rating = 2 } } localization_key = GFX_econ_rating_2 }
+	text = { trigger = { check_variable = { credit_rating = 3 } } localization_key = GFX_econ_rating_3 }
+	text = { trigger = { check_variable = { credit_rating = 4 } } localization_key = GFX_econ_rating_4 }
+	text = { trigger = { check_variable = { credit_rating = 5 } } localization_key = GFX_econ_rating_5 }
+	text = { trigger = { check_variable = { credit_rating = 6 } } localization_key = GFX_econ_rating_6 }
+	text = { trigger = { check_variable = { credit_rating = 7 } } localization_key = GFX_econ_rating_7 }
+	text = { trigger = { check_variable = { credit_rating = 8 } } localization_key = GFX_econ_rating_8 }
+	text = { trigger = { check_variable = { credit_rating = 9 } } localization_key = GFX_econ_rating_9 }
+	text = { trigger = { check_variable = { credit_rating = 10 } } localization_key = GFX_econ_rating_10 }
+	text = { localization_key = GFX_econ_rating_4 }
+}
+
+defined_text = {
+	name = GetEconSystemIcon
+	text = { trigger = { check_variable = { econ_system = 1 } } localization_key = GFX_econ_system_1 }
+	text = { trigger = { check_variable = { econ_system = 2 } } localization_key = GFX_econ_system_2 }
+	text = { trigger = { check_variable = { econ_system = 3 } } localization_key = GFX_econ_system_3 }
+	text = { trigger = { check_variable = { econ_system = 4 } } localization_key = GFX_econ_system_4 }
+	text = { trigger = { check_variable = { econ_system = 5 } } localization_key = GFX_econ_system_5 }
+	text = { trigger = { check_variable = { econ_system = 6 } } localization_key = GFX_econ_system_6 }
+	text = { trigger = { check_variable = { econ_system = 7 } } localization_key = GFX_econ_system_7 }
+	text = { trigger = { check_variable = { econ_system = 8 } } localization_key = GFX_econ_system_8 }
+	text = { trigger = { check_variable = { econ_system = 9 } } localization_key = GFX_econ_system_9 }
+	text = { trigger = { check_variable = { econ_system = 10 } } localization_key = GFX_econ_system_10 }
+	text = { trigger = { check_variable = { econ_system = 11 } } localization_key = GFX_econ_system_11 }
+	text = { trigger = { check_variable = { econ_system = 12 } } localization_key = GFX_econ_system_12 }
+	text = { trigger = { check_variable = { econ_system = 13 } } localization_key = GFX_econ_system_13 }
+	text = { trigger = { check_variable = { econ_system = 14 } } localization_key = GFX_econ_system_14 }
+	text = { trigger = { check_variable = { econ_system = 15 } } localization_key = GFX_econ_system_15 }
+	text = { trigger = { check_variable = { econ_system = 16 } } localization_key = GFX_econ_system_16 }
+	text = { trigger = { check_variable = { econ_system = 17 } } localization_key = GFX_econ_system_17 }
+	text = { trigger = { check_variable = { econ_system = 18 } } localization_key = GFX_econ_system_18 }
+	text = { trigger = { check_variable = { econ_system = 19 } } localization_key = GFX_econ_system_19 }
+	text = { trigger = { check_variable = { econ_system = 20 } } localization_key = GFX_econ_system_20 }
+	text = { trigger = { check_variable = { econ_system = 21 } } localization_key = GFX_econ_system_21 }
+	text = { localization_key = GFX_econ_system_7 }
+}
+
+defined_text = {
+	name = GetEconSphereIcon
+	text = { trigger = { check_variable = { econ_sphere = 0 } } localization_key = GFX_econ_sphere_0 }
+	text = { trigger = { check_variable = { econ_sphere = 1 } } localization_key = GFX_econ_sphere_1 }
+	text = { trigger = { check_variable = { econ_sphere = 2 } } localization_key = GFX_econ_sphere_2 }
+	text = { trigger = { check_variable = { econ_sphere = 3 } } localization_key = GFX_econ_sphere_3 }
+	text = { trigger = { check_variable = { econ_sphere = 4 } } localization_key = GFX_econ_sphere_4 }
+	text = { trigger = { check_variable = { econ_sphere = 5 } } localization_key = GFX_econ_sphere_5 }
+	text = { trigger = { check_variable = { econ_sphere = 6 } } localization_key = GFX_econ_sphere_6 }
+	text = { localization_key = GFX_econ_sphere_0 }
+}

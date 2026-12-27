@@ -156,6 +156,66 @@ guiTypes = {
 					spriteType = "GFX_graph_grid_bg" # ※まだ画像がなければ GFX_cyan_border_150
 					position = { x=0 y=5 }
 				}
+				iconType = {
+					name = "seg_infl_0"
+					spriteType = "GFX_econ_line_infl"
+					position = { x=0 y=5 }
+				}
+				iconType = {
+					name = "seg_infl_1"
+					spriteType = "GFX_econ_line_infl"
+					position = { x=20 y=5 }
+				}
+				iconType = {
+					name = "seg_infl_2"
+					spriteType = "GFX_econ_line_infl"
+					position = { x=40 y=5 }
+				}
+				iconType = {
+					name = "seg_infl_3"
+					spriteType = "GFX_econ_line_infl"
+					position = { x=60 y=5 }
+				}
+				iconType = {
+					name = "seg_infl_4"
+					spriteType = "GFX_econ_line_infl"
+					position = { x=80 y=5 }
+				}
+				iconType = {
+					name = "seg_infl_5"
+					spriteType = "GFX_econ_line_infl"
+					position = { x=100 y=5 }
+				}
+				iconType = {
+					name = "seg_infl_6"
+					spriteType = "GFX_econ_line_infl"
+					position = { x=120 y=5 }
+				}
+				iconType = {
+					name = "seg_infl_7"
+					spriteType = "GFX_econ_line_infl"
+					position = { x=140 y=5 }
+				}
+				iconType = {
+					name = "seg_infl_8"
+					spriteType = "GFX_econ_line_infl"
+					position = { x=160 y=5 }
+				}
+				iconType = {
+					name = "seg_infl_9"
+					spriteType = "GFX_econ_line_infl"
+					position = { x=180 y=5 }
+				}
+				iconType = {
+					name = "seg_infl_10"
+					spriteType = "GFX_econ_line_infl"
+					position = { x=200 y=5 }
+				}
+				iconType = {
+					name = "seg_infl_11"
+					spriteType = "GFX_econ_line_infl"
+					position = { x=220 y=5 }
+				}
 			}
 
 			# 信用創造（そのまま維持）
@@ -253,6 +313,66 @@ guiTypes = {
 					spriteType = "GFX_graph_grid_bg"
 					position = { x=0 y=5 }
 				}
+				iconType = {
+					name = "seg_grow_0"
+					spriteType = "GFX_econ_line_grow"
+					position = { x=0 y=5 }
+				}
+				iconType = {
+					name = "seg_grow_1"
+					spriteType = "GFX_econ_line_grow"
+					position = { x=20 y=5 }
+				}
+				iconType = {
+					name = "seg_grow_2"
+					spriteType = "GFX_econ_line_grow"
+					position = { x=40 y=5 }
+				}
+				iconType = {
+					name = "seg_grow_3"
+					spriteType = "GFX_econ_line_grow"
+					position = { x=60 y=5 }
+				}
+				iconType = {
+					name = "seg_grow_4"
+					spriteType = "GFX_econ_line_grow"
+					position = { x=80 y=5 }
+				}
+				iconType = {
+					name = "seg_grow_5"
+					spriteType = "GFX_econ_line_grow"
+					position = { x=100 y=5 }
+				}
+				iconType = {
+					name = "seg_grow_6"
+					spriteType = "GFX_econ_line_grow"
+					position = { x=120 y=5 }
+				}
+				iconType = {
+					name = "seg_grow_7"
+					spriteType = "GFX_econ_line_grow"
+					position = { x=140 y=5 }
+				}
+				iconType = {
+					name = "seg_grow_8"
+					spriteType = "GFX_econ_line_grow"
+					position = { x=160 y=5 }
+				}
+				iconType = {
+					name = "seg_grow_9"
+					spriteType = "GFX_econ_line_grow"
+					position = { x=180 y=5 }
+				}
+				iconType = {
+					name = "seg_grow_10"
+					spriteType = "GFX_econ_line_grow"
+					position = { x=200 y=5 }
+				}
+				iconType = {
+					name = "seg_grow_11"
+					spriteType = "GFX_econ_line_grow"
+					position = { x=220 y=5 }
+				}
 			}
 
 			instantTextboxType = {
@@ -311,6 +431,66 @@ guiTypes = {
 					name = "plot_bg"
 					spriteType = "GFX_graph_grid_bg"
 					position = { x=0 y=5 }
+				}
+				iconType = {
+					name = "seg_debt_0"
+					spriteType = "GFX_econ_line_debt"
+					position = { x=0 y=5 }
+				}
+				iconType = {
+					name = "seg_debt_1"
+					spriteType = "GFX_econ_line_debt"
+					position = { x=20 y=5 }
+				}
+				iconType = {
+					name = "seg_debt_2"
+					spriteType = "GFX_econ_line_debt"
+					position = { x=40 y=5 }
+				}
+				iconType = {
+					name = "seg_debt_3"
+					spriteType = "GFX_econ_line_debt"
+					position = { x=60 y=5 }
+				}
+				iconType = {
+					name = "seg_debt_4"
+					spriteType = "GFX_econ_line_debt"
+					position = { x=80 y=5 }
+				}
+				iconType = {
+					name = "seg_debt_5"
+					spriteType = "GFX_econ_line_debt"
+					position = { x=100 y=5 }
+				}
+				iconType = {
+					name = "seg_debt_6"
+					spriteType = "GFX_econ_line_debt"
+					position = { x=120 y=5 }
+				}
+				iconType = {
+					name = "seg_debt_7"
+					spriteType = "GFX_econ_line_debt"
+					position = { x=140 y=5 }
+				}
+				iconType = {
+					name = "seg_debt_8"
+					spriteType = "GFX_econ_line_debt"
+					position = { x=160 y=5 }
+				}
+				iconType = {
+					name = "seg_debt_9"
+					spriteType = "GFX_econ_line_debt"
+					position = { x=180 y=5 }
+				}
+				iconType = {
+					name = "seg_debt_10"
+					spriteType = "GFX_econ_line_debt"
+					position = { x=200 y=5 }
+				}
+				iconType = {
+					name = "seg_debt_11"
+					spriteType = "GFX_econ_line_debt"
+					position = { x=220 y=5 }
 				}
 			}
 
@@ -387,6 +567,15 @@ guiTypes = {
 				text = "国家財政"
 				maxWidth = 160
 				format = left
+			}
+			instantTextboxType = {
+				name = "treasury_val"
+				position = { x=180 y=31 }
+				font = "smartfont_cyan_15"
+				text = "国内準備金: [?treasury|1] B"
+				maxWidth = 231
+				format = right
+				pdx_tooltip = "ECON_TREASURY_TOOLTIP"
 			}
 			instantTextboxType = {
 				name = "net_budget_balance_val"
@@ -1013,18 +1202,18 @@ guiTypes = {
 
 			# 下段下列：特別戦時税（または外貨防衛） / 自動投資トグル
 			buttonType = {
-				name = "fx_wartime_tax_btn"
+				name = "fx_defense_btn"
 				position = { x=14 y=180 }
 				size = { x=144 y=48 }
 				quadTextureSprite = "GFX_cyan_border_150"
 				buttonFont = "smartfont_cyan_15"
-				pdx_tooltip = "FX_WARTIME_TAX_TOOLTIP"
+				pdx_tooltip = "FX_DEFENSE_TOOLTIP"
 			}
 			instantTextboxType = {
-				name = "fx_wartime_tax_btn_label"
+				name = "fx_defense_btn_label"
 				position = { x=14 y=196 }
 				font = "smartfont_cyan_15"
-				text = "ECONLBL_FX_WARTIME_TAX_BTN"
+				text = "ECONLBL_FX_DEFENSE_BTN"
 				maxWidth = 144
 				maxHeight = 20
 				format = center
@@ -1434,9 +1623,8 @@ guiTypes = {
 			}
 			iconType = {
 				name = "econ_system_icon"
-				spriteType = "GFX_econ_system_icons"
-				position = { x=15 y=36 }
-				scale = 0.65 # ← これで枠の中に綺麗に収まる！
+				spriteType = "GFX_econ_system_7"
+				position = { x=10 y=35 }
 			}
 
 			buttonType = {
@@ -1472,7 +1660,7 @@ guiTypes = {
 			}
 			iconType = {
 				name = "credit_rating_icon"
-				spriteType = "GFX_econ_credit_rating"
+				spriteType = "GFX_econ_rating_4"
 				position = { x=11 y=43 }
 			}
 			buttonType = {
@@ -1508,9 +1696,8 @@ guiTypes = {
 			}
 			iconType = {
 				name = "econ_sphere_icon"
-				spriteType = "GFX_econ_sphere_icons"
-				position = { x=10 y=38 }
-				scale = 0.65 # ← これで枠の中に綺麗に収まる！
+				spriteType = "GFX_econ_sphere_0"
+				position = { x=10 y=35 }
 
 			}
 			buttonType = {

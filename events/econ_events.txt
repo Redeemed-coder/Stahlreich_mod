@@ -1,0 +1,231 @@
+add_namespace = econ
+
+country_event = {
+	id = econ.1
+	title = econ.1.t
+	desc = econ.1.d
+	is_triggered_only = yes
+	option = {
+		name = econ.1.a
+		
+		ai_chance = { base = 5 }
+		multiply_variable = { national_debt = 0.5 }
+		set_variable = { credit_rating = 10 }
+		add_stability = -0.15
+		add_war_support = -0.05
+		econ_refresh = yes
+	}
+	option = {
+		name = econ.1.b
+		
+		ai_chance = { base = 60 }
+		add_to_variable = { civ_level = -3 }
+		clamp_variable = { var = civ_level min = 0 }
+		multiply_variable = { national_debt = 0.93 }
+		add_to_variable = { tax_level = 1 }
+		clamp_variable = { var = tax_level max = 10 }
+		add_stability = -0.08
+		econ_refresh = yes
+	}
+	option = {
+		name = econ.1.c
+		trigger = { check_variable = { econ_sphere > 0 } NOT = { tag = USA } NOT = { tag = GER } NOT = { tag = ITA } NOT = { tag = SOV } NOT = { tag = JAP } NOT = { tag = CHI } }
+		ai_chance = { base = 30 }
+		multiply_variable = { national_debt = 0.75 }
+		add_political_power = -75
+		add_stability = -0.05
+			if = { limit = { check_variable = { econ_sphere = 1 } } USA = { subtract_from_variable = { foreign_reserves = 10 } clamp_variable = { var = foreign_reserves min = 0 } econ_refresh = yes } }
+			if = { limit = { check_variable = { econ_sphere = 2 } } GER = { subtract_from_variable = { foreign_reserves = 10 } clamp_variable = { var = foreign_reserves min = 0 } econ_refresh = yes } }
+			if = { limit = { check_variable = { econ_sphere = 3 } } ITA = { subtract_from_variable = { foreign_reserves = 10 } clamp_variable = { var = foreign_reserves min = 0 } econ_refresh = yes } }
+			if = { limit = { check_variable = { econ_sphere = 4 } } SOV = { subtract_from_variable = { foreign_reserves = 10 } clamp_variable = { var = foreign_reserves min = 0 } econ_refresh = yes } }
+			if = { limit = { check_variable = { econ_sphere = 5 } } JAP = { subtract_from_variable = { foreign_reserves = 10 } clamp_variable = { var = foreign_reserves min = 0 } econ_refresh = yes } }
+			if = { limit = { check_variable = { econ_sphere = 6 } } CHI = { subtract_from_variable = { foreign_reserves = 10 } clamp_variable = { var = foreign_reserves min = 0 } econ_refresh = yes } }
+		econ_refresh = yes
+	}
+	option = {
+		name = econ.1.d
+		
+		ai_chance = { base = 5 }
+		multiply_variable = { national_debt = 0.8 }
+		add_to_variable = { inflation_rate = 20 }
+		add_to_variable = { credit_creation = 15 }
+		econ_refresh = yes
+	}
+}
+
+country_event = {
+	id = econ.2
+	title = econ.2.t
+	desc = econ.2.d
+	is_triggered_only = yes
+	option = {
+		name = econ.2.a
+		
+		ai_chance = { base = 60 }
+		add_to_variable = { policy_interest_rate = 5 }
+		multiply_variable = { inflation_rate = 0.6 }
+		add_to_variable = { stimulus_bonus = -2 }
+		econ_refresh = yes
+	}
+	option = {
+		name = econ.2.b
+		
+		ai_chance = { base = 30 }
+		multiply_variable = { inflation_rate = 0.7 }
+		add_stability = -0.08
+		econ_refresh = yes
+	}
+	option = {
+		name = econ.2.c
+		
+		ai_chance = { base = 10 }
+		add_to_variable = { inflation_rate = 5 }
+		add_stability = -0.03
+		econ_refresh = yes
+	}
+}
+
+country_event = {
+	id = econ.3
+	title = econ.3.t
+	desc = econ.3.d
+	is_triggered_only = yes
+	option = {
+		name = econ.3.a
+		
+		ai_chance = { base = 80 }
+		set_variable = { inflation_rate = 10 }
+		set_variable = { credit_creation = 0 }
+		multiply_variable = { gdp = 0.9 }
+		add_stability = -0.1
+		add_political_power = -100
+		econ_refresh = yes
+	}
+	option = {
+		name = econ.3.b
+		
+		ai_chance = { base = 20 }
+		set_variable = { econ_system = 20 }
+		multiply_variable = { gdp = 0.8 }
+		add_stability = -0.15
+		econ_refresh = yes
+	}
+}
+
+country_event = {
+	id = econ.4
+	title = econ.4.t
+	desc = econ.4.d
+	is_triggered_only = yes
+	option = {
+		name = econ.4.a
+		
+		ai_chance = { base = 60 }
+		set_temp_variable = { t = gdp } multiply_temp_variable = { t = 0.04 } add_to_variable = { national_debt = t }
+		add_to_variable = { stimulus_bonus = 3 }
+		econ_refresh = yes
+	}
+	option = {
+		name = econ.4.b
+		
+		ai_chance = { base = 20 }
+		add_to_variable = { stimulus_bonus = 1.5 }
+		add_to_variable = { inflation_rate = 2 }
+		econ_refresh = yes
+	}
+	option = {
+		name = econ.4.c
+		
+		ai_chance = { base = 20 }
+		add_stability = -0.07
+		econ_refresh = yes
+	}
+}
+
+country_event = {
+	id = econ.5
+	title = econ.5.t
+	desc = econ.5.d
+	is_triggered_only = yes
+	option = {
+		name = econ.5.a
+		
+		ai_chance = { base = 70 }
+		set_temp_variable = { t = gdp } multiply_temp_variable = { t = 0.06 } add_to_variable = { national_debt = t }
+		add_stability = -0.02
+		econ_refresh = yes
+	}
+	option = {
+		name = econ.5.b
+		
+		ai_chance = { base = 30 }
+		multiply_variable = { gdp = 0.95 }
+		add_to_variable = { stimulus_bonus = -3 }
+		add_stability = -0.08
+		econ_refresh = yes
+	}
+}
+
+country_event = {
+	id = econ.6
+	title = econ.6.t
+	desc = econ.6.d
+	is_triggered_only = yes
+	option = {
+		name = econ.6.a
+		
+		ai_chance = { base = 70 }
+		multiply_variable = { foreign_reserves = 0.7 }
+		add_to_variable = { invest_bonus = 2 }
+		econ_refresh = yes
+	}
+	option = {
+		name = econ.6.b
+		
+		ai_chance = { base = 20 }
+		add_to_variable = { tax_level = -1 }
+		clamp_variable = { var = tax_level min = 0 }
+		multiply_variable = { foreign_reserves = 0.85 }
+		add_stability = 0.03
+		econ_refresh = yes
+	}
+	option = {
+		name = econ.6.c
+		
+		ai_chance = { base = 10 }
+		add_political_power = 25
+		econ_refresh = yes
+	}
+}
+
+country_event = {
+	id = econ.7
+	title = econ.7.t
+	desc = econ.7.d
+	is_triggered_only = yes
+	option = {
+		name = econ.7.a
+		
+		ai_chance = { base = 40 }
+		add_to_variable = { tax_level = 2 }
+		clamp_variable = { var = tax_level max = 10 }
+		econ_refresh = yes
+	}
+	option = {
+		name = econ.7.b
+		
+		ai_chance = { base = 40 }
+		add_to_variable = { civ_level = -2 }
+		add_to_variable = { infra_level = -1 }
+		clamp_variable = { var = civ_level min = 0 }
+		clamp_variable = { var = infra_level min = 0 }
+		econ_refresh = yes
+	}
+	option = {
+		name = econ.7.c
+		
+		ai_chance = { base = 20 }
+		add_political_power = -25
+		econ_refresh = yes
+	}
+}

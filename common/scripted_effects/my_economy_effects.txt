@@ -77,6 +77,8 @@ init_economy = {
 	set_variable = { fx_invest_amount = 10 }
 	set_variable = { monthly_fx_balance = 0 }
 	set_variable = { crisis_months = 0 }
+	set_variable = { aid_pool = 0 }
+	clr_country_flag = econ_hist_init
 
 	# 初期の外貨準備はGDPの8%
 	set_variable = { foreign_reserves = gdp }
