@@ -1,0 +1,21 @@
+state = {
+	id = 1291
+	name = "STATE_1291"
+	manpower = 180000
+	state_category = town
+
+	 history = {
+		 owner = CMR
+		add_core_of = CMR
+		add_core_of = CAR
+
+		 buildings = {
+			infrastructure = 1
+		}
+		victory_points = {
+			8078 1
+		}
+	}
+
+	 provinces = { 8078 11012 12830 }
+}

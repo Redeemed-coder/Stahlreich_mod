@@ -4,13 +4,215 @@ scripted_gui = {
 		parent_window_name = "countryinternationalmarketview"
 		window_name = "economy_custom_overlay"
 
-		visible = {
-			always = yes
-		}
+		visible = { always = yes }
 
 		properties = {
-			credit_rating_icon = {
-				frame = credit_rating
+			credit_rating_icon = { frame = credit_rating }
+			econ_system_icon = { frame = econ_system }
+			econ_sphere_icon = { frame = sphere_frame }
+			tax_rate_bar = { frame = tax_frame }
+			mil_budget_bar = { frame = mil_frame }
+			civ_budget_bar = { frame = civ_frame }
+			infra_budget_bar = { frame = infra_frame }
+			revenue_pie_icon = { frame = rev_pie_frame }
+			expenditure_pie_icon = { frame = exp_pie_frame }
+		}
+
+		triggers = {
+			tax_rate_up_btn_click_enabled = { check_variable = { tax_level < 10 } }
+			tax_rate_down_btn_click_enabled = { check_variable = { tax_level > 0 } }
+			mil_budget_up_btn_click_enabled = { check_variable = { mil_level < 10 } }
+			mil_budget_down_btn_click_enabled = { check_variable = { mil_level > 0 } }
+			civ_budget_up_btn_click_enabled = { check_variable = { civ_level < 10 } }
+			civ_budget_down_btn_click_enabled = { check_variable = { civ_level > 0 } }
+			infra_budget_up_btn_click_enabled = { check_variable = { infra_level < 10 } }
+			infra_budget_down_btn_click_enabled = { check_variable = { infra_level > 0 } }
+			currency_reform_btn_click_enabled = { NOT = { has_country_flag = econ_cd_reform } has_political_power > 99 check_variable = { inflation_rate > 8 } }
+			print_money_btn_click_enabled = { NOT = { has_country_flag = econ_cd_print } has_political_power > 24 }
+			emergency_hike_btn_click_enabled = { NOT = { has_country_flag = econ_cd_hike } has_political_power > 24 check_variable = { policy_interest_rate < 15 } }
+			debt_repayment_btn_click_enabled = { check_variable = { treasury > 0 } check_variable = { national_debt > 0 } }
+			emergency_tax_btn_click_enabled = { NOT = { has_country_flag = econ_cd_wartax } has_political_power > 49 has_war = yes }
+			fx_wartime_tax_btn_click_enabled = { NOT = { has_country_flag = econ_cd_wartax } has_political_power > 49 has_war = yes }
+			stimulus_package_btn_click_enabled = { NOT = { has_country_flag = econ_cd_stimulus } has_political_power > 49 }
+			austerity_cut_btn_click_enabled = { NOT = { has_country_flag = econ_cd_austerity } has_political_power > 24 }
+			invest_amount_up_btn_click_enabled = { check_variable = { fx_invest_amount < 100 } }
+			invest_amount_down_btn_click_enabled = { check_variable = { fx_invest_amount > 5 } }
+			fx_debt_repay_btn_click_enabled = { set_temp_variable = { need = fx_invest_amount } NOT = { check_variable = { foreign_reserves < need } } check_variable = { national_debt > 0 } }
+			fx_domestic_invest_btn_click_enabled = { set_temp_variable = { need = fx_invest_amount } NOT = { check_variable = { foreign_reserves < need } } }
+		}
+
+		effects = {
+			tax_rate_up_btn_click = {
+				add_to_variable = { tax_level = 1 }
+				econ_calculate = yes
+				econ_update_status = yes
+				econ_update_modifier = yes
+			}
+			tax_rate_down_btn_click = {
+				add_to_variable = { tax_level = -1 }
+				econ_calculate = yes
+				econ_update_status = yes
+				econ_update_modifier = yes
+			}
+			mil_budget_up_btn_click = {
+				add_to_variable = { mil_level = 1 }
+				econ_calculate = yes
+				econ_update_status = yes
+				econ_update_modifier = yes
+			}
+			mil_budget_down_btn_click = {
+				add_to_variable = { mil_level = -1 }
+				econ_calculate = yes
+				econ_update_status = yes
+				econ_update_modifier = yes
+			}
+			civ_budget_up_btn_click = {
+				add_to_variable = { civ_level = 1 }
+				econ_calculate = yes
+				econ_update_status = yes
+				econ_update_modifier = yes
+			}
+			civ_budget_down_btn_click = {
+				add_to_variable = { civ_level = -1 }
+				econ_calculate = yes
+				econ_update_status = yes
+				econ_update_modifier = yes
+			}
+			infra_budget_up_btn_click = {
+				add_to_variable = { infra_level = 1 }
+				econ_calculate = yes
+				econ_update_status = yes
+				econ_update_modifier = yes
+			}
+			infra_budget_down_btn_click = {
+				add_to_variable = { infra_level = -1 }
+				econ_calculate = yes
+				econ_update_status = yes
+				econ_update_modifier = yes
+			}
+			currency_reform_btn_click = {
+				add_political_power = -100
+				add_stability = -0.05
+				multiply_variable = { inflation_rate = 0.5 }
+				set_variable = { credit_creation = 0 }
+				set_country_flag = { flag = econ_cd_reform days = 365 value = 1 }
+				econ_calculate = yes
+				econ_update_status = yes
+				econ_update_modifier = yes
+			}
+			print_money_btn_click = {
+				add_political_power = -25
+				set_temp_variable = { t = gdp }
+				multiply_temp_variable = { t = 0.02 }
+				add_to_variable = { treasury = t }
+				add_to_variable = { credit_creation = 5 }
+				add_to_variable = { inflation_rate = 2 }
+				set_country_flag = { flag = econ_cd_print days = 90 value = 1 }
+				econ_calculate = yes
+				econ_update_status = yes
+				econ_update_modifier = yes
+			}
+			emergency_hike_btn_click = {
+				add_political_power = -25
+				add_to_variable = { policy_interest_rate = 2 }
+				add_to_variable = { inflation_rate = -1.5 }
+				set_country_flag = { flag = econ_cd_hike days = 60 value = 1 }
+				econ_calculate = yes
+				econ_update_status = yes
+				econ_update_modifier = yes
+			}
+			debt_repayment_btn_click = {
+				set_temp_variable = { pay = treasury }
+				if = {
+					limit = { check_variable = { pay > national_debt } }
+					set_temp_variable = { pay = national_debt }
+				}
+				subtract_from_variable = { national_debt = pay }
+				subtract_from_variable = { treasury = pay }
+				econ_calculate = yes
+				econ_update_status = yes
+				econ_update_modifier = yes
+			}
+			emergency_tax_btn_click = {
+				add_political_power = -50
+				add_stability = -0.03
+				set_temp_variable = { t = gdp }
+				multiply_temp_variable = { t = 0.03 }
+				add_to_variable = { treasury = t }
+				set_country_flag = { flag = econ_cd_wartax days = 180 value = 1 }
+				econ_calculate = yes
+				econ_update_status = yes
+				econ_update_modifier = yes
+			}
+			fx_wartime_tax_btn_click = {
+				add_political_power = -50
+				add_stability = -0.03
+				set_temp_variable = { t = gdp }
+				multiply_temp_variable = { t = 0.03 }
+				add_to_variable = { treasury = t }
+				set_country_flag = { flag = econ_cd_wartax days = 180 value = 1 }
+				econ_calculate = yes
+				econ_update_status = yes
+				econ_update_modifier = yes
+			}
+			stimulus_package_btn_click = {
+				add_political_power = -50
+				set_temp_variable = { t = gdp }
+				multiply_temp_variable = { t = 0.05 }
+				add_to_variable = { national_debt = t }
+				add_to_variable = { stimulus_bonus = 2 }
+				set_country_flag = { flag = econ_cd_stimulus days = 365 value = 1 }
+				econ_calculate = yes
+				econ_update_status = yes
+				econ_update_modifier = yes
+			}
+			austerity_cut_btn_click = {
+				add_political_power = -25
+				add_stability = -0.03
+				add_to_variable = { civ_level = -2 }
+				add_to_variable = { infra_level = -1 }
+				clamp_variable = { var = civ_level min = 0 }
+				clamp_variable = { var = infra_level min = 0 }
+				set_country_flag = { flag = econ_cd_austerity days = 180 value = 1 }
+				econ_calculate = yes
+				econ_update_status = yes
+				econ_update_modifier = yes
+			}
+			invest_amount_up_btn_click = {
+				add_to_variable = { fx_invest_amount = 5 }
+			}
+			invest_amount_down_btn_click = {
+				add_to_variable = { fx_invest_amount = -5 }
+			}
+			fx_debt_repay_btn_click = {
+				set_temp_variable = { pay = fx_invest_amount }
+				if = {
+					limit = { check_variable = { pay > national_debt } }
+					set_temp_variable = { pay = national_debt }
+				}
+				subtract_from_variable = { national_debt = pay }
+				subtract_from_variable = { foreign_reserves = pay }
+				econ_calculate = yes
+				econ_update_status = yes
+				econ_update_modifier = yes
+			}
+			fx_domestic_invest_btn_click = {
+				subtract_from_variable = { foreign_reserves = fx_invest_amount }
+				set_temp_variable = { t = fx_invest_amount }
+				multiply_temp_variable = { t = 30 }
+				divide_temp_variable = { t = gdp }
+				add_to_variable = { invest_bonus = t }
+				clamp_variable = { var = invest_bonus max = 3 }
+				econ_calculate = yes
+				econ_update_status = yes
+				econ_update_modifier = yes
+			}
+			fx_auto_invest_toggle_btn_click = {
+				if = {
+					limit = { has_country_flag = econ_auto_invest }
+					clr_country_flag = econ_auto_invest
+				}
+				else = { set_country_flag = econ_auto_invest }
 			}
 		}
 	}

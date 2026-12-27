@@ -2,8 +2,29 @@ on_actions = {
 	on_startup = {
 		effect = {
 			every_country = {
+				limit = { exists = yes }
 				init_economy = yes
 			}
+			every_country = {
+				limit = { exists = yes }
+				econ_update_rank = yes
+			}
+		}
+	}
+	# on_monthly は国ごとに1回ずつ呼ばれる
+	on_monthly = {
+		effect = {
+			# 後から解放・内戦で生まれた国はここで初期化
+			if = {
+				limit = { NOT = { has_country_flag = econ_initialized } }
+				init_economy = yes
+			}
+			if = {
+				limit = { check_variable = { gdp < 2 } check_variable = { num_of_civilian_factories > 0 } }
+				init_economy = yes
+			}
+			econ_monthly_update = yes
+			econ_update_rank = yes
 		}
 	}
 }

@@ -1,0 +1,405 @@
+# 単位：金額は10億ドル(B)、率は%、歳入・歳出は「月額」
+
+# ---------- 時間を進めない再計算（ボタン操作後にも呼ぶ） ----------
+econ_calculate = {
+	# 税率
+	set_variable = { tax_rate = tax_level }
+	multiply_variable = { tax_rate = 2.5 }
+	add_to_variable = { tax_rate = 8 }
+
+	# 歳入
+	set_variable = { rev_tax = gdp }
+	multiply_variable = { rev_tax = tax_rate }
+	divide_variable = { rev_tax = 1200 }
+
+	set_variable = { rev_soe = gdp }
+	multiply_variable = { rev_soe = 0.015 }
+	if = {
+		limit = { check_variable = { econ_system > 12 } check_variable = { econ_system < 18 } }
+		multiply_variable = { rev_soe = 4 } # 計画経済は国有収益が大きい
+	}
+	else_if = {
+		limit = { check_variable = { econ_system < 5 } }
+		multiply_variable = { rev_soe = 2 }
+	}
+	divide_variable = { rev_soe = 12 }
+	set_variable = { rev_aid = 0 } # 対外援助は今後のディシジョンで加算
+
+	set_variable = { total_revenue = rev_tax }
+	add_to_variable = { total_revenue = rev_soe }
+	add_to_variable = { total_revenue = rev_aid }
+
+	# 軍事費（年額）＝(師団・艦船・軍需工場・造船所)×(0.5+0.1×予算水準)
+	set_temp_variable = { mil = num_divisions }
+	multiply_temp_variable = { mil = 0.03 }
+	set_temp_variable = { t = num_ships }
+	multiply_temp_variable = { t = 0.02 }
+	add_to_temp_variable = { mil = t }
+	set_temp_variable = { t = num_of_military_factories }
+	add_to_temp_variable = { t = num_of_naval_factories }
+	multiply_temp_variable = { t = 0.15 }
+	add_to_temp_variable = { mil = t }
+	set_temp_variable = { t = mil_level }
+	multiply_temp_variable = { t = 0.1 }
+	add_to_temp_variable = { t = 0.5 }
+	multiply_temp_variable = { mil = t }
+	set_variable = { exp_military = mil }
+	divide_variable = { exp_military = 12 }
+
+	# 民生＋公共事業（年額GDP比 = 8+civ + 0.6×infra %）
+	set_temp_variable = { civ = infra_level }
+	multiply_temp_variable = { civ = 0.6 }
+	add_to_temp_variable = { civ = civ_level }
+	add_to_temp_variable = { civ = 8 }
+	set_variable = { exp_civilian = gdp }
+	multiply_variable = { exp_civilian = civ }
+	divide_variable = { exp_civilian = 1200 }
+
+	# 利払い
+	econ_update_interest_rate = yes
+	set_variable = { exp_interest = national_debt }
+	multiply_variable = { exp_interest = debt_interest_rate }
+	divide_variable = { exp_interest = 1200 }
+
+	set_variable = { total_expenditure = exp_military }
+	add_to_variable = { total_expenditure = exp_civilian }
+	add_to_variable = { total_expenditure = exp_interest }
+
+	set_variable = { net_budget_balance = total_revenue }
+	subtract_from_variable = { net_budget_balance = total_expenditure }
+
+	# 赤字のGDP比（年率, 黒字ならマイナス）
+	set_variable = { deficit_ratio = net_budget_balance }
+	multiply_variable = { deficit_ratio = -1200 }
+	divide_variable = { deficit_ratio = gdp }
+
+	econ_update_growth = yes
+	econ_update_ratios = yes
+}
+
+econ_update_interest_rate = {
+	set_variable = { debt_interest_rate = 1 }
+	if = { limit = { check_variable = { credit_rating = 2 } } set_variable = { debt_interest_rate = 1.5 } }
+	if = { limit = { check_variable = { credit_rating = 3 } } set_variable = { debt_interest_rate = 2 } }
+	if = { limit = { check_variable = { credit_rating = 4 } } set_variable = { debt_interest_rate = 3 } }
+	if = { limit = { check_variable = { credit_rating = 5 } } set_variable = { debt_interest_rate = 4.5 } }
+	if = { limit = { check_variable = { credit_rating = 6 } } set_variable = { debt_interest_rate = 6 } }
+	if = { limit = { check_variable = { credit_rating = 7 } } set_variable = { debt_interest_rate = 8 } }
+	if = { limit = { check_variable = { credit_rating = 8 } } set_variable = { debt_interest_rate = 10 } }
+	if = { limit = { check_variable = { credit_rating = 9 } } set_variable = { debt_interest_rate = 12 } }
+	if = { limit = { check_variable = { credit_rating = 10 } } set_variable = { debt_interest_rate = 15 } }
+	set_temp_variable = { t = policy_interest_rate }
+	subtract_from_temp_variable = { t = 3 }
+	multiply_temp_variable = { t = 0.5 }
+	clamp_temp_variable = { var = t min = 0 }
+	add_to_variable = { debt_interest_rate = t }
+}
+
+econ_update_growth = {
+	# 物理エンジン基礎値：2% + 民需工場×0.02（最大+2%）
+	set_temp_variable = { g = num_of_civilian_factories }
+	multiply_temp_variable = { g = 0.02 }
+	clamp_temp_variable = { var = g max = 2 }
+	add_to_temp_variable = { g = 2 }
+
+	# 政府投資ボーナス（赤字1〜8%で最大+3%）
+	if = {
+		limit = { check_variable = { deficit_ratio > 1 } check_variable = { deficit_ratio < 8 } }
+		set_temp_variable = { t = deficit_ratio }
+		subtract_from_temp_variable = { t = 1 }
+		multiply_temp_variable = { t = 0.2 }
+		add_to_temp_variable = { t = 1.5 }
+		clamp_temp_variable = { var = t max = 3 }
+		add_to_temp_variable = { g = t }
+	}
+	# 外貨・準備金の滞留によるデフレ圧力
+	set_temp_variable = { hoard = foreign_reserves }
+	add_to_temp_variable = { hoard = treasury }
+	multiply_temp_variable = { hoard = 100 }
+	divide_temp_variable = { hoard = gdp }
+	set_variable = { hoard_ratio = hoard }
+	if = { limit = { check_variable = { hoard_ratio > 15 } } add_to_temp_variable = { g = -1 } }
+
+	# 経済体制補正
+	if = { limit = { check_variable = { econ_system = 5 } } add_to_temp_variable = { g = 0.5 } }
+	else_if = { limit = { check_variable = { econ_system < 5 } } add_to_temp_variable = { g = 0.3 } }
+	else_if = { limit = { check_variable = { econ_system > 17 } } add_to_temp_variable = { g = -1 } }
+
+	# 公共事業・税率・金利・戦争
+	set_temp_variable = { t = infra_level }
+	subtract_from_temp_variable = { t = 3 }
+	multiply_temp_variable = { t = 0.2 }
+	add_to_temp_variable = { g = t }
+	set_temp_variable = { t = tax_rate }
+	subtract_from_temp_variable = { t = 18 }
+	multiply_temp_variable = { t = 0.1 }
+	subtract_from_temp_variable = { g = t }
+	set_temp_variable = { t = policy_interest_rate }
+	subtract_from_temp_variable = { t = 3 }
+	multiply_temp_variable = { t = 0.3 }
+	subtract_from_temp_variable = { g = t }
+	if = { limit = { has_war = yes } add_to_temp_variable = { g = -1 } }
+
+	# 高インフレは実質成長を削る（スタグフレーション）
+	if = {
+		limit = { check_variable = { inflation_rate > 8 } }
+		set_temp_variable = { t = inflation_rate }
+		subtract_from_temp_variable = { t = 8 }
+		multiply_temp_variable = { t = 0.3 }
+		subtract_from_temp_variable = { g = t }
+	}
+
+	add_to_temp_variable = { g = stimulus_bonus }
+	add_to_temp_variable = { g = invest_bonus }
+	clamp_temp_variable = { var = g min = -20 max = 20 }
+
+	set_variable = { real_gdp_growth = g }
+	set_variable = { nominal_gdp_growth = g }
+	add_to_variable = { nominal_gdp_growth = inflation_rate }
+}
+
+econ_update_ratios = {
+	set_variable = { debt_to_gdp = national_debt }
+	multiply_variable = { debt_to_gdp = 100 }
+	divide_variable = { debt_to_gdp = gdp }
+
+	set_variable = { gdp_per_capita = gdp }
+	divide_variable = { gdp_per_capita = econ_population }
+
+	# UI用フレーム番号（1始まり）
+	set_variable = { tax_frame = tax_level }
+	add_to_variable = { tax_frame = 1 }
+	set_variable = { mil_frame = mil_level }
+	add_to_variable = { mil_frame = 1 }
+	set_variable = { civ_frame = civ_level }
+	add_to_variable = { civ_frame = 1 }
+	set_variable = { infra_frame = infra_level }
+	add_to_variable = { infra_frame = 1 }
+	set_variable = { sphere_frame = econ_sphere }
+	add_to_variable = { sphere_frame = 1 }
+
+	# 円グラフ（20フレーム）：税収の割合／軍事費の割合
+	set_variable = { rev_pie_frame = rev_tax }
+	multiply_variable = { rev_pie_frame = 19 }
+	if = { limit = { check_variable = { total_revenue > 0 } } divide_variable = { rev_pie_frame = total_revenue } }
+	round_variable = rev_pie_frame
+	add_to_variable = { rev_pie_frame = 1 }
+	set_variable = { exp_pie_frame = exp_military }
+	multiply_variable = { exp_pie_frame = 19 }
+	if = { limit = { check_variable = { total_expenditure > 0 } } divide_variable = { exp_pie_frame = total_expenditure } }
+	round_variable = exp_pie_frame
+	add_to_variable = { exp_pie_frame = 1 }
+}
+
+# ---------- 月次処理 ----------
+econ_monthly_update = {
+	if = {
+		limit = { NOT = { check_variable = { econ_system = 21 } } } # 経済無し
+		if = { limit = { is_ai = yes } econ_ai_failsafe = yes }
+		econ_update_inflation = yes
+		econ_calculate = yes
+
+		# 名目GDP
+		set_temp_variable = { t = gdp }
+		multiply_temp_variable = { t = nominal_gdp_growth }
+		divide_temp_variable = { t = 1200 }
+		add_to_variable = { gdp = t }
+		clamp_variable = { var = gdp min = 1 }
+
+		econ_apply_balance = yes
+		econ_update_fx = yes
+
+		# 一時効果の減衰・政策金利は中立(3%)へ戻る
+		multiply_variable = { credit_creation = 0.8 }
+		multiply_variable = { stimulus_bonus = 0.9 }
+		multiply_variable = { invest_bonus = 0.9 }
+		if = { limit = { check_variable = { policy_interest_rate > 3 } } add_to_variable = { policy_interest_rate = -0.25 } }
+		clamp_variable = { var = policy_interest_rate min = 3 }
+
+		econ_update_ratios = yes
+		econ_update_rating = yes
+		# 危機の継続月数（月次でのみ数える）
+		econ_update_status = yes
+		if = {
+			limit = { check_variable = { econ_status > 0 } }
+			add_to_variable = { crisis_months = 1 }
+		}
+		else = { set_variable = { crisis_months = 0 } }
+		econ_update_status = yes
+		econ_update_modifier = yes
+	}
+}
+
+econ_apply_balance = {
+	if = {
+		limit = { check_variable = { net_budget_balance < 0 } }
+		# まず国内準備金を取り崩し、残りを国債に
+		add_to_variable = { treasury = net_budget_balance }
+		if = {
+			limit = { check_variable = { treasury < 0 } }
+			subtract_from_variable = { national_debt = treasury }
+			set_variable = { treasury = 0 }
+		}
+	}
+	else_if = {
+		limit = { has_country_flag = econ_auto_invest }
+		add_to_variable = { foreign_reserves = net_budget_balance }
+	}
+	else = {
+		subtract_from_variable = { national_debt = net_budget_balance }
+		if = {
+			limit = { check_variable = { national_debt < 0 } }
+			subtract_from_variable = { treasury = national_debt }
+			set_variable = { national_debt = 0 }
+		}
+	}
+}
+
+econ_update_inflation = {
+	set_temp_variable = { target = 2 }
+	if = {
+		limit = { check_variable = { deficit_ratio > 10 } }
+		set_temp_variable = { t = deficit_ratio }
+		subtract_from_temp_variable = { t = 10 }
+		multiply_temp_variable = { t = 0.5 }
+		add_to_temp_variable = { target = t }
+	}
+	set_temp_variable = { t = credit_creation }
+	multiply_temp_variable = { t = 0.5 }
+	add_to_temp_variable = { target = t }
+	set_temp_variable = { t = policy_interest_rate }
+	subtract_from_temp_variable = { t = 3 }
+	multiply_temp_variable = { t = 0.8 }
+	subtract_from_temp_variable = { target = t }
+	if = { limit = { has_war = yes } add_to_temp_variable = { target = 1.5 } }
+	# 計画経済は価格統制で変動が1/4
+	if = {
+		limit = { check_variable = { econ_system > 12 } check_variable = { econ_system < 18 } }
+		subtract_from_temp_variable = { target = 2 }
+		multiply_temp_variable = { target = 0.25 }
+		add_to_temp_variable = { target = 2 }
+	}
+	# 目標値へ毎月1/4ずつ近づく
+	subtract_from_temp_variable = { target = inflation_rate }
+	multiply_temp_variable = { target = 0.25 }
+	add_to_variable = { inflation_rate = target }
+	clamp_variable = { var = inflation_rate min = -10 max = 200 }
+}
+
+econ_update_fx = {
+	# 輸出 −（輸入×陣営係数）
+	set_temp_variable = { ex = resource_exported@oil }
+	add_to_temp_variable = { ex = resource_exported@steel }
+	add_to_temp_variable = { ex = resource_exported@aluminium }
+	add_to_temp_variable = { ex = resource_exported@rubber }
+	add_to_temp_variable = { ex = resource_exported@tungsten }
+	add_to_temp_variable = { ex = resource_exported@chromium }
+	set_temp_variable = { im = resource_imported@oil }
+	add_to_temp_variable = { im = resource_imported@steel }
+	add_to_temp_variable = { im = resource_imported@aluminium }
+	add_to_temp_variable = { im = resource_imported@rubber }
+	add_to_temp_variable = { im = resource_imported@tungsten }
+	add_to_temp_variable = { im = resource_imported@chromium }
+
+	if = { limit = { tag = USA } set_temp_variable = { im = 0 } }        # ドル発行特権
+	else_if = { limit = { tag = GER } multiply_temp_variable = { im = 0.2 } } # 清算協定
+	else_if = { limit = { tag = JAP } multiply_temp_variable = { ex = 1.25 } } # 第三軸貿易
+
+	subtract_from_temp_variable = { ex = im }
+	multiply_temp_variable = { ex = 0.02 }
+	set_variable = { monthly_fx_balance = ex }
+	add_to_variable = { foreign_reserves = monthly_fx_balance }
+	clamp_variable = { var = foreign_reserves min = 0 }
+}
+
+econ_update_rating = {
+	set_temp_variable = { r = 1 }
+	if = { limit = { check_variable = { debt_to_gdp > 40 } } add_to_temp_variable = { r = 1 } }
+	if = { limit = { check_variable = { debt_to_gdp > 60 } } add_to_temp_variable = { r = 1 } }
+	if = { limit = { check_variable = { debt_to_gdp > 80 } } add_to_temp_variable = { r = 1 } }
+	if = { limit = { check_variable = { debt_to_gdp > 100 } } add_to_temp_variable = { r = 1 } }
+	if = { limit = { check_variable = { debt_to_gdp > 120 } } add_to_temp_variable = { r = 1 } }
+	if = { limit = { check_variable = { debt_to_gdp > 140 } } add_to_temp_variable = { r = 1 } }
+	if = { limit = { check_variable = { debt_to_gdp > 160 } } add_to_temp_variable = { r = 1 } }
+	if = { limit = { check_variable = { debt_to_gdp > 190 } } add_to_temp_variable = { r = 1 } }
+	if = { limit = { check_variable = { debt_to_gdp > 220 } } add_to_temp_variable = { r = 1 } }
+	if = { limit = { check_variable = { deficit_ratio > 5 } } add_to_temp_variable = { r = 1 } }
+	if = { limit = { check_variable = { deficit_ratio > 10 } } add_to_temp_variable = { r = 1 } }
+	if = { limit = { check_variable = { inflation_rate > 10 } } add_to_temp_variable = { r = 1 } }
+	if = { limit = { NOT = { has_stability > 0.3 } } add_to_temp_variable = { r = 1 } }
+	clamp_temp_variable = { var = r max = 10 }
+	# 格付けは1か月に1段階ずつ動く
+	if = { limit = { check_variable = { r > credit_rating } } add_to_variable = { credit_rating = 1 } }
+	else_if = { limit = { check_variable = { r < credit_rating } } add_to_variable = { credit_rating = -1 } }
+}
+
+# 5大警告（0=正常 1=警戒 2=危機）
+econ_update_status = {
+	set_variable = { warn_1 = 0 }
+	set_variable = { warn_2 = 0 }
+	set_variable = { warn_3 = 0 }
+	set_variable = { warn_4 = 0 }
+	set_variable = { warn_5 = 0 }
+	if = { limit = { check_variable = { real_gdp_growth < 0 } } set_variable = { warn_1 = 1 } }
+	if = { limit = { check_variable = { inflation_rate > 8 } } set_variable = { warn_2 = 1 } }
+	if = { limit = { check_variable = { inflation_rate > 15 } } set_variable = { warn_2 = 2 } }
+	if = { limit = { check_variable = { deficit_ratio > 10 } } set_variable = { warn_3 = 2 } }
+	if = { limit = { check_variable = { debt_to_gdp > 120 } } set_variable = { warn_4 = 1 } }
+	if = { limit = { check_variable = { debt_to_gdp > 150 } } set_variable = { warn_4 = 2 } }
+	if = { limit = { check_variable = { hoard_ratio > 15 } } set_variable = { warn_5 = 1 } }
+
+	set_variable = { econ_status = 0 }
+	if = {
+		limit = { OR = {
+			check_variable = { warn_1 > 0 } check_variable = { warn_2 > 0 } check_variable = { warn_3 > 0 }
+			check_variable = { warn_4 > 0 } check_variable = { warn_5 > 0 } } }
+		set_variable = { econ_status = 1 }
+	}
+	if = { limit = { check_variable = { crisis_months > 2 } } set_variable = { econ_status = 2 } }
+}
+
+econ_update_modifier = {
+	# 成長率3%を基準に ±
+	set_variable = { mod_build = real_gdp_growth }
+	subtract_from_variable = { mod_build = 3 }
+	multiply_variable = { mod_build = 0.02 }
+	clamp_variable = { var = mod_build min = -0.2 max = 0.15 }
+	set_variable = { mod_output = mod_build }
+	multiply_variable = { mod_output = 0.5 }
+	set_variable = { mod_consumer = civ_level }
+	multiply_variable = { mod_consumer = -0.01 }
+	add_to_variable = { mod_consumer = 0.05 }
+	set_variable = { mod_stability = civ_level }
+	subtract_from_variable = { mod_stability = 5 }
+	multiply_variable = { mod_stability = 0.01 }
+	if = { limit = { check_variable = { inflation_rate > 10 } } add_to_variable = { mod_stability = -0.05 } }
+	if = { limit = { check_variable = { econ_status = 2 } } add_to_variable = { mod_stability = -0.05 } }
+	set_variable = { mod_org = 0 }
+	if = {
+		limit = { check_variable = { credit_rating = 10 } } # デフォルト
+		set_variable = { mod_org = -0.2 }
+		add_to_variable = { mod_output = -0.2 }
+	}
+	force_update_dynamic_modifier = yes
+}
+
+econ_ai_failsafe = {
+	if = {
+		limit = { check_variable = { deficit_ratio > 8 } }
+		add_to_variable = { tax_level = 1 }
+		add_to_variable = { civ_level = -1 }
+		add_to_variable = { mil_level = -1 }
+		clamp_variable = { var = tax_level max = 10 }
+		clamp_variable = { var = civ_level min = 2 }
+		clamp_variable = { var = mil_level min = 2 }
+	}
+}
+
+# GDPの世界順位（このスコープの国だけ）
+econ_update_rank = {
+	set_variable = { gdp_rank = 1 }
+	every_other_country = {
+		limit = { exists = yes check_variable = { gdp > PREV.gdp } }
+		add_to_variable = { PREV.gdp_rank = 1 }
+	}
+}

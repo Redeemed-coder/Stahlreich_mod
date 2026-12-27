@@ -183,8 +183,16 @@ guiTypes = {
 				size = { x=74 y=24 }
 				quadTextureSprite = "GFX_cyan_border_150"
 				buttonFont = "smartfont_cyan_15"
-				buttonText = "紙幣刷新"
 				pdx_tooltip = "CURRENCY_REFORM_TOOLTIP"
+			}
+			instantTextboxType = {
+				name = "currency_reform_btn_label"
+				position = { x=9 y=239 }
+				font = "smartfont_cyan_15"
+				text = "ECONLBL_CURRENCY_REFORM_BTN"
+				maxWidth = 74
+				maxHeight = 20
+				format = center
 			}
 			buttonType = {
 				name = "print_money_btn"
@@ -192,8 +200,16 @@ guiTypes = {
 				size = { x=74 y=24 }
 				quadTextureSprite = "GFX_cyan_border_150"
 				buttonFont = "smartfont_cyan_15"
-				buttonText = "緊急増刷"
 				pdx_tooltip = "PRINT_MONEY_TOOLTIP"
+			}
+			instantTextboxType = {
+				name = "print_money_btn_label"
+				position = { x=89 y=239 }
+				font = "smartfont_cyan_15"
+				text = "ECONLBL_PRINT_MONEY_BTN"
+				maxWidth = 74
+				maxHeight = 20
+				format = center
 			}
 			buttonType = {
 				name = "emergency_hike_btn"
@@ -201,8 +217,16 @@ guiTypes = {
 				size = { x=74 y=24 }
 				quadTextureSprite = "GFX_cyan_border_150"
 				buttonFont = "smartfont_cyan_15"
-				buttonText = "緊急利上"
 				pdx_tooltip = "EMERGENCY_HIKE_TOOLTIP"
+			}
+			instantTextboxType = {
+				name = "emergency_hike_btn_label"
+				position = { x=169 y=239 }
+				font = "smartfont_cyan_15"
+				text = "ECONLBL_EMERGENCY_HIKE_BTN"
+				maxWidth = 74
+				maxHeight = 20
+				format = center
 			}
 
 
@@ -243,7 +267,7 @@ guiTypes = {
 				name = "nominal_growth_val"
 				position = { x=386 y=215 }
 				font = "smartfont_cyan_15"
-				text = "+[?nominal_gdp_growth|.2]%"
+				text = "[?nominal_gdp_growth|+=2]%"
 				maxWidth = 108
 				format = right
 			}
@@ -260,7 +284,7 @@ guiTypes = {
 				name = "real_growth_sub_val"
 				position = { x=386 y=230 }
 				font = "smartfont_cyan_15"
-				text = "+[?real_gdp_growth|.2]%"
+				text = "[?real_gdp_growth|+=2]%"
 				maxWidth = 108
 				format = right
 			}
@@ -564,8 +588,16 @@ guiTypes = {
 				size = { x=24 y=24 }
 				quadTextureSprite = "GFX_cyan_border_150"
 				buttonFont = "smartfont_cyan_15"
-				buttonText = "<"
 				pdx_tooltip = "TAX_RATE_DOWN_TOOLTIP"
+			}
+			instantTextboxType = {
+				name = "tax_rate_down_btn_label"
+				position = { x=175 y=276 }
+				font = "smartfont_cyan_15"
+				text = "ECONLBL_TAX_RATE_DOWN_BTN"
+				maxWidth = 24
+				maxHeight = 20
+				format = center
 			}
 			buttonType = {
 				name = "tax_rate_bar_frame"
@@ -585,8 +617,16 @@ guiTypes = {
 				size = { x=24 y=24 }
 				quadTextureSprite = "GFX_cyan_border_150"
 				buttonFont = "smartfont_cyan_15"
-				buttonText = ">"
 				pdx_tooltip = "TAX_RATE_UP_TOOLTIP"
+			}
+			instantTextboxType = {
+				name = "tax_rate_up_btn_label"
+				position = { x=386 y=276 }
+				font = "smartfont_cyan_15"
+				text = "ECONLBL_TAX_RATE_UP_BTN"
+				maxWidth = 24
+				maxHeight = 20
+				format = center
 			}
 
 			# 2. 軍事予算水準
@@ -604,8 +644,16 @@ guiTypes = {
 				size = { x=24 y=24 }
 				quadTextureSprite = "GFX_cyan_border_150"
 				buttonFont = "smartfont_cyan_15"
-				buttonText = "<"
 				pdx_tooltip = "MIL_BUDGET_DOWN_TOOLTIP"
+			}
+			instantTextboxType = {
+				name = "mil_budget_down_btn_label"
+				position = { x=175 y=312 }
+				font = "smartfont_cyan_15"
+				text = "ECONLBL_MIL_BUDGET_DOWN_BTN"
+				maxWidth = 24
+				maxHeight = 20
+				format = center
 			}
 			buttonType = {
 				name = "mil_budget_bar_frame"
@@ -625,8 +673,16 @@ guiTypes = {
 				size = { x=24 y=24 }
 				quadTextureSprite = "GFX_cyan_border_150"
 				buttonFont = "smartfont_cyan_15"
-				buttonText = ">"
 				pdx_tooltip = "MIL_BUDGET_UP_TOOLTIP"
+			}
+			instantTextboxType = {
+				name = "mil_budget_up_btn_label"
+				position = { x=386 y=312 }
+				font = "smartfont_cyan_15"
+				text = "ECONLBL_MIL_BUDGET_UP_BTN"
+				maxWidth = 24
+				maxHeight = 20
+				format = center
 			}
 
 			# 3. 民生・福祉支出
@@ -644,8 +700,16 @@ guiTypes = {
 				size = { x=24 y=24 }
 				quadTextureSprite = "GFX_cyan_border_150"
 				buttonFont = "smartfont_cyan_15"
-				buttonText = "<"
 				pdx_tooltip = "CIV_BUDGET_DOWN_TOOLTIP"
+			}
+			instantTextboxType = {
+				name = "civ_budget_down_btn_label"
+				position = { x=175 y=348 }
+				font = "smartfont_cyan_15"
+				text = "ECONLBL_CIV_BUDGET_DOWN_BTN"
+				maxWidth = 24
+				maxHeight = 20
+				format = center
 			}
 			buttonType = {
 				name = "civ_budget_bar_frame"
@@ -665,8 +729,16 @@ guiTypes = {
 				size = { x=24 y=24 }
 				quadTextureSprite = "GFX_cyan_border_150"
 				buttonFont = "smartfont_cyan_15"
-				buttonText = ">"
 				pdx_tooltip = "CIV_BUDGET_UP_TOOLTIP"
+			}
+			instantTextboxType = {
+				name = "civ_budget_up_btn_label"
+				position = { x=386 y=348 }
+				font = "smartfont_cyan_15"
+				text = "ECONLBL_CIV_BUDGET_UP_BTN"
+				maxWidth = 24
+				maxHeight = 20
+				format = center
 			}
 
 			# 4. 公共事業投資
@@ -684,8 +756,16 @@ guiTypes = {
 				size = { x=24 y=24 }
 				quadTextureSprite = "GFX_cyan_border_150"
 				buttonFont = "smartfont_cyan_15"
-				buttonText = "<"
 				pdx_tooltip = "INFRA_BUDGET_DOWN_TOOLTIP"
+			}
+			instantTextboxType = {
+				name = "infra_budget_down_btn_label"
+				position = { x=175 y=384 }
+				font = "smartfont_cyan_15"
+				text = "ECONLBL_INFRA_BUDGET_DOWN_BTN"
+				maxWidth = 24
+				maxHeight = 20
+				format = center
 			}
 			buttonType = {
 				name = "infra_budget_bar_frame"
@@ -705,17 +785,16 @@ guiTypes = {
 				size = { x=24 y=24 }
 				quadTextureSprite = "GFX_cyan_border_150"
 				buttonFont = "smartfont_cyan_15"
-				buttonText = ">"
 				pdx_tooltip = "INFRA_BUDGET_UP_TOOLTIP"
 			}
-			buttonType = {
-				name = "infra_budget_up_btn"
-				position = { x=386 y=380 }
-				size = { x=24 y=24 }
-				quadTextureSprite = "GFX_cyan_border_150"
-				buttonFont = "smartfont_cyan_15"
-				buttonText = ">"
-				pdx_tooltip = "INFRA_BUDGET_UP_TOOLTIP"
+			instantTextboxType = {
+				name = "infra_budget_up_btn_label"
+				position = { x=386 y=384 }
+				font = "smartfont_cyan_15"
+				text = "ECONLBL_INFRA_BUDGET_UP_BTN"
+				maxWidth = 24
+				maxHeight = 20
+				format = center
 			}
 
 
@@ -737,8 +816,16 @@ guiTypes = {
 				size = { x=190 y=30 }
 				quadTextureSprite = "GFX_cyan_border_150"
 				buttonFont = "smartfont_cyan_15"
-				buttonText = "国債繰り上げ返済"
 				pdx_tooltip = "DEBT_REPAYMENT_TOOLTIP"
+			}
+			instantTextboxType = {
+				name = "debt_repayment_btn_label"
+				position = { x=16 y=463 }
+				font = "smartfont_cyan_15"
+				text = "ECONLBL_DEBT_REPAYMENT_BTN"
+				maxWidth = 190
+				maxHeight = 20
+				format = center
 			}
 			buttonType = {
 				name = "emergency_tax_btn"
@@ -746,8 +833,16 @@ guiTypes = {
 				size = { x=190 y=30 }
 				quadTextureSprite = "GFX_cyan_border_150"
 				buttonFont = "smartfont_cyan_15"
-				buttonText = "戦時特別増税"
 				pdx_tooltip = "EMERGENCY_TAX_TOOLTIP"
+			}
+			instantTextboxType = {
+				name = "emergency_tax_btn_label"
+				position = { x=218 y=463 }
+				font = "smartfont_cyan_15"
+				text = "ECONLBL_EMERGENCY_TAX_BTN"
+				maxWidth = 190
+				maxHeight = 20
+				format = center
 			}
 			buttonType = {
 				name = "stimulus_package_btn"
@@ -755,8 +850,16 @@ guiTypes = {
 				size = { x=190 y=30 }
 				quadTextureSprite = "GFX_cyan_border_150"
 				buttonFont = "smartfont_cyan_15"
-				buttonText = "大型景気刺激策"
 				pdx_tooltip = "STIMULUS_PACKAGE_TOOLTIP"
+			}
+			instantTextboxType = {
+				name = "stimulus_package_btn_label"
+				position = { x=16 y=501 }
+				font = "smartfont_cyan_15"
+				text = "ECONLBL_STIMULUS_PACKAGE_BTN"
+				maxWidth = 190
+				maxHeight = 20
+				format = center
 			}
 			buttonType = {
 				name = "austerity_cut_btn"
@@ -764,9 +867,17 @@ guiTypes = {
 				size = { x=190 y=30 }
 				quadTextureSprite = "GFX_cyan_border_150"
 				buttonFont = "smartfont_cyan_15"
-				buttonText = "行政支出の緊急削減"
 				pdx_tooltip = "AUSTERITY_CUT_TOOLTIP"
 				}
+			}
+			instantTextboxType = {
+				name = "austerity_cut_btn_label"
+				position = { x=240 y=946 }
+				font = "smartfont_cyan_15"
+				text = "ECONLBL_AUSTERITY_CUT_BTN"
+				maxWidth = 190
+				maxHeight = 20
+				format = center
 			}
 
 
@@ -818,8 +929,16 @@ guiTypes = {
 				size = { x=34 y=34 }
 				quadTextureSprite = "GFX_cyan_border_150"
 				buttonFont = "smartfont_cyan_24"
-				buttonText = "-"
 				pdx_tooltip = "INVEST_AMOUNT_DOWN_TOOLTIP"
+			}
+			instantTextboxType = {
+				name = "invest_amount_down_btn_label"
+				position = { x=28 y=79 }
+				font = "smartfont_cyan_24"
+				text = "ECONLBL_INVEST_AMOUNT_DOWN_BTN"
+				maxWidth = 34
+				maxHeight = 28
+				format = center
 			}
 
 			buttonType = {
@@ -844,8 +963,16 @@ guiTypes = {
 				size = { x=34 y=34 }
 				quadTextureSprite = "GFX_cyan_border_150"
 				buttonFont = "smartfont_cyan_24"
-				buttonText = "+"
 				pdx_tooltip = "INVEST_AMOUNT_UP_TOOLTIP"
+			}
+			instantTextboxType = {
+				name = "invest_amount_up_btn_label"
+				position = { x=263 y=79 }
+				font = "smartfont_cyan_24"
+				text = "ECONLBL_INVEST_AMOUNT_UP_BTN"
+				maxWidth = 34
+				maxHeight = 28
+				format = center
 			}
 
 			# 下段上列：債務返済ボタン / 国内投資ボタン
@@ -855,8 +982,16 @@ guiTypes = {
 				size = { x=144 y=48 }
 				quadTextureSprite = "GFX_cyan_border_150"
 				buttonFont = "smartfont_cyan_15"
-				buttonText = "国債の繰り上げ返済"
 				pdx_tooltip = "FX_DEBT_REPAY_TOOLTIP"
+			}
+			instantTextboxType = {
+				name = "fx_debt_repay_btn_label"
+				position = { x=14 y=138 }
+				font = "smartfont_cyan_15"
+				text = "ECONLBL_FX_DEBT_REPAY_BTN"
+				maxWidth = 144
+				maxHeight = 20
+				format = center
 			}
 			buttonType = {
 				name = "fx_domestic_invest_btn"
@@ -864,8 +999,16 @@ guiTypes = {
 				size = { x=144 y=48 }
 				quadTextureSprite = "GFX_cyan_border_150"
 				buttonFont = "smartfont_cyan_15"
-				buttonText = "国内産業・公共投資"
 				pdx_tooltip = "FX_DOMESTIC_INVEST_TOOLTIP"
+			}
+			instantTextboxType = {
+				name = "fx_domestic_invest_btn_label"
+				position = { x=167 y=138 }
+				font = "smartfont_cyan_15"
+				text = "ECONLBL_FX_DOMESTIC_INVEST_BTN"
+				maxWidth = 144
+				maxHeight = 20
+				format = center
 			}
 
 			# 下段下列：特別戦時税（または外貨防衛） / 自動投資トグル
@@ -875,8 +1018,16 @@ guiTypes = {
 				size = { x=144 y=48 }
 				quadTextureSprite = "GFX_cyan_border_150"
 				buttonFont = "smartfont_cyan_15"
-				buttonText = "特別戦時税の徴収"
 				pdx_tooltip = "FX_WARTIME_TAX_TOOLTIP"
+			}
+			instantTextboxType = {
+				name = "fx_wartime_tax_btn_label"
+				position = { x=14 y=196 }
+				font = "smartfont_cyan_15"
+				text = "ECONLBL_FX_WARTIME_TAX_BTN"
+				maxWidth = 144
+				maxHeight = 20
+				format = center
 			}
 
 			# 自動返済・投資チェックボックス風ボタン
@@ -1132,8 +1283,10 @@ guiTypes = {
 				position = { x=12 y=6 }
 				font = "smartfont_cyan_24"
 				text = "[THIS.GetNameDef]"
-				maxWidth = 220
+			    maxWidth = 230
+			    maxHeight = 20
 				format = left
+				fixedsize = yes
 			}
 
 			instantTextboxType = {

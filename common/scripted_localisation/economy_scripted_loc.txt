@@ -1,91 +1,281 @@
-# ==========================================================
-# 1. 信用格付け（アイコン下の日本語ラベル）
-# ==========================================================
 defined_text = {
 	name = GetCreditRatingLabel
-	text = {
-		trigger = { check_variable = { econ_system = 21 } }
-		localization_key = ECON_NA # 「経済無し」の時は格付けも N/A
-	}
-	text = {
-		trigger = { check_variable = { credit_rating = 1 } }
-		localization_key = ECON_RATING_LABEL_1
-	}
-	text = {
-		trigger = {
-			check_variable = { credit_rating > 1 }
-			check_variable = { credit_rating < 4 }
-		}
-		localization_key = ECON_RATING_LABEL_2
-	}
-	text = {
-		trigger = {
-			check_variable = { credit_rating > 3 }
-			check_variable = { credit_rating < 7 }
-		}
-		localization_key = ECON_RATING_LABEL_3
-	}
-	text = {
-		trigger = {
-			check_variable = { credit_rating > 6 }
-			check_variable = { credit_rating < 10 }
-		}
-		localization_key = ECON_RATING_LABEL_4
-	}
-	text = {
-		trigger = { check_variable = { credit_rating = 10 } }
-		localization_key = ECON_RATING_LABEL_5
-	}
-	text = {
-		localization_key = ECON_RATING_LABEL_1
-	}
+	text = { trigger = { check_variable = { econ_system = 21 } } localization_key = ECON_NA }
+	text = { trigger = { check_variable = { credit_rating = 1 } } localization_key = ECON_RATING_AAA }
+	text = { trigger = { check_variable = { credit_rating = 2 } } localization_key = ECON_RATING_AA }
+	text = { trigger = { check_variable = { credit_rating = 3 } } localization_key = ECON_RATING_A }
+	text = { trigger = { check_variable = { credit_rating = 4 } } localization_key = ECON_RATING_BBB }
+	text = { trigger = { check_variable = { credit_rating = 5 } } localization_key = ECON_RATING_BB }
+	text = { trigger = { check_variable = { credit_rating = 6 } } localization_key = ECON_RATING_B }
+	text = { trigger = { check_variable = { credit_rating = 7 } } localization_key = ECON_RATING_CCC }
+	text = { trigger = { check_variable = { credit_rating = 8 } } localization_key = ECON_RATING_CC }
+	text = { trigger = { check_variable = { credit_rating = 9 } } localization_key = ECON_RATING_C }
+	text = { trigger = { check_variable = { credit_rating = 10 } } localization_key = ECON_RATING_D }
+	text = { localization_key = ECON_RATING_BBB }
 }
 
-# ==========================================================
-# 2. 全21種の経済体制表示（GetEconSystemName）
-# ==========================================================
 defined_text = {
 	name = GetEconSystemName
-	# 統制型経済 (1-4)
-	text = { trigger = { check_variable = { econ_system = 1 } } localization_key = ECON_SYS_1 }
-	text = { trigger = { check_variable = { econ_system = 2 } } localization_key = ECON_SYS_2 }
-	text = { trigger = { check_variable = { econ_system = 3 } } localization_key = ECON_SYS_3 }
-	text = { trigger = { check_variable = { econ_system = 4 } } localization_key = ECON_SYS_4 }
-	# 市場経済 (5-12)
-	text = { trigger = { check_variable = { econ_system = 5 } } localization_key = ECON_SYS_5 }
-	text = { trigger = { check_variable = { econ_system = 6 } } localization_key = ECON_SYS_6 }
-	text = { trigger = { check_variable = { econ_system = 7 } } localization_key = ECON_SYS_7 }
-	text = { trigger = { check_variable = { econ_system = 8 } } localization_key = ECON_SYS_8 }
-	text = { trigger = { check_variable = { econ_system = 9 } } localization_key = ECON_SYS_9 }
-	text = { trigger = { check_variable = { econ_system = 10 } } localization_key = ECON_SYS_10 }
-	text = { trigger = { check_variable = { econ_system = 11 } } localization_key = ECON_SYS_11 }
-	text = { trigger = { check_variable = { econ_system = 12 } } localization_key = ECON_SYS_12 }
-	# 計画経済 (13-17)
-	text = { trigger = { check_variable = { econ_system = 13 } } localization_key = ECON_SYS_13 }
-	text = { trigger = { check_variable = { econ_system = 14 } } localization_key = ECON_SYS_14 }
-	text = { trigger = { check_variable = { econ_system = 15 } } localization_key = ECON_SYS_15 }
-	text = { trigger = { check_variable = { econ_system = 16 } } localization_key = ECON_SYS_16 }
-	text = { trigger = { check_variable = { econ_system = 17 } } localization_key = ECON_SYS_17 }
-	# その他 (18-21)
-	text = { trigger = { check_variable = { econ_system = 18 } } localization_key = ECON_SYS_18 }
-	text = { trigger = { check_variable = { econ_system = 19 } } localization_key = ECON_SYS_19 }
-	text = { trigger = { check_variable = { econ_system = 20 } } localization_key = ECON_SYS_20 }
-	text = { trigger = { check_variable = { econ_system = 21 } } localization_key = ECON_SYS_21 }
-	# 未設定時のデフォルト（混合経済）
-	text = { localization_key = ECON_SYS_7 }
+	text = { trigger = { check_variable = { econ_system = 1 } } localization_key = ECON_SYS_DIRIGISME }
+	text = { trigger = { check_variable = { econ_system = 2 } } localization_key = ECON_SYS_STATE_CAPITALISM }
+	text = { trigger = { check_variable = { econ_system = 3 } } localization_key = ECON_SYS_CORPORATISM }
+	text = { trigger = { check_variable = { econ_system = 4 } } localization_key = ECON_SYS_GELENKTE_WIRTSCHAFT }
+	text = { trigger = { check_variable = { econ_system = 5 } } localization_key = ECON_SYS_FREE_MARKET }
+	text = { trigger = { check_variable = { econ_system = 6 } } localization_key = ECON_SYS_SOCIAL_MARKET }
+	text = { trigger = { check_variable = { econ_system = 7 } } localization_key = ECON_SYS_MIXED_ECONOMY }
+	text = { trigger = { check_variable = { econ_system = 8 } } localization_key = ECON_SYS_AGRARIANISM }
+	text = { trigger = { check_variable = { econ_system = 9 } } localization_key = ECON_SYS_MARKET_SOCIALISM }
+	text = { trigger = { check_variable = { econ_system = 10 } } localization_key = ECON_SYS_KHOZRASCHYOT }
+	text = { trigger = { check_variable = { econ_system = 11 } } localization_key = ECON_SYS_DEMOCRATIC_ECON }
+	text = { trigger = { check_variable = { econ_system = 12 } } localization_key = ECON_SYS_OLIGARCHY }
+	text = { trigger = { check_variable = { econ_system = 13 } } localization_key = ECON_SYS_SOCIALIST_PLANNED }
+	text = { trigger = { check_variable = { econ_system = 14 } } localization_key = ECON_SYS_WORKERS_SELF_MGMT }
+	text = { trigger = { check_variable = { econ_system = 15 } } localization_key = ECON_SYS_ANARCHO_COMMUNISM }
+	text = { trigger = { check_variable = { econ_system = 16 } } localization_key = ECON_SYS_WAR_COMMUNISM }
+	text = { trigger = { check_variable = { econ_system = 17 } } localization_key = ECON_SYS_MILITARY_COMMAND }
+	text = { trigger = { check_variable = { econ_system = 18 } } localization_key = ECON_SYS_AUTARKY }
+	text = { trigger = { check_variable = { econ_system = 19 } } localization_key = ECON_SYS_PLUNDER }
+	text = { trigger = { check_variable = { econ_system = 20 } } localization_key = ECON_SYS_BARTER }
+	text = { trigger = { check_variable = { econ_system = 21 } } localization_key = ECON_SYS_NO_ECONOMY }
+	text = { localization_key = ECON_SYS_MIXED_ECONOMY }
 }
 
-# ==========================================================
-# 3. 経済圏表示（GetEconSphereName）
-# ==========================================================
 defined_text = {
 	name = GetEconSphereName
 	text = { trigger = { check_variable = { econ_system = 21 } } localization_key = ECON_NA }
-	text = { trigger = { check_variable = { econ_sphere = 1 } } localization_key = ECON_SPHERE_1 }
-	text = { trigger = { check_variable = { econ_sphere = 2 } } localization_key = ECON_SPHERE_2 }
-	text = { trigger = { check_variable = { econ_sphere = 3 } } localization_key = ECON_SPHERE_3 }
-	text = { trigger = { check_variable = { econ_sphere = 4 } } localization_key = ECON_SPHERE_4 }
-	text = { trigger = { check_variable = { econ_sphere = 5 } } localization_key = ECON_SPHERE_5 }
-	text = { trigger = { check_variable = { econ_sphere = 6 } } localization_key = ECON_SPHERE_6 }
-	text = { localization_key = ECON_SPHERE_0 }
+	text = { trigger = { check_variable = { econ_sphere = 1 } } localization_key = ECON_SPHERE_USA }
+	text = { trigger = { check_variable = { econ_sphere = 2 } } localization_key = ECON_SPHERE_GER }
+	text = { trigger = { check_variable = { econ_sphere = 3 } } localization_key = ECON_SPHERE_MED }
+	text = { trigger = { check_variable = { econ_sphere = 4 } } localization_key = ECON_SPHERE_SOV }
+	text = { trigger = { check_variable = { econ_sphere = 5 } } localization_key = ECON_SPHERE_JAP }
+	text = { trigger = { check_variable = { econ_sphere = 6 } } localization_key = ECON_SPHERE_CHI }
+	text = { localization_key = ECON_SPHERE_NONE }
 }
+
+defined_text = {
+	name = GetEconWarn1
+	text = { trigger = { check_variable = { warn_1 = 2 } } localization_key = ECON_STATE_CRISIS }
+	text = { trigger = { check_variable = { warn_1 = 1 } } localization_key = ECON_STATE_CAUTION }
+	text = { localization_key = ECON_STATE_NORMAL }
+}
+
+defined_text = {
+	name = GetEconWarn2
+	text = { trigger = { check_variable = { warn_2 = 2 } } localization_key = ECON_STATE_CRISIS }
+	text = { trigger = { check_variable = { warn_2 = 1 } } localization_key = ECON_STATE_CAUTION }
+	text = { localization_key = ECON_STATE_NORMAL }
+}
+
+defined_text = {
+	name = GetEconWarn3
+	text = { trigger = { check_variable = { warn_3 = 2 } } localization_key = ECON_STATE_CRISIS }
+	text = { trigger = { check_variable = { warn_3 = 1 } } localization_key = ECON_STATE_CAUTION }
+	text = { localization_key = ECON_STATE_NORMAL }
+}
+
+defined_text = {
+	name = GetEconWarn4
+	text = { trigger = { check_variable = { warn_4 = 2 } } localization_key = ECON_STATE_CRISIS }
+	text = { trigger = { check_variable = { warn_4 = 1 } } localization_key = ECON_STATE_CAUTION }
+	text = { localization_key = ECON_STATE_NORMAL }
+}
+
+defined_text = {
+	name = GetEconWarn5
+	text = { trigger = { check_variable = { warn_5 = 2 } } localization_key = ECON_STATE_CRISIS }
+	text = { trigger = { check_variable = { warn_5 = 1 } } localization_key = ECON_STATE_CAUTION }
+	text = { localization_key = ECON_STATE_NORMAL }
+}
+
+defined_text = {
+	name = GetEconOverall
+	text = { trigger = { check_variable = { econ_status = 2 } } localization_key = ECON_OVERALL_CRISIS }
+	text = { trigger = { check_variable = { econ_status = 1 } } localization_key = ECON_STATE_CAUTION }
+	text = { localization_key = ECON_OVERALL_STABLE }
+}
+
+defined_text = {
+	name = GetEconAutoInvest
+	text = { trigger = { has_country_flag = econ_auto_invest } localization_key = ECON_AUTO_ON }
+	text = { localization_key = ECON_AUTO_OFF }
+}
+
+defined_text = {
+	name = GetEconSystemDesc
+	text = { trigger = { check_variable = { econ_system = 1 } } localization_key = ECON_SYSDESC_DIRIGISME }
+	text = { trigger = { check_variable = { econ_system = 2 } } localization_key = ECON_SYSDESC_STATE_CAPITALISM }
+	text = { trigger = { check_variable = { econ_system = 3 } } localization_key = ECON_SYSDESC_CORPORATISM }
+	text = { trigger = { check_variable = { econ_system = 4 } } localization_key = ECON_SYSDESC_GELENKTE_WIRTSCHAFT }
+	text = { trigger = { check_variable = { econ_system = 5 } } localization_key = ECON_SYSDESC_FREE_MARKET }
+	text = { trigger = { check_variable = { econ_system = 6 } } localization_key = ECON_SYSDESC_SOCIAL_MARKET }
+	text = { trigger = { check_variable = { econ_system = 7 } } localization_key = ECON_SYSDESC_MIXED_ECONOMY }
+	text = { trigger = { check_variable = { econ_system = 8 } } localization_key = ECON_SYSDESC_AGRARIANISM }
+	text = { trigger = { check_variable = { econ_system = 9 } } localization_key = ECON_SYSDESC_MARKET_SOCIALISM }
+	text = { trigger = { check_variable = { econ_system = 10 } } localization_key = ECON_SYSDESC_KHOZRASCHYOT }
+	text = { trigger = { check_variable = { econ_system = 11 } } localization_key = ECON_SYSDESC_DEMOCRATIC_ECON }
+	text = { trigger = { check_variable = { econ_system = 12 } } localization_key = ECON_SYSDESC_OLIGARCHY }
+	text = { trigger = { check_variable = { econ_system = 13 } } localization_key = ECON_SYSDESC_SOCIALIST_PLANNED }
+	text = { trigger = { check_variable = { econ_system = 14 } } localization_key = ECON_SYSDESC_WORKERS_SELF_MGMT }
+	text = { trigger = { check_variable = { econ_system = 15 } } localization_key = ECON_SYSDESC_ANARCHO_COMMUNISM }
+	text = { trigger = { check_variable = { econ_system = 16 } } localization_key = ECON_SYSDESC_WAR_COMMUNISM }
+	text = { trigger = { check_variable = { econ_system = 17 } } localization_key = ECON_SYSDESC_MILITARY_COMMAND }
+	text = { trigger = { check_variable = { econ_system = 18 } } localization_key = ECON_SYSDESC_AUTARKY }
+	text = { trigger = { check_variable = { econ_system = 19 } } localization_key = ECON_SYSDESC_PLUNDER }
+	text = { trigger = { check_variable = { econ_system = 20 } } localization_key = ECON_SYSDESC_BARTER }
+	text = { trigger = { check_variable = { econ_system = 21 } } localization_key = ECON_SYSDESC_NO_ECONOMY }
+	text = { localization_key = ECON_SYSDESC_MIXED_ECONOMY }
+}
+
+defined_text = {
+	name = GetCreditRatingDesc
+	text = { trigger = { check_variable = { econ_system = 21 } } localization_key = ECON_RATDESC_NA }
+	text = { trigger = { check_variable = { credit_rating = 1 } } localization_key = ECON_RATDESC_AAA }
+	text = { trigger = { check_variable = { credit_rating = 2 } } localization_key = ECON_RATDESC_AA }
+	text = { trigger = { check_variable = { credit_rating = 3 } } localization_key = ECON_RATDESC_A }
+	text = { trigger = { check_variable = { credit_rating = 4 } } localization_key = ECON_RATDESC_BBB }
+	text = { trigger = { check_variable = { credit_rating = 5 } } localization_key = ECON_RATDESC_BB }
+	text = { trigger = { check_variable = { credit_rating = 6 } } localization_key = ECON_RATDESC_B }
+	text = { trigger = { check_variable = { credit_rating = 7 } } localization_key = ECON_RATDESC_CCC }
+	text = { trigger = { check_variable = { credit_rating = 8 } } localization_key = ECON_RATDESC_CC }
+	text = { trigger = { check_variable = { credit_rating = 9 } } localization_key = ECON_RATDESC_C }
+	text = { trigger = { check_variable = { credit_rating = 10 } } localization_key = ECON_RATDESC_D }
+	text = { localization_key = ECON_RATDESC_BBB }
+}
+
+defined_text = {
+	name = GetEconSphereDesc
+	text = { trigger = { check_variable = { econ_sphere = 1 } } localization_key = ECON_SPHDESC_USA }
+	text = { trigger = { check_variable = { econ_sphere = 2 } } localization_key = ECON_SPHDESC_GER }
+	text = { trigger = { check_variable = { econ_sphere = 3 } } localization_key = ECON_SPHDESC_MED }
+	text = { trigger = { check_variable = { econ_sphere = 4 } } localization_key = ECON_SPHDESC_SOV }
+	text = { trigger = { check_variable = { econ_sphere = 5 } } localization_key = ECON_SPHDESC_JAP }
+	text = { trigger = { check_variable = { econ_sphere = 6 } } localization_key = ECON_SPHDESC_CHI }
+	text = { localization_key = ECON_SPHDESC_NONE }
+}
+
+defined_text = {
+	name = GetEconGrowthHeader
+	text = { trigger = { check_variable = { real_gdp_growth < 0 } } localization_key = ECON_GROWTH_HEAD_NEG }
+	text = { localization_key = ECON_GROWTH_HEAD_POS }
+}
+
+defined_text = {
+	name = GetLbl_tax_rate_up_btn
+	text = { trigger = { check_variable = { tax_level < 10 } } localization_key = ECONLBL_TAX_RATE_UP_BTN_ON }
+	text = { localization_key = ECONLBL_TAX_RATE_UP_BTN_OFF }
+}
+
+defined_text = {
+	name = GetLbl_tax_rate_down_btn
+	text = { trigger = { check_variable = { tax_level > 0 } } localization_key = ECONLBL_TAX_RATE_DOWN_BTN_ON }
+	text = { localization_key = ECONLBL_TAX_RATE_DOWN_BTN_OFF }
+}
+
+defined_text = {
+	name = GetLbl_mil_budget_up_btn
+	text = { trigger = { check_variable = { mil_level < 10 } } localization_key = ECONLBL_MIL_BUDGET_UP_BTN_ON }
+	text = { localization_key = ECONLBL_MIL_BUDGET_UP_BTN_OFF }
+}
+
+defined_text = {
+	name = GetLbl_mil_budget_down_btn
+	text = { trigger = { check_variable = { mil_level > 0 } } localization_key = ECONLBL_MIL_BUDGET_DOWN_BTN_ON }
+	text = { localization_key = ECONLBL_MIL_BUDGET_DOWN_BTN_OFF }
+}
+
+defined_text = {
+	name = GetLbl_civ_budget_up_btn
+	text = { trigger = { check_variable = { civ_level < 10 } } localization_key = ECONLBL_CIV_BUDGET_UP_BTN_ON }
+	text = { localization_key = ECONLBL_CIV_BUDGET_UP_BTN_OFF }
+}
+
+defined_text = {
+	name = GetLbl_civ_budget_down_btn
+	text = { trigger = { check_variable = { civ_level > 0 } } localization_key = ECONLBL_CIV_BUDGET_DOWN_BTN_ON }
+	text = { localization_key = ECONLBL_CIV_BUDGET_DOWN_BTN_OFF }
+}
+
+defined_text = {
+	name = GetLbl_infra_budget_up_btn
+	text = { trigger = { check_variable = { infra_level < 10 } } localization_key = ECONLBL_INFRA_BUDGET_UP_BTN_ON }
+	text = { localization_key = ECONLBL_INFRA_BUDGET_UP_BTN_OFF }
+}
+
+defined_text = {
+	name = GetLbl_infra_budget_down_btn
+	text = { trigger = { check_variable = { infra_level > 0 } } localization_key = ECONLBL_INFRA_BUDGET_DOWN_BTN_ON }
+	text = { localization_key = ECONLBL_INFRA_BUDGET_DOWN_BTN_OFF }
+}
+
+defined_text = {
+	name = GetLbl_currency_reform_btn
+	text = { trigger = { NOT = { has_country_flag = econ_cd_reform } has_political_power > 99 check_variable = { inflation_rate > 8 } } localization_key = ECONLBL_CURRENCY_REFORM_BTN_ON }
+	text = { localization_key = ECONLBL_CURRENCY_REFORM_BTN_OFF }
+}
+
+defined_text = {
+	name = GetLbl_print_money_btn
+	text = { trigger = { NOT = { has_country_flag = econ_cd_print } has_political_power > 24 } localization_key = ECONLBL_PRINT_MONEY_BTN_ON }
+	text = { localization_key = ECONLBL_PRINT_MONEY_BTN_OFF }
+}
+
+defined_text = {
+	name = GetLbl_emergency_hike_btn
+	text = { trigger = { NOT = { has_country_flag = econ_cd_hike } has_political_power > 24 check_variable = { policy_interest_rate < 15 } } localization_key = ECONLBL_EMERGENCY_HIKE_BTN_ON }
+	text = { localization_key = ECONLBL_EMERGENCY_HIKE_BTN_OFF }
+}
+
+defined_text = {
+	name = GetLbl_debt_repayment_btn
+	text = { trigger = { check_variable = { treasury > 0 } check_variable = { national_debt > 0 } } localization_key = ECONLBL_DEBT_REPAYMENT_BTN_ON }
+	text = { localization_key = ECONLBL_DEBT_REPAYMENT_BTN_OFF }
+}
+
+defined_text = {
+	name = GetLbl_emergency_tax_btn
+	text = { trigger = { NOT = { has_country_flag = econ_cd_wartax } has_political_power > 49 has_war = yes } localization_key = ECONLBL_EMERGENCY_TAX_BTN_ON }
+	text = { localization_key = ECONLBL_EMERGENCY_TAX_BTN_OFF }
+}
+
+defined_text = {
+	name = GetLbl_fx_wartime_tax_btn
+	text = { trigger = { NOT = { has_country_flag = econ_cd_wartax } has_political_power > 49 has_war = yes } localization_key = ECONLBL_FX_WARTIME_TAX_BTN_ON }
+	text = { localization_key = ECONLBL_FX_WARTIME_TAX_BTN_OFF }
+}
+
+defined_text = {
+	name = GetLbl_stimulus_package_btn
+	text = { trigger = { NOT = { has_country_flag = econ_cd_stimulus } has_political_power > 49 } localization_key = ECONLBL_STIMULUS_PACKAGE_BTN_ON }
+	text = { localization_key = ECONLBL_STIMULUS_PACKAGE_BTN_OFF }
+}
+
+defined_text = {
+	name = GetLbl_austerity_cut_btn
+	text = { trigger = { NOT = { has_country_flag = econ_cd_austerity } has_political_power > 24 } localization_key = ECONLBL_AUSTERITY_CUT_BTN_ON }
+	text = { localization_key = ECONLBL_AUSTERITY_CUT_BTN_OFF }
+}
+
+defined_text = {
+	name = GetLbl_invest_amount_up_btn
+	text = { trigger = { check_variable = { fx_invest_amount < 100 } } localization_key = ECONLBL_INVEST_AMOUNT_UP_BTN_ON }
+	text = { localization_key = ECONLBL_INVEST_AMOUNT_UP_BTN_OFF }
+}
+
+defined_text = {
+	name = GetLbl_invest_amount_down_btn
+	text = { trigger = { check_variable = { fx_invest_amount > 5 } } localization_key = ECONLBL_INVEST_AMOUNT_DOWN_BTN_ON }
+	text = { localization_key = ECONLBL_INVEST_AMOUNT_DOWN_BTN_OFF }
+}
+
+defined_text = {
+	name = GetLbl_fx_debt_repay_btn
+	text = { trigger = { set_temp_variable = { need = fx_invest_amount } NOT = { check_variable = { foreign_reserves < need } } check_variable = { national_debt > 0 } } localization_key = ECONLBL_FX_DEBT_REPAY_BTN_ON }
+	text = { localization_key = ECONLBL_FX_DEBT_REPAY_BTN_OFF }
+}
+
+defined_text = {
+	name = GetLbl_fx_domestic_invest_btn
+	text = { trigger = { set_temp_variable = { need = fx_invest_amount } NOT = { check_variable = { foreign_reserves < need } } } localization_key = ECONLBL_FX_DOMESTIC_INVEST_BTN_ON }
+	text = { localization_key = ECONLBL_FX_DOMESTIC_INVEST_BTN_OFF }
+}
+

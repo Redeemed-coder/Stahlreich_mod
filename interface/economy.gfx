@@ -50,14 +50,11 @@ spriteTypes = {
 	}
 
 	# 予算調整バー（横長プログレスバー：シアン発光）
-progressbartype = {
-    name = "GFX_budget_slider_bar"
-    textureFile1 = "gfx/interface/economy/bar_full.dds"
-    textureFile2 = "gfx/interface/economy/bar_empty.dds"
-    size = { x = 120 y = 18 }
-    effectFile = "gfx/FX/progress.lua"
-    horizontal = yes
-}
+spriteType = {
+		name = "GFX_budget_slider_bar"
+		texturefile = "gfx/interface/economy/budget_bar_strip.dds"
+		noOfFrames = 11
+	}
 
 
 

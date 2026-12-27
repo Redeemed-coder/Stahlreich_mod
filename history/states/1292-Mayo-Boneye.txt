@@ -1,0 +1,20 @@
+state = {
+	id = 1292
+	name = "STATE_1292"
+	manpower = 350000
+	state_category = rural
+
+	 history = {
+		 owner = CMR
+		add_core_of = CMR
+
+		 buildings = {
+			infrastructure = 1
+		}
+		victory_points = {
+			13651 1
+		}
+	}
+
+	 provinces = { 13651 }
+}

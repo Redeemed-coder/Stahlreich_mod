@@ -1,7 +1,7 @@
 state = {
 	id = 900
 	name = "STATE_900"
-	manpower = 1163674
+	manpower = 1400000
 
 	resources = {
 		coal = 2 #initial distribution
@@ -15,17 +15,20 @@ state = {
 		add_core_of = NGA
 		add_core_of = BIA
 
-		victory_points = {
-			8034 15 # Enugu
-		} 
 
 		buildings = {
 			infrastructure = 2
 		}
+		victory_points = {
+			13685 1
+		}
+
 
 	}
 
-	provinces = {1992 4889 7978 8034 10831}
+	provinces = {
+		13685 1992 13670 13673 13683
+	}
 	
 	buildings_max_level_factor = 1.000
 	local_supplies = 0.000

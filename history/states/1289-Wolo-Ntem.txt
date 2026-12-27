@@ -1,0 +1,21 @@
+state = {
+	id = 1289
+	name = "STATE_1289"
+	manpower = 75000
+	state_category = rural
+
+	 history = {
+		 owner = PKG
+		add_core_of = PKG
+		add_core_of = GAB
+
+		 buildings = {
+			infrastructure = 1
+		}
+		victory_points = {
+			13647 1
+		}
+	}
+
+	 provinces = { 13647 13648 }
+}

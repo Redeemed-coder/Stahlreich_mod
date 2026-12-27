@@ -61,4 +61,45 @@ init_economy = {
 		set_variable = { econ_sphere = 6 }    # 6：広州条約機構
 		set_variable = { credit_rating = 4 }  # 4：BBB
 	}
+
+	# 3. 財政・金融の初期値
+	clamp_variable = { var = gdp min = 1 }
+	set_variable = { tax_level = 4 }      # 0〜10（税率 = 8 + 2.5×level %）
+	set_variable = { mil_level = 5 }
+	set_variable = { civ_level = 5 }
+	set_variable = { infra_level = 3 }
+	set_variable = { policy_interest_rate = 3 }
+	set_variable = { inflation_rate = 2 }
+	set_variable = { credit_creation = 0 }
+	set_variable = { stimulus_bonus = 0 }
+	set_variable = { invest_bonus = 0 }
+	set_variable = { treasury = 0 }          # 国内準備金
+	set_variable = { fx_invest_amount = 10 }
+	set_variable = { monthly_fx_balance = 0 }
+	set_variable = { crisis_months = 0 }
+
+	# 初期の外貨準備はGDPの8%
+	set_variable = { foreign_reserves = gdp }
+	multiply_variable = { foreign_reserves = 0.08 }
+
+	# 初期国債は格付けと整合させる（対GDP比 = 格付け×20 + 10 %）
+	set_temp_variable = { t = credit_rating }
+	multiply_temp_variable = { t = 20 }
+	add_to_temp_variable = { t = 10 }
+	set_variable = { national_debt = gdp }
+	multiply_variable = { national_debt = t }
+	divide_variable = { national_debt = 100 }
+
+	# 人口（百万人）：開始時に一度だけ集計
+	set_variable = { econ_population = 0 }
+	every_owned_state = { add_to_variable = { PREV.econ_population = state_population_k } }
+	divide_variable = { econ_population = 1000 }
+	clamp_variable = { var = econ_population min = 0.1 }
+
+	add_ideas = econ_market_closed
+	set_country_flag = econ_initialized
+	add_dynamic_modifier = { modifier = econ_dynamic_modifier }
+	econ_calculate = yes
+	econ_update_status = yes
+	econ_update_modifier = yes
 }

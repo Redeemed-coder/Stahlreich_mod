@@ -1,0 +1,20 @@
+state = {
+	id = 1314
+	name = "STATE_1314"
+	manpower = 1619000
+	state_category = town
+
+	history = {
+		owner = NGA
+		add_core_of = NGA
+
+		buildings = {
+			infrastructure = 2
+		}
+		victory_points = {
+			13671 1
+		}
+	}
+
+	provinces = { 12731 13671 13677 }
+}

@@ -1,0 +1,9 @@
+ideas = {
+	hidden_ideas = {
+		econ_market_closed = {
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			rule = { can_access_market = no }
+		}
+	}
+}

@@ -16,7 +16,7 @@ VANILLA_DIR = r"C:\Program Files (x86)\Steam\steamapps\common\Hearts of Iron IV"
 
 # ▼ 3. 【ステート個別指定】「移動させたいステートID: 合わせたい先のステートID」
 FOLLOW_STATE = {
-    1261: 1260,  
+    1322: 776,  
 }
 
 # ▼ 4. 【リージョン合併】「吸収されて消えるリージョンID: 統合先のリージョンID」
