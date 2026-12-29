@@ -7,8 +7,8 @@ state = {
 
 	history = {
 
-		owner = AIR
-		add_core_of = AIR
+		owner = AOF
+		add_core_of = AOF
 		add_core_of = NGR
 
 	}

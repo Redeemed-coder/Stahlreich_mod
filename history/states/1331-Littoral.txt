@@ -1,0 +1,27 @@
+state = {
+	id = 1331
+	name = "STATE_1331"
+	manpower = 187000
+	state_category = town
+	resources = {
+		rubber = 2.000
+	}
+
+	history = {
+		owner = CMR
+		add_core_of = CMR
+
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 1
+			6039 = {
+				naval_base = 1
+			}
+		}
+		victory_points = {
+			5036 20
+		}
+	}
+
+	provinces = { 5036 13763 13772 13774 }
+}

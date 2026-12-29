@@ -3,8 +3,10 @@ state={
 	name="STATE_539"
 
 	history={
-		owner = PKG
+		owner = FFR
+		add_core_of = FFR
 		add_core_of = GAB
+
 		victory_points = {
 			5139 10 
 		}

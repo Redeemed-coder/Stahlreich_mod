@@ -544,6 +544,24 @@ guiTypes = {
 				maxWidth = 111
 				format = right
 			}
+			buttonType = {
+				name = "help_inflation_btn"
+				position = { x=228 y=37 }
+				quadTextureSprite = "GFX_econ_help"
+				pdx_tooltip = "ECON_HELP_inflation"
+			}
+			buttonType = {
+				name = "help_growth_btn"
+				position = { x=481 y=37 }
+				quadTextureSprite = "GFX_econ_help"
+				pdx_tooltip = "ECON_HELP_growth"
+			}
+			buttonType = {
+				name = "help_debt_btn"
+				position = { x=516 y=37 }
+				quadTextureSprite = "GFX_econ_help"
+				pdx_tooltip = "ECON_HELP_debt"
+			}
 		}
 
 		# =====================================================================
@@ -1058,7 +1076,13 @@ guiTypes = {
 				buttonFont = "smartfont_cyan_15"
 				pdx_tooltip = "AUSTERITY_CUT_TOOLTIP"
 				}
+				buttonType = {
+				name = "help_finance_btn"
+				position = { x=118 y=14 }
+				quadTextureSprite = "GFX_econ_help"
+				pdx_tooltip = "ECON_HELP_finance"
 			}
+		}
 			instantTextboxType = {
 				name = "austerity_cut_btn_label"
 				position = { x=240 y=946 }
@@ -1228,6 +1252,12 @@ guiTypes = {
 				buttonFont = "smartfont_cyan_15"
 				buttonText = "ECON_AUTO_INVEST_BTN"
 				pdx_tooltip = "FX_AUTO_INVEST_TOOLTIP"
+			}
+			buttonType = {
+				name = "help_fx_btn"
+				position = { x=170 y=14 }
+				quadTextureSprite = "GFX_econ_help"
+				pdx_tooltip = "ECON_HELP_fx"
 			}
 		}
 		# =====================================================================
@@ -1452,6 +1482,12 @@ guiTypes = {
 					pdx_tooltip_delayed = "WARN_RESERVES_TOOLTIP_DELAYED"
 				}
 			}
+			buttonType = {
+				name = "help_warning_btn"
+				position = { x=192 y=14 }
+				quadTextureSprite = "GFX_econ_help"
+				pdx_tooltip = "ECON_HELP_warning"
+			}
 		}
 
 		# =====================================================================
@@ -1596,6 +1632,12 @@ guiTypes = {
 					format = right
 					pdx_tooltip = "POLICY_RATE_TOOLTIP"
 				}
+			}
+			buttonType = {
+				name = "help_summary_btn"
+				position = { x=215 y=8 }
+				quadTextureSprite = "GFX_econ_help"
+				pdx_tooltip = "ECON_HELP_summary"
 			}
 		}
 

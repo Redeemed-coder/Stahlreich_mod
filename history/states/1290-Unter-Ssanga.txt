@@ -5,8 +5,8 @@ state = {
 	state_category = rural
 
 	 history = {
-		 owner = PKG
-		add_core_of = PKG
+		 owner = FFR
+		add_core_of = FFR
 		add_core_of = RCG
 
 		 buildings = {

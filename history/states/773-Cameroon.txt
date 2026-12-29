@@ -1,31 +1,21 @@
 state = {
 	id = 773
 	name = "STATE_773"
-	manpower = 5338620
+	manpower = 500000
 	state_category = town
-	resources = {
-		rubber = 2.000
-	}
 
 	history = {
 		owner = CMR
 		add_core_of = CMR
 		buildings = {
-			infrastructure = 3
-			industrial_complex = 1
+			infrastructure = 2
 			air_base = 1
-			6039 = {
-				naval_base = 1
-			}
 		}
 		victory_points = {
-			2080 20 # Yaounde
-		}
-		victory_points = {
-			6039 15 # Douala
+			9137 15 # Yaounde
 		}
 	}
 
-	provinces = { 2080 5036 5054 6039 7963 9137 11194 }
+	provinces = { 9137 13764 13761 13765 13762 13771 13775 13773 13769 13766 }
 	local_supplies = 0.0
 }

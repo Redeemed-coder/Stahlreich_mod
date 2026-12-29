@@ -105,7 +105,9 @@ country_event = {
 		name = econ.3.b
 		
 		ai_chance = { base = 20 }
+		set_variable = { econ_prev_system = econ_system }
 		set_variable = { econ_system = 20 }
+		set_country_flag = { flag = econ_barter days = 365 value = 1 }
 		multiply_variable = { gdp = 0.8 }
 		add_stability = -0.15
 		econ_refresh = yes

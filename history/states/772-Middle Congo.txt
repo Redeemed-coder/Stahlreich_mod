@@ -11,8 +11,8 @@ state = {
 
 	history = {
 
-		owner = PKG
-		add_core_of = RCG
+		owner = FFR
+		add_core_of = FFR
 
 		victory_points = {
 			8193 15 #Brazzaville

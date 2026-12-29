@@ -216,4 +216,8 @@ spriteType = {
 		texturefile = "gfx/interface/economy/line_debt.png"
 		noOfFrames = 400
 	}
+	spriteType = {
+		name = "GFX_econ_help"
+		texturefile = "gfx/interface/economy/help_button.png"
+	}
 }
