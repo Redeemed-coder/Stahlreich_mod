@@ -1,6 +1,6 @@
 ﻿capital = 1071 # New Hebrides  
 
-#oob = "LAO_1936"
+##oob = "LAO_1936"
 
 set_research_slots = 3
 

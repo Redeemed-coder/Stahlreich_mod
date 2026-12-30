@@ -1,6 +1,6 @@
 ﻿capital = 757 # Lhasa
 
-oob = "TIB_1936"
+#oob = "TIB_1936"
 
 # Starting tech
 set_technology = {
@@ -56,7 +56,7 @@ add_ideas = {
 	complete_national_focus = construction_effort
 	complete_national_focus = production_effort
 	
-	oob = "TIB_1939"
+	#oob = "TIB_1939"
 	set_technology = {
 		#doctrines
 		#air_superiority = 1

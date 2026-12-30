@@ -24,9 +24,9 @@ IF = {
 	limit = {
 		has_dlc = "No Compromise, No Surrender"
 	}
-	set_oob = "SHX_1936_sea"
+	#set_#oob = "SHX_1936_sea"
 	else = {
-		set_oob = "SHX_1936"
+		#set_#oob = "SHX_1936"
 	}
 }
 

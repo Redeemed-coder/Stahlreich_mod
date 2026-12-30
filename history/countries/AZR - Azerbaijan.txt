@@ -1,6 +1,6 @@
 ﻿capital = 1226 #Baku
 
-oob = "AZR_1936"
+#oob = "AZR_1936"
 
 set_research_slots = 3
 

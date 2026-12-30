@@ -7,23 +7,23 @@ IF = {
 	set_technology = {
 		rangers_tech = 1
 	}
-	set_oob = "PHI_1936_ncns"
+	#set_#oob = "PHI_1936_ncns"
 	ELSE_IF = {
 		limit = {
 			NOT = {
 				has_dlc = "No Compromise, No Surrender"
 			}
 		}
-		set_oob = "PHI_1936"
+		#set_#oob = "PHI_1936"
 	}
 }
 
 
 if = {
 	limit = { has_dlc = "By Blood Alone" }
-		set_air_oob = "PHI_1936_air_bba"
+		#set_air_#oob = "PHI_1936_air_bba"
 	else = {
-		set_air_oob = "PHI_1936_air_legacy"
+		#set_air_#oob = "PHI_1936_air_legacy"
 		set_technology = {
 			early_fighter = 1
 			early_bomber = 1
@@ -441,13 +441,13 @@ if = {
 		project = sp:sp_air_radar
 	}
 
-	oob = "PHI_1939"
+	#oob = "PHI_1939"
 
 	if = {
 		limit = { has_dlc = "By Blood Alone" }
-			set_air_oob = "PHI_1936_air_bba" #no difference between 36 and 39 airforces
+			#set_air_#oob = "PHI_1936_air_bba" #no difference between 36 and 39 airforces
 		else = {
-			set_air_oob = "PHI_1936_air_legacy"
+			#set_air_#oob = "PHI_1936_air_legacy"
 		}
 	}
 	if = {
@@ -467,9 +467,9 @@ if = {
 					rear_1_custom_slot = empty
 				}
 			}
-			set_naval_oob = "PHI_1939_naval_mtg"
+			#set_naval_#oob = "PHI_1939_naval_mtg"
 		else = {
-			set_naval_oob = "PHI_1939_naval_legacy"
+			#set_naval_#oob = "PHI_1939_naval_legacy"
 		}
 	}
 

@@ -1,6 +1,6 @@
 ﻿capital = 111
 
-set_oob = "FIN_1936"
+#set_#oob = "FIN_1936"
 
 145 = {
 	set_demilitarized_zone = yes
@@ -8,9 +8,9 @@ set_oob = "FIN_1936"
 
 if = {
 	limit = { has_dlc = "Man the Guns" }
-		set_naval_oob = "FIN_1936_naval_mtg"
+		#set_naval_#oob = "FIN_1936_naval_mtg"
 	else = {
-		set_naval_oob = "FIN_1936_naval_legacy"
+		#set_naval_#oob = "FIN_1936_naval_legacy"
 	}
 }
 

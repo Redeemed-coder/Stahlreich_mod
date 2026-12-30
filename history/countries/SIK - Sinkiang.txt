@@ -24,9 +24,9 @@ IF = {
 	limit = {
 		has_dlc = "No Compromise, No Surrender"
 	}
-	set_oob = "SIK_1936_sea"
+	#set_#oob = "SIK_1936_sea"
 	else = {
-		set_oob = "SIK_1936"
+		#set_#oob = "SIK_1936"
 	}
 }
 
@@ -172,7 +172,7 @@ if = {
 
 	}
 	
-	oob = "SIK_1939"
+	#oob = "SIK_1939"
 	set_technology = {
 
 		#electronics

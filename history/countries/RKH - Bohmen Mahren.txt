@@ -110,7 +110,7 @@ set_convoys = 0
 recruit_character = RKH_johannes_steinhoff
 
 1939.1.1 = {
-	load_oob = "RKH_1939"
+	load_#oob = "RKH_1939"
 	#1939 puppet setup is in the Germany History File
 
 	add_political_power = 1197

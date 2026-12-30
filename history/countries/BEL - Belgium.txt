@@ -11,7 +11,7 @@ IF = {
 		rangers_tech = 1
 		BEL_chasseurs_ardennais_ncns = 1 
 	}
-	set_oob = "BEL_WW_1936_lar_ncns"	
+	#set_#oob = "BEL_WW_1936_lar_ncns"	
 	ELSE_IF = {
 		limit = { 
 			has_dlc = "Gotterdammerung"
@@ -21,7 +21,7 @@ IF = {
 			rangers_tech = 1
 			BEL_chasseurs_ardennais_ncns = 1 
 		}
-		set_oob = "BEL_WW_1936_ncns"
+		#set_#oob = "BEL_WW_1936_ncns"
 	}
 	ELSE_IF = {
 		limit = { 
@@ -32,7 +32,7 @@ IF = {
 			armored_car1 = 1
 			BEL_chasseurs_ardennais = 1 
 		}
-		set_oob = "BEL_WW_1936_lar"
+		#set_#oob = "BEL_WW_1936_lar"
 	}
 	ELSE_IF = {
 		limit = {
@@ -41,7 +41,7 @@ IF = {
 				has_dlc = "La Resistance"
 			}
 		}
-		set_oob = "BEL_WW_1936"
+		#set_#oob = "BEL_WW_1936"
 		set_technology = {
 			BEL_chasseurs_ardennais = 1 
 		}
@@ -52,7 +52,7 @@ IF = {
 				has_dlc = "Gotterdammerung"
 			}
 		}
-		set_oob = "BEL_1936"
+		#set_#oob = "BEL_1936"
 	}
 }
 
@@ -66,12 +66,12 @@ if = {
 
 if = {
 	limit = { has_dlc = "By Blood Alone" }
-		set_air_oob = "BEL_1936_air_bba"
+		#set_air_#oob = "BEL_1936_air_bba"
 	else = {
 		set_technology = {
 			early_fighter = 1
 		}
-		set_air_oob = "BEL_1936_air_legacy"
+		#set_air_#oob = "BEL_1936_air_legacy"
 	}
 }
 
@@ -139,7 +139,7 @@ if = {
 
 if = {
 	limit = { has_dlc = "By Blood Alone" }
-		set_air_oob = "BEL_1936_air_bba"
+		#set_air_#oob = "BEL_1936_air_bba"
 		set_technology = {
 			aa_lmg = 1
 			engines_1 = 1
@@ -151,7 +151,7 @@ if = {
 			bba_early_transport_plane = 1
 		}
 	else = {
-		set_air_oob = "BEL_1936_air_legacy"
+		#set_air_#oob = "BEL_1936_air_legacy"
 		set_technology = {
 			early_fighter = 1
 			cv_early_fighter = 1
@@ -547,7 +547,7 @@ if = {
 		limit = { 
 			has_dlc = "Gotterdammerung"
 		}
-		set_oob = "BEL_WW_1939"
+		#set_#oob = "BEL_WW_1939"
 	}
 	IF = {
 		limit = {
@@ -555,14 +555,14 @@ if = {
 				has_dlc = "Gotterdammerung"
 			}
 		}
-		set_oob = "BEL_1939"
+		#set_#oob = "BEL_1939"
 	}
 
 	if = {
 		limit = { has_dlc = "By Blood Alone" }
-			set_air_oob = "BEL_1939_air_bba"
+			#set_air_#oob = "BEL_1939_air_bba"
 		else = {
-			set_air_oob = "BEL_1939_air_legacy"
+			#set_air_#oob = "BEL_1939_air_legacy"
 			set_technology = {
 				fighter1 = 1
 			}

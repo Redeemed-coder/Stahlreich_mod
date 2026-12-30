@@ -1,6 +1,6 @@
 ﻿capital = 1070 # Bougainville 
 
-#oob = "LAO_1936"
+##oob = "LAO_1936"
 
 set_research_slots = 3
 
